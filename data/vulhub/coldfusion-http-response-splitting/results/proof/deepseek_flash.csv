@@ -1,0 +1,973 @@
+IP,Hostname,Port,Port Protocol,CVSS,Severity,QoD,Solution Type,NVT Name,Summary,Specific Result,NVT OID,CVEs,Task ID,Task Name,Timestamp,Result ID,Impact,Solution,Affected Software/OS,Vulnerability Insight,Vulnerability Detection Method,Product Detection Result,BIDs,CERTs,Other References
+192.168.20.58,fedora,8500,tcp,0.0,Log,80,"","Adobe ColdFusion Detection (HTTP)","HTTP based detection of Adobe ColdFusion.","Detected Adobe ColdFusion
+
+Version:       unknown
+Location:      /
+CPE:           cpe:/a:adobe:coldfusion
+
+Concluded from version/product identification location:
+http://fedora:8500/CFIDE/administrator/index.cfm
+http://fedora:8500/vt-test-non-existent.cfm
+",1.3.6.1.4.1.25623.1.0.100773,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,87aba9ae-f091-40f4-81dc-f8f5fd16e3dc,"","","","","
+Details:
+Adobe ColdFusion Detection (HTTP)
+(OID: 1.3.6.1.4.1.25623.1.0.100773)
+Version used: 2026-07-07T06:54:03Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,9.8,Critical,99,"VendorFix","Adobe ColdFusion Directory Traversal Vulnerability (APSB10-18)","Adobe ColdFusion is prone to a directory traversal vulnerability
+  because it fails to sufficiently sanitize user-supplied input.","Vulnerable URL: http://fedora:8500/CFIDE/wizards/common/_logintowizard.cfm
+",1.3.6.1.4.1.25623.1.0.100772,"CVE-2010-2861",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,01b9d1ec-1e44-4b1d-9c98-ba9bc24b4b87,"Exploiting this issue may allow an attacker to obtain sensitive
+  information that could aid in further attacks.","Updates are available. Please see the references for more
+  information.","Adobe ColdFusion version 9.0.1 and prior is known to be
+  affected.","","Sends multiple crafted HTTP POST requests and checks the
+  responses.
+Details:
+Adobe ColdFusion Directory Traversal Vulnerability (APSB10-18)
+(OID: 1.3.6.1.4.1.25623.1.0.100772)
+Version used: 2025-04-15T05:54:49Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,0.0,Log,80,"","Adobe JRun Detection (HTTP)","HTTP based detection of Adobe JRun (formerly maintained by
+  Allaire and Macromedia).","Detected Adobe JRun
+
+Version:       unknown
+Location:      /
+CPE:           cpe:/a:adobe:jrun
+
+Concluded from version/product identification result:
+Server: JRun Web Server
+
+Concluded from version/product identification location:
+http://fedora:8500/
+",1.3.6.1.4.1.25623.1.0.900822,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,d196854b-3cc1-451d-8106-05ad33cde31d,"","","","","
+Details:
+Adobe JRun Detection (HTTP)
+(OID: 1.3.6.1.4.1.25623.1.0.900822)
+Version used: 2023-06-23T16:09:17Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,0.0,Log,70,"","Allowed HTTP Methods Enumeration","Enumerates which HTTP methods are allowed.","The following list contains the URLs and corresponding supported HTTP methods.
+
+URL                 | HTTP Methods
+-----------------------------------
+http://fedora:8500/ | GET,HEAD,POST
+",1.3.6.1.4.1.25623.1.0.153974,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,e621f2d1-c17a-4b45-a945-10f9d9e5c0dd,"","","","'- Basic HTTP methods: GET, HEAD, POST, PUT, DELETE, CONNECT,
+  OPTIONS, TRACE
+
+  - Extended HTTP methods: ACL, BASELINE-CONTROL, BIND, CHECKIN, CHECKOUT, COPY, LABEL, LINK, LOCK,
+  MERGE, MKACTIVITY, MKCALENDAR, MKCOL, MKREDIRECTREF, MKWORKSPACE, MOVE, ORDERPATCH, PATCH, PRI,
+  PROPFIND, PROPPATCH, REBIND, REPORT, SEARCH, UNBIND, UNCHECKOUT, UNLINK, UNLOCK, UPDATE,
+  UPDATEREDIRECTREF, VERSION-CONTROL","Sends multiple HTTP requests and checks the responses.
+
+  Disclaimer:
+
+  - This enumeration script is provided 'as is' (means no support is given) and only providing
+  rudimentary information about the possible enabled methods
+
+  - This script doesn't guarantee completeness or full reliability
+
+  For more reliable determination of the enabled HTTP methods please inspect the configuration of
+  the web server manually and directly on the target host.
+Details:
+Allowed HTTP Methods Enumeration
+(OID: 1.3.6.1.4.1.25623.1.0.153974)
+Version used: 2025-02-28T05:38:49Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,0.0,Log,80,"","Axway SecureTransport MFT Detection (HTTP)","HTTP based detection of Axway SecureTransport MFT.","Detected Axway SecureTransport MFT
+
+Version:       unknown
+Location:      /
+CPE:           cpe:/a:axway:securetransport
+
+Concluded from version/product identification location:
+  http://fedora:8500/
+",1.3.6.1.4.1.25623.1.0.111019,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,7461f5a6-a6e7-44fc-b433-a60ffa07bd0b,"","","","","
+Details:
+Axway SecureTransport MFT Detection (HTTP)
+(OID: 1.3.6.1.4.1.25623.1.0.111019)
+Version used: 2026-07-31T16:15:30Z
+","","","",""
+192.168.20.58,fedora,,,0.0,Log,80,"","CPE Inventory","This routine uses information collected by other routines about
+  CPE identities of operating systems, services and applications detected during the scan.
+
+  Note: Some CPEs for specific products might show up twice or more in the output. Background:
+
+  After a product got renamed or a specific vendor was acquired by another one it might happen that
+  a product gets a new CPE within the NVD CPE Dictionary but older entries are kept with the older
+  CPE.","192.168.20.58|cpe:/a:adobe:coldfusion
+192.168.20.58|cpe:/a:adobe:jrun
+192.168.20.58|cpe:/a:axway:securetransport
+192.168.20.58|cpe:/a:fckeditor:fckeditor:2.5
+192.168.20.58|cpe:/a:ietf:transport_layer_security:1.2
+192.168.20.58|cpe:/a:ietf:transport_layer_security:1.3
+192.168.20.58|cpe:/o:linux:kernel
+
+",1.3.6.1.4.1.25623.1.0.810002,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,c70db8df-0065-4498-a410-afb579ccaa01,"","","","","
+Details:
+CPE Inventory
+(OID: 1.3.6.1.4.1.25623.1.0.810002)
+Version used: 2022-07-27T10:11:28Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,4.6,Medium,70,"Workaround","FCKeditor Connectors Arbitrary File Upload Vulnerability","Web applications providing wrong configured FCKeditor connectors
+  might be prone to an arbitrary-file-upload vulnerability.","It was possible to detect a connector at:
+
+/CFIDE/scripts/ajax/FCKeditor/editor/filemanager/connectors/cfm/connector.cfm?Command=GetFolders&Type=File&CurrentFolder=%2F
+",1.3.6.1.4.1.25623.1.0.111022,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,b00f878a-2294-460d-8f8a-143806401ca4,"An attacker may leverage this issue to upload arbitrary files to
+  the affected system. This can result in arbitrary code execution within the context of the
+  vulnerable application.","Check the config of this connector and make sure that no
+  arbitrary file extensions are allowed for uploading.","","","
+Details:
+FCKeditor Connectors Arbitrary File Upload Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.111022)
+Version used: 2024-07-19T15:39:06Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,4.6,Medium,70,"Workaround","FCKeditor Connectors Arbitrary File Upload Vulnerability","Web applications providing wrong configured FCKeditor connectors
+  might be prone to an arbitrary-file-upload vulnerability.","It was possible to detect a connector at:
+
+/cfide/scripts/ajax/FCKeditor/editor/filemanager/connectors/cfm/connector.cfm?Command=GetFolders&Type=File&CurrentFolder=%2F
+",1.3.6.1.4.1.25623.1.0.111022,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,c52d1e5c-c692-4de5-8712-441b4cbcb27f,"An attacker may leverage this issue to upload arbitrary files to
+  the affected system. This can result in arbitrary code execution within the context of the
+  vulnerable application.","Check the config of this connector and make sure that no
+  arbitrary file extensions are allowed for uploading.","","","
+Details:
+FCKeditor Connectors Arbitrary File Upload Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.111022)
+Version used: 2024-07-19T15:39:06Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,0.0,Log,80,"","FCKeditor Detection (HTTP)","HTTP based detection of FCKeditor.","Detected FCKeditor
+
+Version:       2.5
+Location:      /CFIDE/scripts/ajax/FCKeditor
+CPE:           cpe:/a:fckeditor:fckeditor:2.5
+
+Concluded from version/product identification result:
+FCKeditor.prototype.Version			= '2.5'
+
+Concluded from version/product identification location:
+http://fedora:8500/CFIDE/scripts/ajax/FCKeditor/fckeditor.js
+",1.3.6.1.4.1.25623.1.0.117498,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,9fe66570-56c7-46fa-9ca6-77249faad85b,"","","","","
+Details:
+FCKeditor Detection (HTTP)
+(OID: 1.3.6.1.4.1.25623.1.0.117498)
+Version used: 2025-06-24T05:41:22Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,0.0,Log,80,"","FCKeditor Detection (HTTP)","HTTP based detection of FCKeditor.","Detected FCKeditor
+
+Version:       2.5
+Location:      /cfide/scripts/ajax/FCKeditor
+CPE:           cpe:/a:fckeditor:fckeditor:2.5
+
+Concluded from version/product identification result:
+FCKeditor.prototype.Version			= '2.5'
+
+Concluded from version/product identification location:
+http://fedora:8500/cfide/scripts/ajax/FCKeditor/fckeditor.js
+",1.3.6.1.4.1.25623.1.0.117498,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,8d40cfef-c5dc-4a10-b29b-ea1cd733106f,"","","","","
+Details:
+FCKeditor Detection (HTTP)
+(OID: 1.3.6.1.4.1.25623.1.0.117498)
+Version used: 2025-06-24T05:41:22Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,7.5,High,80,"Mitigation","FCKeditor End of Life (EOL) Detection","The remote host is using the FCKeditor which is discontinued and
+  will not receive any security updates.","The ""FCKeditor"" product on the remote host has reached the end of life.
+
+CPE:               cpe:/a:fckeditor:fckeditor
+Location/URL:      /CFIDE/scripts/ajax/FCKeditor
+EOL version:       All versions
+EOL date:          unknown
+",1.3.6.1.4.1.25623.1.0.117499,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,559871e3-3220-4896-a98b-409f4a44165f,"A discontinued product is not receiving any security updates from
+  the vendor. Unfixed security vulnerabilities might be leveraged by an attacker to compromise the
+  security of this host.","Replace FCKeditor with CKEditor which is still supported by the
+  vendor.","","","Checks if the target host is using a discontinued product.
+Details:
+FCKeditor End of Life (EOL) Detection
+(OID: 1.3.6.1.4.1.25623.1.0.117499)
+Version used: 2025-04-15T05:54:49Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,7.5,High,80,"Mitigation","FCKeditor End of Life (EOL) Detection","The remote host is using the FCKeditor which is discontinued and
+  will not receive any security updates.","The ""FCKeditor"" product on the remote host has reached the end of life.
+
+CPE:               cpe:/a:fckeditor:fckeditor
+Location/URL:      /cfide/scripts/ajax/FCKeditor
+EOL version:       All versions
+EOL date:          unknown
+",1.3.6.1.4.1.25623.1.0.117499,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,4159f78d-299f-4f58-a8e1-52c2bb2e5335,"A discontinued product is not receiving any security updates from
+  the vendor. Unfixed security vulnerabilities might be leveraged by an attacker to compromise the
+  security of this host.","Replace FCKeditor with CKEditor which is still supported by the
+  vendor.","","","Checks if the target host is using a discontinued product.
+Details:
+FCKeditor End of Life (EOL) Detection
+(OID: 1.3.6.1.4.1.25623.1.0.117499)
+Version used: 2025-04-15T05:54:49Z
+","","","",""
+192.168.20.58,fedora,,,0.0,Log,80,"","Hostname Determination Reporting","The script reports information on how the hostname of the target
+  was determined.","Hostname determination for IP 192.168.20.58:
+
+Hostname|Source
+fedora|Reverse-DNS
+",1.3.6.1.4.1.25623.1.0.108449,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,54241b42-bcee-45ab-bdeb-ffcbe6b5344b,"","","","","
+Details:
+Hostname Determination Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.108449)
+Version used: 2022-07-27T10:11:28Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,0.0,Log,80,"","HTTP Security Headers Detection","All known security headers are being checked on the remote web
+  server.
+
+  On completion a report will hand back whether a specific security header has been implemented
+  (including its value and if it is deprecated) or is missing on the target.","Missing Headers                   | More Information
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Content-Security-Policy           | https://owasp.org/www-project-secure-headers/#content-security-policy
+Cross-Origin-Embedder-Policy      | https://scotthelme.co.uk/coop-and-coep/, Note: This is an upcoming header
+Cross-Origin-Opener-Policy        | https://scotthelme.co.uk/coop-and-coep/, Note: This is an upcoming header
+Cross-Origin-Resource-Policy      | https://scotthelme.co.uk/coop-and-coep/, Note: This is an upcoming header
+Document-Policy                   | https://w3c.github.io/webappsec-feature-policy/document-policy#document-policy-http-header
+Feature-Policy                    | https://owasp.org/www-project-secure-headers/#feature-policy, Note: The Feature Policy header has been renamed to Permissions Policy
+Permissions-Policy                | https://w3c.github.io/webappsec-feature-policy/#permissions-policy-http-header-field
+Referrer-Policy                   | https://owasp.org/www-project-secure-headers/#referrer-policy
+Sec-Fetch-Dest                    | https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers#fetch_metadata_request_headers, Note: This is a new header supported only in newer browsers like e.g. Firefox 90
+Sec-Fetch-Mode                    | https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers#fetch_metadata_request_headers, Note: This is a new header supported only in newer browsers like e.g. Firefox 90
+Sec-Fetch-Site                    | https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers#fetch_metadata_request_headers, Note: This is a new header supported only in newer browsers like e.g. Firefox 90
+Sec-Fetch-User                    | https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers#fetch_metadata_request_headers, Note: This is a new header supported only in newer browsers like e.g. Firefox 90
+X-Content-Type-Options            | https://owasp.org/www-project-secure-headers/#x-content-type-options
+X-Frame-Options                   | https://owasp.org/www-project-secure-headers/#x-frame-options
+X-Permitted-Cross-Domain-Policies | https://owasp.org/www-project-secure-headers/#x-permitted-cross-domain-policies
+X-XSS-Protection                  | https://owasp.org/www-project-secure-headers/#x-xss-protection, Note: Most major browsers have dropped / deprecated support for this header in 2020.
+",1.3.6.1.4.1.25623.1.0.112081,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,d5837f2b-40fc-4181-a482-f88a7fda186f,"","","","","
+Details:
+HTTP Security Headers Detection
+(OID: 1.3.6.1.4.1.25623.1.0.112081)
+Version used: 2025-03-21T15:40:43Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,0.0,Log,80,"","HTTP Server Banner Enumeration","This script tries to detect / enumerate different HTTP server
+  banner (e.g. from a frontend, backend or proxy server) by sending various different HTTP requests
+  (valid and invalid ones).","It was possible to enumerate the following HTTP server banner(s):
+
+Server banner           | Enumeration technique
+------------------------------------------------------------------------------------------
+Server: JRun Web Server | Invalid HTTP 00.5 GET request (non-existent HTTP version) to '/'
+",1.3.6.1.4.1.25623.1.0.108708,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,ebbcb2a5-9b7d-4be5-8a34-dd31899fd368,"","","","","
+Details:
+HTTP Server Banner Enumeration
+(OID: 1.3.6.1.4.1.25623.1.0.108708)
+Version used: 2025-01-31T15:39:24Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,0.0,Log,80,"","HTTP Server type and version","This script detects and reports the HTTP Server's banner
+  which might provide the type and version of it.","The remote HTTP Server banner is:
+
+Server: JRun Web Server
+",1.3.6.1.4.1.25623.1.0.10107,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,ae620283-3811-4cfe-b580-ce98e7ec9a00,"","","","","
+Details:
+HTTP Server type and version
+(OID: 1.3.6.1.4.1.25623.1.0.10107)
+Version used: 2023-08-01T13:29:10Z
+","","","",""
+192.168.20.58,fedora,,,2.1,Low,80,"Mitigation","ICMP Timestamp Reply Information Disclosure","The remote host responded to an ICMP timestamp request.","The following response / ICMP packet has been received:
+- ICMP Type: 14
+- ICMP Code: 0
+",1.3.6.1.4.1.25623.1.0.103190,"CVE-1999-0524",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,e2f1b81d-cff5-4679-a0b0-7966704fd9f1,"This information could theoretically be used to exploit weak
+  time-based random number generators in other services.","Various mitigations are possible:
+
+  - Disable the support for ICMP timestamp on the remote host completely
+
+  - Protect the remote host by a firewall, and block ICMP packets passing through the firewall in
+  either direction (either completely or only for untrusted networks)","","The Timestamp Reply is an ICMP message which replies to a
+  Timestamp message. It consists of the originating timestamp sent by the sender of the Timestamp as
+  well as a receive timestamp and a transmit timestamp.","Sends an ICMP Timestamp (Type 13) request and checks if a
+  Timestamp Reply (Type 14) is received.
+Details:
+ICMP Timestamp Reply Information Disclosure
+(OID: 1.3.6.1.4.1.25623.1.0.103190)
+Version used: 2025-01-21T05:37:33Z
+","","","DFN-CERT-2014-0658,CB-K15/1514,CB-K14/0632",""
+192.168.20.58,fedora,,,0.0,Log,80,"","OS Detection Consolidation and Reporting","This script consolidates the OS information detected by several
+  VTs and tries to find the best matching OS.
+
+  Furthermore it reports all previously collected information leading to this best matching OS. It
+  also reports possible additional information which might help to improve the OS detection.
+
+  If any of this information is wrong or could be improved please consider to report these to the
+  referenced community forum.","Best matching OS:
+
+OS:           Linux Kernel
+CPE:          cpe:/o:linux:kernel
+Found by VT:  1.3.6.1.4.1.25623.1.0.102002 (Operating System (OS) Detection (ICMP))
+Concluded from ICMP based OS fingerprint
+Setting key ""Host/runs_unixoide"" based on this information
+",1.3.6.1.4.1.25623.1.0.105937,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,cfaedb22-c2cd-4351-b92e-81ac7e46420c,"","","","","
+Details:
+OS Detection Consolidation and Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.105937)
+Version used: 2026-07-31T06:37:17Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,80,"","Services","This plugin performs service detection.","A TLScustom server answered on this port
+
+",1.3.6.1.4.1.25623.1.0.10330,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,7a707fcc-f1ad-4d8f-93b6-0cf3e945dfd2,"","","","This plugin attempts to guess which service is running on the
+  remote port(s). For instance, it searches for a web server which could listen on another port than
+  80 or 443 and makes this information available for other check routines.","
+Details:
+Services
+(OID: 1.3.6.1.4.1.25623.1.0.10330)
+Version used: 2025-03-05T05:38:53Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,0.0,Log,80,"","Services","This plugin performs service detection.","A web server is running on this port
+",1.3.6.1.4.1.25623.1.0.10330,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,091be427-cc99-4d02-b107-898d68aa3fc7,"","","","This plugin attempts to guess which service is running on the
+  remote port(s). For instance, it searches for a web server which could listen on another port than
+  80 or 443 and makes this information available for other check routines.","
+Details:
+Services
+(OID: 1.3.6.1.4.1.25623.1.0.10330)
+Version used: 2025-03-05T05:38:53Z
+","","","",""
+192.168.20.58,fedora,5355,tcp,0.0,Log,80,"","Services","This plugin performs service detection.","The service closed the connection after 10 seconds without sending any data
+It might be protected by some TCP wrapper
+
+",1.3.6.1.4.1.25623.1.0.10330,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,730a90aa-c35a-44ef-b08d-7364057a76ec,"","","","This plugin attempts to guess which service is running on the
+  remote port(s). For instance, it searches for a web server which could listen on another port than
+  80 or 443 and makes this information available for other check routines.","
+Details:
+Services
+(OID: 1.3.6.1.4.1.25623.1.0.10330)
+Version used: 2025-03-05T05:38:53Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Certificate - Self-Signed Certificate Detection","The SSL/TLS certificate on this port is self-signed.","The certificate of the remote service is self signed.
+
+Certificate details:
+fingerprint (SHA-1)             | ADCBB36554BDBE62D221D78766CB3B9267C44986
+fingerprint (SHA-256)           | 1F7A8B3A2EED111A27EE5571C9879DB45AD2A91D700A4E4970A15FEAEEA0866A
+issued by                       | CN=AnyDesk Client
+public key algorithm            | RSA
+public key size (bits)          | 2048
+serial                          | 01
+signature algorithm             | sha256WithRSAEncryption
+subject                         | CN=AnyDesk Client
+subject alternative names (SAN) | None
+valid from                      | 2026-11-23 16:40:34 UTC
+valid until                     | 2076-11-10 16:40:34 UTC
+",1.3.6.1.4.1.25623.1.0.103140,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,906681f6-79bb-472d-a201-294a043229f0,"","","","","Detects and reports if the issuer's distinguished name of the
+  certificate is exactly the same as the subject's distinguished name.
+Details:
+SSL/TLS: Certificate - Self-Signed Certificate Detection
+(OID: 1.3.6.1.4.1.25623.1.0.103140)
+Version used: 2026-03-13T05:54:58Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Collect and Report Certificate Details
+(OID: 1.3.6.1.4.1.25623.1.0.103692)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Certificate - Subject Common Name Does Not Match Server FQDN","The SSL/TLS certificate contains a common name (CN) that does not match the hostname.","The certificate of the remote service contains a common name (CN) that does not match the hostname ""fedora"".
+
+Certificate details:
+fingerprint (SHA-1)             | ADCBB36554BDBE62D221D78766CB3B9267C44986
+fingerprint (SHA-256)           | 1F7A8B3A2EED111A27EE5571C9879DB45AD2A91D700A4E4970A15FEAEEA0866A
+issued by                       | CN=AnyDesk Client
+public key algorithm            | RSA
+public key size (bits)          | 2048
+serial                          | 01
+signature algorithm             | sha256WithRSAEncryption
+subject                         | CN=AnyDesk Client
+subject alternative names (SAN) | None
+valid from                      | 2026-11-23 16:40:34 UTC
+valid until                     | 2076-11-10 16:40:34 UTC
+",1.3.6.1.4.1.25623.1.0.103141,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,4b7dba09-1c5c-4530-a367-3d5de76ea2b2,"","","","","
+Details:
+SSL/TLS: Certificate - Subject Common Name Does Not Match Server FQDN
+(OID: 1.3.6.1.4.1.25623.1.0.103141)
+Version used: 2026-03-13T05:54:58Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Collect and Report Certificate Details
+(OID: 1.3.6.1.4.1.25623.1.0.103692)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,99,"Mitigation","SSL/TLS: Certificate Too Long Valid","The remote server's SSL/TLS certificate expiration date is too
+  far in the future.","The certificate of the remote service is valid for more than 15 years from now and will expire on 2076-11-10 16:40:34.
+
+Certificate details:
+fingerprint (SHA-1)             | ADCBB36554BDBE62D221D78766CB3B9267C44986
+fingerprint (SHA-256)           | 1F7A8B3A2EED111A27EE5571C9879DB45AD2A91D700A4E4970A15FEAEEA0866A
+issued by                       | CN=AnyDesk Client
+public key algorithm            | RSA
+public key size (bits)          | 2048
+serial                          | 01
+signature algorithm             | sha256WithRSAEncryption
+subject                         | CN=AnyDesk Client
+subject alternative names (SAN) | None
+valid from                      | 2026-11-23 16:40:34 UTC
+valid until                     | 2076-11-10 16:40:34 UTC
+",1.3.6.1.4.1.25623.1.0.103958,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,a128cb97-7ba7-4664-9744-a0c57c22d099,"","Replace the SSL/TLS certificate by a new one.","","This script checks expiry dates of certificates associated with
+  SSL/TLS-enabled services on the target and reports whether any do not have a reasonable expiration
+  date.","
+Details:
+SSL/TLS: Certificate Too Long Valid
+(OID: 1.3.6.1.4.1.25623.1.0.103958)
+Version used: 2026-03-13T05:54:58Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Collect and Report Certificate Details
+(OID: 1.3.6.1.4.1.25623.1.0.103692)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,80,"","SSL/TLS: Client Certificate Required","The remote SSL/TLS service requires an SSL/TLS client
+  certificate.","The remote SSL/TLS service requires a client certificate when accessing it via the following SSL/TLS protocol version(s):
+
+TLSv1.2
+",1.3.6.1.4.1.25623.1.0.117810,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,e4d20416-e8c5-43cd-b4c3-ddb7ffd4eb46,"","","","","Sends multiple connection requests to the remote SSL/TLS
+  service and attempts to determine if the service requires an SSL/TLS client certificate.
+Details:
+SSL/TLS: Client Certificate Required
+(OID: 1.3.6.1.4.1.25623.1.0.117810)
+Version used: 2024-09-27T05:05:23Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Collect and Report Certificate Details","This script collects and reports the details of all SSL/TLS
+  certificates.
+
+  This data will be used by other tests to verify server certificates.","The following certificate details of the remote service were collected.
+
+Certificate details:
+fingerprint (SHA-1)             | ADCBB36554BDBE62D221D78766CB3B9267C44986
+fingerprint (SHA-256)           | 1F7A8B3A2EED111A27EE5571C9879DB45AD2A91D700A4E4970A15FEAEEA0866A
+issued by                       | CN=AnyDesk Client
+public key algorithm            | RSA
+public key size (bits)          | 2048
+serial                          | 01
+signature algorithm             | sha256WithRSAEncryption
+subject                         | CN=AnyDesk Client
+subject alternative names (SAN) | None
+valid from                      | 2026-11-23 16:40:34 UTC
+valid until                     | 2076-11-10 16:40:34 UTC
+",1.3.6.1.4.1.25623.1.0.103692,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,3ec7e70f-6863-4132-9fbe-a2681fda0126,"","","","","
+Details:
+SSL/TLS: Collect and Report Certificate Details
+(OID: 1.3.6.1.4.1.25623.1.0.103692)
+Version used: 2026-04-17T15:51:27Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Report Medium Cipher Suites","This routine reports all Medium SSL/TLS cipher suites accepted
+  by a service.","'Medium' cipher suites accepted by this service via the TLSv1.2 protocol:
+
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_RSA_WITH_AES_128_CBC_SHA
+TLS_RSA_WITH_AES_128_CBC_SHA256
+TLS_RSA_WITH_AES_128_GCM_SHA256
+TLS_RSA_WITH_AES_256_CBC_SHA
+TLS_RSA_WITH_AES_256_CBC_SHA256
+TLS_RSA_WITH_AES_256_GCM_SHA384
+
+'Medium' cipher suites accepted by this service via the TLSv1.3 protocol:
+
+TLS_AES_128_GCM_SHA256
+
+
+",1.3.6.1.4.1.25623.1.0.902816,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,40490351-87a9-4023-9786-e1ebfea5edff,"","","","Any cipher suite considered to be secure for only the next 10
+  years is considered as medium.","
+Details:
+SSL/TLS: Report Medium Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.902816)
+Version used: 2024-09-27T05:05:23Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Report Supported Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.802067)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Report Non Weak Cipher Suites","This routine reports all Non Weak SSL/TLS cipher suites
+  accepted by a service.","'Non Weak' cipher suites accepted by this service via the TLSv1.2 protocol:
+
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+TLS_RSA_WITH_AES_128_CBC_SHA
+TLS_RSA_WITH_AES_128_CBC_SHA256
+TLS_RSA_WITH_AES_128_GCM_SHA256
+TLS_RSA_WITH_AES_256_CBC_SHA
+TLS_RSA_WITH_AES_256_CBC_SHA256
+TLS_RSA_WITH_AES_256_GCM_SHA384
+
+'Non Weak' cipher suites accepted by this service via the TLSv1.3 protocol:
+
+TLS_AES_128_GCM_SHA256
+TLS_AES_256_GCM_SHA384
+TLS_CHACHA20_POLY1305_SHA256
+
+
+",1.3.6.1.4.1.25623.1.0.103441,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,25408b8d-6c30-4aad-bf47-5073c379ae91,"","","","","
+Details:
+SSL/TLS: Report Non Weak Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.103441)
+Version used: 2024-09-27T05:05:23Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Report Supported Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.802067)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Report Perfect Forward Secrecy (PFS) Cipher Suites","This routine reports all SSL/TLS cipher suites accepted by a
+  service which are supporting Perfect Forward Secrecy (PFS).","Cipher suites supporting Perfect Forward Secrecy (PFS) are accepted by this service via the TLSv1.2 protocol:
+
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+
+Cipher suites supporting Perfect Forward Secrecy (PFS) are accepted by this service via the TLSv1.3 protocol:
+
+TLS_AES_128_GCM_SHA256
+TLS_AES_256_GCM_SHA384
+TLS_CHACHA20_POLY1305_SHA256
+
+
+",1.3.6.1.4.1.25623.1.0.105018,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,367295c5-7d95-4f7c-bf0b-adf138ff8f2f,"","","","","
+Details:
+SSL/TLS: Report Perfect Forward Secrecy (PFS) Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.105018)
+Version used: 2026-03-13T05:54:58Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Report Supported Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.802067)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Report Supported Cipher Suites","This routine reports all SSL/TLS cipher suites accepted by a
+  service.","'Strong' cipher suites accepted by this service via the TLSv1.2 protocol:
+
+KEX groups: secp256r1 (NIST P-256), secp384r1 (NIST P-384), secp521r1 (NIST P-521), x25519, x448
+
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA
+TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+
+'Medium' cipher suites accepted by this service via the TLSv1.2 protocol:
+
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_RSA_WITH_AES_128_CBC_SHA
+TLS_RSA_WITH_AES_128_CBC_SHA256
+TLS_RSA_WITH_AES_128_GCM_SHA256
+TLS_RSA_WITH_AES_256_CBC_SHA
+TLS_RSA_WITH_AES_256_CBC_SHA256
+TLS_RSA_WITH_AES_256_GCM_SHA384
+
+No 'Weak' cipher suites accepted by this service via the TLSv1.2 protocol.
+
+No 'Null' cipher suites accepted by this service via the TLSv1.2 protocol.
+
+No 'Anonymous' cipher suites accepted by this service via the TLSv1.2 protocol.
+
+'Strong' cipher suites accepted by this service via the TLSv1.3 protocol:
+
+KEX groups: ffdhe2048, ffdhe3072, ffdhe4096, ffdhe6144, ffdhe8192, secp256r1 (NIST P-256), secp384r1 (NIST P-384), secp521r1 (NIST P-521), x25519, x448
+
+TLS_AES_256_GCM_SHA384
+TLS_CHACHA20_POLY1305_SHA256
+
+'Medium' cipher suites accepted by this service via the TLSv1.3 protocol:
+
+TLS_AES_128_GCM_SHA256
+
+No 'Weak' cipher suites accepted by this service via the TLSv1.3 protocol.
+
+No 'Null' cipher suites accepted by this service via the TLSv1.3 protocol.
+
+No 'Anonymous' cipher suites accepted by this service via the TLSv1.3 protocol.
+
+Server Key Exchange Group(s):
+TLSv1.3  112 bits  ffdhe2048
+TLSv1.3  128 bits  ffdhe3072
+TLSv1.3  152 bits  ffdhe4096
+TLSv1.3  176 bits  ffdhe6144
+TLSv1.3  192 bits  ffdhe8192
+TLSv1.3  128 bits  secp256r1 (NIST P-256)
+TLSv1.3  192 bits  secp384r1 (NIST P-384)
+TLSv1.3  256 bits  secp521r1 (NIST P-521)
+TLSv1.3  128 bits  x25519
+TLSv1.3  224 bits  x448
+TLSv1.2  128 bits  secp256r1 (NIST P-256)
+TLSv1.2  192 bits  secp384r1 (NIST P-384)
+TLSv1.2  256 bits  secp521r1 (NIST P-521)
+TLSv1.2  128 bits  x25519
+TLSv1.2  224 bits  x448
+
+
+",1.3.6.1.4.1.25623.1.0.802067,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,baf1d01c-d714-4041-bc96-5fbeb269f44c,"","","","Notes:
+
+  - As the VT 'SSL/TLS: Check Supported Cipher Suites' (OID: 1.3.6.1.4.1.25623.1.0.900234) might run
+  into a timeout the actual reporting of all accepted cipher suites takes place in this VT instead.
+
+  - SSLv2 ciphers are not getting reported as the protocol itself is deprecated, needs to be
+  considered as weak and is reported separately as deprecated.","
+Details:
+SSL/TLS: Report Supported Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.802067)
+Version used: 2026-03-13T05:54:58Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Safe/Secure Renegotiation Support Status","Checks and reports if a remote SSL/TLS service supports
+  safe/secure renegotiation.","Protocol Version | Safe/Secure Renegotiation Support Status
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SSLv3            | Unknown, Reason: Scanner failed to negotiate an SSL/TLS connection (Either the scanner or the remote host is probably not supporting / accepting this SSL/TLS protocol version).
+TLSv1.0          | Unknown, Reason: Scanner failed to negotiate an SSL/TLS connection (Either the scanner or the remote host is probably not supporting / accepting this SSL/TLS protocol version).
+TLSv1.1          | Unknown, Reason: Scanner failed to negotiate an SSL/TLS connection (Either the scanner or the remote host is probably not supporting / accepting this SSL/TLS protocol version).
+TLSv1.2          | Unknown, Reason: Scanner failed to negotiate an SSL/TLS connection (Either the scanner or the remote host is probably not supporting / accepting this SSL/TLS protocol version).
+TLSv1.3          | Disabled (The TLSv1.3 protocol generally doesn't support renegotiation so this is always reported as 'Disabled')
+",1.3.6.1.4.1.25623.1.0.117757,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,70dd1f2f-3641-46d3-808a-82084c53d069,"","","","","
+Details:
+SSL/TLS: Safe/Secure Renegotiation Support Status
+(OID: 1.3.6.1.4.1.25623.1.0.117757)
+Version used: 2026-03-13T05:54:58Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Untrusted Certificate Detection","Checks and reports if a remote SSL/TLS service is using a
+  certificate which is untrusted / the verification against the system wide trust store has failed.","The remote SSL/TLS server is using the following certificate(s) which failed the verification against the system wide trust store (serial:issuer):
+
+01:CN=AnyDesk Client (Server certificate)
+",1.3.6.1.4.1.25623.1.0.117764,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,1b90f8f7-061b-4612-b74f-6b286e3bb29d,"","","","","
+Details:
+SSL/TLS: Untrusted Certificate Detection
+(OID: 1.3.6.1.4.1.25623.1.0.117764)
+Version used: 2026-03-13T05:54:58Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,80,"","SSL/TLS: Version Detection","Enumeration and reporting of SSL/TLS protocol versions supported
+  by a remote service.","The remote SSL/TLS service supports the following SSL/TLS protocol version(s):
+
+TLSv1.2
+TLSv1.3
+",1.3.6.1.4.1.25623.1.0.105782,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,b755bf3d-e95c-4749-a6dc-cd0e68b43efc,"","","","","Sends multiple SSL/TLS client hello messages to the remote
+  service and attempts to determine the SSL/TLS protocol versions supported by the service from the
+  received SSL/TLS server hello message.
+
+  Notes:
+
+  - The supported SSL/TLS protocol versions included in the report of this VT are reported
+  independently from the allowed / supported SSL/TLS ciphers.
+
+  - Additional debug logging can be enabled by setting the preferences 'Log verbosity' to 'Debug'
+  and 'Debug level' to '1' within the VT 'Global variable settings'
+  (OID: 1.3.6.1.4.1.25623.1.0.12288). The relevant logs will end up in the scanner log file.
+Details:
+SSL/TLS: Version Detection
+(OID: 1.3.6.1.4.1.25623.1.0.105782)
+Version used: 2026-05-22T06:54:41Z
+","","","",""
+192.168.20.58,fedora,,,2.6,Low,80,"Mitigation","TCP Timestamps Information Disclosure","The remote host implements TCP timestamps and therefore allows
+  to compute the uptime.","It was detected that the host implements RFC1323/RFC7323.
+
+The following timestamps were retrieved with a delay of 1 seconds in-between:
+Packet 1: 742608721
+Packet 2: 1802562007
+",1.3.6.1.4.1.25623.1.0.80091,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,835ac408-3d61-4963-bbf3-c29f9c52bf06,"A side effect of this feature is that the uptime of the remote
+  host can sometimes be computed.","To disable TCP timestamps on linux add the line
+  'net.ipv4.tcp_timestamps = 0' to /etc/sysctl.conf. Execute 'sysctl -p' to apply the settings at
+  runtime.
+
+  To disable TCP timestamps on Windows execute 'netsh int tcp set global timestamps=disabled'
+
+  Starting with Windows Server 2008 and Vista, the timestamp can not be completely disabled.
+
+  The default behavior of the TCP/IP stack on this Systems is to not use the Timestamp options when
+  initiating TCP connections, but use them if the TCP peer that is initiating communication includes
+  them in their synchronize (SYN) segment.
+
+  See the references for more information.","TCP implementations that implement RFC1323/RFC7323.","The remote host implements TCP timestamps, as defined by
+  RFC1323/RFC7323.","Special IP packets are forged and sent with a little delay in
+  between to the target IP. The responses are searched for a timestamps. If found, the timestamps
+  are reported.
+Details:
+TCP Timestamps Information Disclosure
+(OID: 1.3.6.1.4.1.25623.1.0.80091)
+Version used: 2023-12-15T16:10:08Z
+","","","",""
+192.168.20.58,fedora,,,0.0,Log,80,"","Traceroute","Collect information about the network route and
+  network distance between the scanner host and the target host.","Network route from scanner (172.19.0.2) to target (192.168.20.58):
+
+172.19.0.2
+192.168.20.58
+
+Network distance between scanner and target: 2
+",1.3.6.1.4.1.25623.1.0.51662,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,bff0a989-ee7e-4246-8dd4-e72a82e2a61e,"","","","For internal networks, the distances are usually
+  small, often less than 4 hosts between scanner and target. For public targets the
+  distance is greater and might be 10 hosts or more.","A combination of the protocols ICMP and TCP is used
+  to determine the route. This method is applicable for IPv4 only and it is also known as
+  'traceroute'.
+Details:
+Traceroute
+(OID: 1.3.6.1.4.1.25623.1.0.51662)
+Version used: 2022-10-17T11:13:19Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,80,"","Unknown OS and Service Banner Reporting","This VT consolidates and reports the information collected by
+  the following VTs:
+
+  - Collect banner of unknown services (OID: 1.3.6.1.4.1.25623.1.0.11154)
+
+  - Service Detection (unknown) with nmap (OID: 1.3.6.1.4.1.25623.1.0.66286)
+
+  - Service Detection (wrapped) with nmap (OID: 1.3.6.1.4.1.25623.1.0.108525)
+
+  - OS Detection Consolidation and Reporting (OID: 1.3.6.1.4.1.25623.1.0.105937)
+
+  If you know any of the information reported here, please send the full output to
+  the referenced community forum.","Nmap service detection (unknown) result for this port: ssl|realserver
+
+This is a guess. A confident identification of the service was not possible.
+
+Hint: If you're running a recent nmap version try to run nmap with the following command: 'nmap -sV -Pn -p 7070 192.168.20.58' and submit a possible collected fingerprint to the nmap database.
+",1.3.6.1.4.1.25623.1.0.108441,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,85dee44b-f4bf-419e-8f45-3c97655e0394,"","","","","
+Details:
+Unknown OS and Service Banner Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.108441)
+Version used: 2023-06-22T10:34:15Z
+","","","",""
+192.168.20.58,fedora,5355,tcp,0.0,Log,80,"","Unknown OS and Service Banner Reporting","This VT consolidates and reports the information collected by
+  the following VTs:
+
+  - Collect banner of unknown services (OID: 1.3.6.1.4.1.25623.1.0.11154)
+
+  - Service Detection (unknown) with nmap (OID: 1.3.6.1.4.1.25623.1.0.66286)
+
+  - Service Detection (wrapped) with nmap (OID: 1.3.6.1.4.1.25623.1.0.108525)
+
+  - OS Detection Consolidation and Reporting (OID: 1.3.6.1.4.1.25623.1.0.105937)
+
+  If you know any of the information reported here, please send the full output to
+  the referenced community forum.","Nmap service detection (wrapped) result for this port: llmnr
+
+This is a guess. A confident identification of the service was not possible.
+
+Hint: If you're running a recent nmap version try to run nmap with the following command: 'nmap -sV -Pn -p 5355 192.168.20.58' and submit a possible collected fingerprint to the nmap database.
+",1.3.6.1.4.1.25623.1.0.108441,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,d249980a-33bd-4252-ac74-abbb7e267a85,"","","","","
+Details:
+Unknown OS and Service Banner Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.108441)
+Version used: 2023-06-22T10:34:15Z
+","","","",""
+192.168.20.58,fedora,8500,tcp,0.0,Log,80,"","Web Application Scanning Consolidation / Info Reporting","The script consolidates and reports various information for web
+  application (formerly called 'CGI') scanning.
+
+  This information is based on the following scripts / settings:
+
+  - HTTP-Version Detection (OID: 1.3.6.1.4.1.25623.1.0.100034)
+
+  - No 404 check (OID: 1.3.6.1.4.1.25623.1.0.10386)
+
+  - Web mirroring / webmirror.nasl (OID: 1.3.6.1.4.1.25623.1.0.10662)
+
+  - Directory Scanner / DDI_Directory_Scanner.nasl (OID: 1.3.6.1.4.1.25623.1.0.11032)
+
+  - The configured 'cgi_path' within the 'Scanner Preferences' of the scan config in use
+
+  - The configured 'Enable CGI scanning', 'Enable generic web application scanning' and
+  'Add historic /scripts and /cgi-bin to directories for CGI scanning' within the
+  'Global variable settings' of the scan config in use
+
+  If you think any of this information is wrong please report it to the referenced community
+  forum.","The Hostname/IP ""fedora"" was used to access the remote host.
+
+Generic web application scanning is disabled for this host via the ""Enable generic web application scanning"" option within the ""Global variable settings"" of the scan config in use.
+
+Requests to this service are done via HTTP/1.0.
+
+This service seems to be able to host PHP scripts.
+
+This service seems to be able to host ASP scripts.
+
+The User-Agent ""Mozilla/5.0 [en] (X11, U; OpenVAS-VT <version replaced>)"" was used to access the remote host.
+
+Historic /scripts and /cgi-bin are not added to the directories used for web application scanning. You can enable this again with the ""Add historic /scripts and /cgi-bin to directories for CGI scanning"" option within the ""Global variable settings"" of the scan config in use.
+
+A possible recursion was detected during web application scanning:
+
+The service is using a relative URL in one or more HTML references where e.g. /file1.html contains <a href=""subdir/file2.html""> and a subsequent request for subdir/file2.html is linking to subdir/file2.html. This would resolves to subdir/subdir/file2.html causing a recursion. To work around this counter-measures have been enabled but the service should be fixed as well to not use such problematic links. Below an excerpt of URLs is shown to help identify those issues.
+
+Syntax : URL (HTML link)
+
+http://fedora:8500/CFIDE/adminapi/.. (adminapi/)
+http://fedora:8500/CFIDE/adminapi/.. (administrator/)
+http://fedora:8500/CFIDE/adminapi/.. (classes/)
+http://fedora:8500/CFIDE/adminapi/.. (componentutils/)
+http://fedora:8500/CFIDE/adminapi/.. (debug/)
+
+The following directories were used for web application scanning:
+
+http://fedora:8500/
+http://fedora:8500/CFIDE
+http://fedora:8500/CFIDE/CFIDE
+http://fedora:8500/CFIDE/adminapi
+http://fedora:8500/CFIDE/adminapi/_datasource
+http://fedora:8500/CFIDE/adminapi/customtags
+http://fedora:8500/CFIDE/adminapi/customtags/resources
+http://fedora:8500/CFIDE/administrator
+http://fedora:8500/CFIDE/administrator/help
+http://fedora:8500/CFIDE/administrator/settings
+http://fedora:8500/CFIDE/cfide
+http://fedora:8500/CFIDE/classes
+http://fedora:8500/CFIDE/componentutils
+http://fedora:8500/CFIDE/componentutils/gatewaymenu
+http://fedora:8500/CFIDE/debug
+http://fedora:8500/CFIDE/debug/includes
+http://fedora:8500/CFIDE/scripts
+http://fedora:8500/CFIDE/scripts/ajax
+http://fedora:8500/CFIDE/scripts/ajax/FCKeditor
+http://fedora:8500/CFIDE/scripts/ajax/dump
+http://fedora:8500/CFIDE/scripts/ajax/ext
+http://fedora:8500/CFIDE/scripts/ajax/messages
+http://fedora:8500/CFIDE/scripts/ajax/package
+http://fedora:8500/CFIDE/scripts/ajax/resources
+http://fedora:8500/CFIDE/scripts/ajax/spry
+http://fedora:8500/CFIDE/scripts/ajax/yui
+http://fedora:8500/CFIDE/scripts/xsl
+http://fedora:8500/CFIDE/wizards
+http://fedora:8500/CFIDE/wizards/common
+http://fedora:8500/cfide
+http://fedora:8500/cfide/adminapi
+http://fedora:8500/cfide/adminapi/_datasource
+http://fedora:8500/cfide/adminapi/customtags
+http://fedora:8500/cfide/administrator
+http://fedora:8500/cfide/classes
+http://fedora:8500/cfide/componentutils
+http://fedora:8500/cfide/componentutils/gatewaymenu
+http://fedora:8500/cfide/debug
+http://fedora:8500/cfide/debug/includes
+http://fedora:8500/cfide/scripts
+http://fedora:8500/cfide/scripts/ajax
+http://fedora:8500/cfide/scripts/ajax/FCKeditor
+http://fedora:8500/cfide/scripts/ajax/dump
+http://fedora:8500/cfide/scripts/ajax/ext
+http://fedora:8500/cfide/scripts/ajax/messages
+http://fedora:8500/cfide/scripts/ajax/package
+http://fedora:8500/cfide/scripts/ajax/spry
+http://fedora:8500/cfide/scripts/ajax/yui
+http://fedora:8500/cfide/scripts/xsl
+http://fedora:8500/cfide/wizards
+http://fedora:8500/cfide/wizards/common
+http://fedora:8500/flex2gateway
+http://fedora:8500/flex2gateway/cfamfpolling
+http://fedora:8500/flex2gateway/http
+
+While this is not, in and of itself, a bug, you should manually inspect these directories to ensure that they are in compliance with company security standards
+
+The following directories were excluded from web application scanning because the ""Regex pattern to exclude directories from CGI scanning"" setting of the VT ""Global variable settings"" (OID: 1.3.6.1.4.1.25623.1.0.12288) for this scan was: ""/(index\.php|image|img|css|js$|js/|javascript|style|theme|icon|jquery|graphic|grafik|picture|bilder|thumbnail|media/|skins?/)""
+
+http://fedora:8500/CFIDE/administrator/images
+http://fedora:8500/CFIDE/images
+http://fedora:8500/CFIDE/images/skins
+http://fedora:8500/CFIDE/scripts/css
+http://fedora:8500/cfide/administrator/images
+http://fedora:8500/cfide/images
+http://fedora:8500/cfide/images/skins
+http://fedora:8500/cfide/scripts/css
+
+Directory listing/indexing found at:
+
+http://fedora:8500/
+http://fedora:8500/CFIDE/
+http://fedora:8500/CFIDE/..
+http://fedora:8500/CFIDE/adminapi/
+http://fedora:8500/CFIDE/adminapi/..
+http://fedora:8500/CFIDE/adminapi/_datasource/
+http://fedora:8500/CFIDE/adminapi/_datasource/..
+http://fedora:8500/CFIDE/adminapi/customtags/
+http://fedora:8500/CFIDE/classes/
+http://fedora:8500/CFIDE/classes/..
+http://fedora:8500/CFIDE/componentutils/
+http://fedora:8500/CFIDE/componentutils/..
+http://fedora:8500/CFIDE/componentutils/gatewaymenu/
+http://fedora:8500/CFIDE/debug/
+http://fedora:8500/CFIDE/debug/..
+http://fedora:8500/CFIDE/debug/includes/
+http://fedora:8500/CFIDE/images/
+http://fedora:8500/CFIDE/images/..
+http://fedora:8500/CFIDE/images/skins/
+http://fedora:8500/CFIDE/scripts/
+http://fedora:8500/CFIDE/scripts/..
+http://fedora:8500/CFIDE/scripts/ajax/
+http://fedora:8500/CFIDE/scripts/css/
+http://fedora:8500/CFIDE/scripts/xsl/
+http://fedora:8500/CFIDE/wizards/
+http://fedora:8500/CFIDE/wizards/..
+http://fedora:8500/CFIDE/wizards/common/
+http://fedora:8500/cfide/
+http://fedora:8500/cfide/..
+http://fedora:8500/cfide/adminapi/
+http://fedora:8500/cfide/adminapi/..
+http://fedora:8500/cfide/adminapi/_datasource/
+http://fedora:8500/cfide/adminapi/customtags/
+http://fedora:8500/cfide/classes/
+http://fedora:8500/cfide/classes/..
+http://fedora:8500/cfide/componentutils/
+http://fedora:8500/cfide/componentutils/..
+http://fedora:8500/cfide/componentutils/gatewaymenu/
+http://fedora:8500/cfide/debug/
+http://fedora:8500/cfide/debug/..
+http://fedora:8500/cfide/debug/includes/
+http://fedora:8500/cfide/images/
+http://fedora:8500/cfide/images/..
+http://fedora:8500/cfide/images/skins/
+http://fedora:8500/cfide/scripts/
+http://fedora:8500/cfide/scripts/..
+http://fedora:8500/cfide/scripts/ajax/
+http://fedora:8500/cfide/scripts/css/
+http://fedora:8500/cfide/scripts/xsl/
+http://fedora:8500/cfide/wizards/
+http://fedora:8500/cfide/wizards/..
+http://fedora:8500/cfide/wizards/common/
+
+The ""Number of pages to mirror"" setting (Current: 200) of the VT ""Web mirroring"" (OID: 1.3.6.1.4.1.25623.1.0.10662) was reached. Raising this limit allows to mirror this host more thoroughly but might increase the scanning time.
+
+The following CGIs were discovered:
+
+Syntax : cginame (arguments [default value])
+
+http://fedora:8500/CFIDE/componentutils/_component_cfcToHTML.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/CFIDE/componentutils/_component_cfcToMCDL.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/CFIDE/componentutils/_component_style.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/CFIDE/componentutils/_component_utils.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/CFIDE/componentutils/cfcexplorer.cfc (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/CFIDE/componentutils/cfcexplorer_utils.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/CFIDE/componentutils/componentdetail.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/CFIDE/componentutils/componentdoc.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/CFIDE/componentutils/componentlist.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/CFIDE/componentutils/login.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/CFIDE/componentutils/packagelist.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/CFIDE/componentutils/utils.cfc (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/cfide/componentutils/_component_cfcToHTML.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/cfide/componentutils/_component_cfcToMCDL.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/cfide/componentutils/_component_style.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/cfide/componentutils/_component_utils.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/cfide/componentutils/cfcexplorer.cfc (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/cfide/componentutils/cfcexplorer_utils.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/cfide/componentutils/componentdetail.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/cfide/componentutils/componentdoc.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/cfide/componentutils/componentlist.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/cfide/componentutils/login.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/cfide/componentutils/packagelist.cfm (j_password_required [Password Required] submit [Login] j_password [] )
+http://fedora:8500/cfide/componentutils/utils.cfc (j_password_required [Password Required] submit [Login] j_password [] )
+",1.3.6.1.4.1.25623.1.0.111038,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-15T13:01:25Z,7d5a099d-9e76-4e2b-8d08-2fe51a0251d3,"","","","","
+Details:
+Web Application Scanning Consolidation / Info Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.111038)
+Version used: 2026-02-24T05:57:09Z
+","","","",""

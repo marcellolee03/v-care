@@ -95,7 +95,6 @@ def call_claude_haiku(system_prompt: str, request: str):
             {'role': 'user', 'content': request},
         ],
         stream=False,
-        reasoning_effort='xhigh',
     )
 
 
@@ -107,7 +106,6 @@ def call_claude_sonnet(system_prompt: str, request: str):
             {'role': 'user', 'content': request},
         ],
         stream=False,
-        reasoning_effort='xhigh',
     )
 
 
