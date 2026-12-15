@@ -7,9 +7,21 @@ import json
 import re
 from contextlib import suppress
 from pathlib import Path
-from typing import Any
+from typing import TypedDict, cast
 
 SOURCES = ("web", "vulhub", "pop_vm")
+
+type JSONValue = bool | int | float | str | None | list[JSONValue] | dict[str, JSONValue]
+
+
+class VulnerabilityRecord(TypedDict):
+    name: str
+    source: str
+    nvt_oid: str | None
+    has_oid: bool
+    has_cve: bool
+    environment_details: JSONValue
+    vulnerability_details: dict[str, str | None] | None
 
 
 def load_vulnerabilities(
@@ -19,7 +31,7 @@ def load_vulnerabilities(
     has_oid: bool | None = None,
     has_cve: bool | None = None,
     has_env: bool | None = None,
-) -> list[dict[str, Any]]:
+) -> list[VulnerabilityRecord]:
     """Return all records, or only records matching requested criteria."""
 
     root = Path(data_root) if data_root is not None else _default_data_root()
@@ -76,7 +88,7 @@ def _folders(
     return [folder_map[name] for name in names]
 
 
-def _read_folder(folder: Path) -> dict[str, Any]:
+def _read_folder(folder: Path) -> VulnerabilityRecord:
     report = _read_report(folder / "report.csv")
     oid = report.get("NVT OID") if report is not None else None
     if report is not None and not oid:
@@ -104,14 +116,15 @@ def _read_report(path: Path) -> dict[str, str | None] | None:
     if not path.is_file():
         return None
     with path.open("r", encoding="utf-8-sig", newline="") as file:
-        return next(csv.DictReader(file), {})
+        empty_report: dict[str, str | None] = {}
+        return next(csv.DictReader(file), empty_report)
 
 
-def _read_environment_info(folder: Path) -> dict[str, Any] | None:
+def _read_environment_info(folder: Path) -> JSONValue:
     """Read the environment JSON if available."""
     json_path = folder / "environment_info.json"
     if json_path.is_file():
         with suppress(OSError, ValueError, RecursionError):
-            return json.loads(json_path.read_text(encoding="utf-8"))
+            return cast(JSONValue, json.loads(json_path.read_text(encoding="utf-8")))
 
     return None

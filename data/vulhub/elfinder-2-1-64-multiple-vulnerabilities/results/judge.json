@@ -1,0 +1,12 @@
+[
+  {
+    "author": "claude_haiku",
+    "fixes_vulnerability": true,
+    "strategy": "patch_update"
+  },
+  {
+    "author": "deepseek_flash",
+    "fixes_vulnerability": false,
+    "strategy": "patch_update"
+  }
+]

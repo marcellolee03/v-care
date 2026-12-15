@@ -1,0 +1,524 @@
+IP,Hostname,Port,Port Protocol,CVSS,Severity,QoD,Solution Type,NVT Name,Summary,Specific Result,NVT OID,CVEs,Task ID,Task Name,Timestamp,Result ID,Impact,Solution,Affected Software/OS,Vulnerability Insight,Vulnerability Detection Method,Product Detection Result,BIDs,CERTs,Other References
+192.168.20.58,fedora,,,0.0,Log,80,"","CPE Inventory","This routine uses information collected by other routines about
+  CPE identities of operating systems, services and applications detected during the scan.
+
+  Note: Some CPEs for specific products might show up twice or more in the output. Background:
+
+  After a product got renamed or a specific vendor was acquired by another one it might happen that
+  a product gets a new CPE within the NVD CPE Dictionary but older entries are kept with the older
+  CPE.","192.168.20.58|cpe:/a:ietf:transport_layer_security:1.2
+192.168.20.58|cpe:/a:ietf:transport_layer_security:1.3
+192.168.20.58|cpe:/o:linux:kernel
+
+",1.3.6.1.4.1.25623.1.0.810002,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,11ba79d7-7ac2-4480-8c23-8a343b5c8eb9,"","","","","
+Details:
+CPE Inventory
+(OID: 1.3.6.1.4.1.25623.1.0.810002)
+Version used: 2022-07-27T10:11:28Z
+","","","",""
+192.168.20.58,fedora,,,0.0,Log,80,"","Hostname Determination Reporting","The script reports information on how the hostname of the target
+  was determined.","Hostname determination for IP 192.168.20.58:
+
+Hostname|Source
+fedora|Reverse-DNS
+",1.3.6.1.4.1.25623.1.0.108449,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,d1bdc73f-aa3c-4d88-b5bf-1239b31d4551,"","","","","
+Details:
+Hostname Determination Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.108449)
+Version used: 2022-07-27T10:11:28Z
+","","","",""
+192.168.20.58,fedora,,,2.1,Low,80,"Mitigation","ICMP Timestamp Reply Information Disclosure","The remote host responded to an ICMP timestamp request.","The following response / ICMP packet has been received:
+- ICMP Type: 14
+- ICMP Code: 0
+",1.3.6.1.4.1.25623.1.0.103190,"CVE-1999-0524",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,27a91620-4426-40b3-9788-58e7f06f203d,"This information could theoretically be used to exploit weak
+  time-based random number generators in other services.","Various mitigations are possible:
+
+  - Disable the support for ICMP timestamp on the remote host completely
+
+  - Protect the remote host by a firewall, and block ICMP packets passing through the firewall in
+  either direction (either completely or only for untrusted networks)","","The Timestamp Reply is an ICMP message which replies to a
+  Timestamp message. It consists of the originating timestamp sent by the sender of the Timestamp as
+  well as a receive timestamp and a transmit timestamp.","Sends an ICMP Timestamp (Type 13) request and checks if a
+  Timestamp Reply (Type 14) is received.
+Details:
+ICMP Timestamp Reply Information Disclosure
+(OID: 1.3.6.1.4.1.25623.1.0.103190)
+Version used: 2025-01-21T05:37:33Z
+","","","DFN-CERT-2014-0658,CB-K15/1514,CB-K14/0632",""
+192.168.20.58,fedora,,,0.0,Log,80,"","OS Detection Consolidation and Reporting","This script consolidates the OS information detected by several
+  VTs and tries to find the best matching OS.
+
+  Furthermore it reports all previously collected information leading to this best matching OS. It
+  also reports possible additional information which might help to improve the OS detection.
+
+  If any of this information is wrong or could be improved please consider to report these to the
+  referenced community forum.","Best matching OS:
+
+OS:           Linux Kernel
+CPE:          cpe:/o:linux:kernel
+Found by VT:  1.3.6.1.4.1.25623.1.0.102002 (Operating System (OS) Detection (ICMP))
+Concluded from ICMP based OS fingerprint
+Setting key ""Host/runs_unixoide"" based on this information
+",1.3.6.1.4.1.25623.1.0.105937,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,2c57f296-c357-480b-a7df-7e71414a7bb7,"","","","","
+Details:
+OS Detection Consolidation and Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.105937)
+Version used: 2026-07-31T06:37:17Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,80,"","Services","This plugin performs service detection.","A TLScustom server answered on this port
+
+",1.3.6.1.4.1.25623.1.0.10330,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,d1351b24-c202-410a-8ace-1f1c81073ee3,"","","","This plugin attempts to guess which service is running on the
+  remote port(s). For instance, it searches for a web server which could listen on another port than
+  80 or 443 and makes this information available for other check routines.","
+Details:
+Services
+(OID: 1.3.6.1.4.1.25623.1.0.10330)
+Version used: 2025-03-05T05:38:53Z
+","","","",""
+192.168.20.58,fedora,5355,tcp,0.0,Log,80,"","Services","This plugin performs service detection.","The service closed the connection after 10 seconds without sending any data
+It might be protected by some TCP wrapper
+
+",1.3.6.1.4.1.25623.1.0.10330,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,749bc4bc-573d-48ad-af0d-3bf0f0321e72,"","","","This plugin attempts to guess which service is running on the
+  remote port(s). For instance, it searches for a web server which could listen on another port than
+  80 or 443 and makes this information available for other check routines.","
+Details:
+Services
+(OID: 1.3.6.1.4.1.25623.1.0.10330)
+Version used: 2025-03-05T05:38:53Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Certificate - Self-Signed Certificate Detection","The SSL/TLS certificate on this port is self-signed.","The certificate of the remote service is self signed.
+
+Certificate details:
+fingerprint (SHA-1)             | ADCBB36554BDBE62D221D78766CB3B9267C44986
+fingerprint (SHA-256)           | 1F7A8B3A2EED111A27EE5571C9879DB45AD2A91D700A4E4970A15FEAEEA0866A
+issued by                       | CN=AnyDesk Client
+public key algorithm            | RSA
+public key size (bits)          | 2048
+serial                          | 01
+signature algorithm             | sha256WithRSAEncryption
+subject                         | CN=AnyDesk Client
+subject alternative names (SAN) | None
+valid from                      | 2026-11-23 16:40:34 UTC
+valid until                     | 2076-11-10 16:40:34 UTC
+",1.3.6.1.4.1.25623.1.0.103140,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,944f59c8-440c-4db0-91fa-8e8e8df8e360,"","","","","Detects and reports if the issuer's distinguished name of the
+  certificate is exactly the same as the subject's distinguished name.
+Details:
+SSL/TLS: Certificate - Self-Signed Certificate Detection
+(OID: 1.3.6.1.4.1.25623.1.0.103140)
+Version used: 2026-03-13T05:54:58Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Collect and Report Certificate Details
+(OID: 1.3.6.1.4.1.25623.1.0.103692)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Certificate - Subject Common Name Does Not Match Server FQDN","The SSL/TLS certificate contains a common name (CN) that does not match the hostname.","The certificate of the remote service contains a common name (CN) that does not match the hostname ""fedora"".
+
+Certificate details:
+fingerprint (SHA-1)             | ADCBB36554BDBE62D221D78766CB3B9267C44986
+fingerprint (SHA-256)           | 1F7A8B3A2EED111A27EE5571C9879DB45AD2A91D700A4E4970A15FEAEEA0866A
+issued by                       | CN=AnyDesk Client
+public key algorithm            | RSA
+public key size (bits)          | 2048
+serial                          | 01
+signature algorithm             | sha256WithRSAEncryption
+subject                         | CN=AnyDesk Client
+subject alternative names (SAN) | None
+valid from                      | 2026-11-23 16:40:34 UTC
+valid until                     | 2076-11-10 16:40:34 UTC
+",1.3.6.1.4.1.25623.1.0.103141,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,410bdbea-d8ed-4bbb-80ea-34ba7785c7ad,"","","","","
+Details:
+SSL/TLS: Certificate - Subject Common Name Does Not Match Server FQDN
+(OID: 1.3.6.1.4.1.25623.1.0.103141)
+Version used: 2026-03-13T05:54:58Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Collect and Report Certificate Details
+(OID: 1.3.6.1.4.1.25623.1.0.103692)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,99,"Mitigation","SSL/TLS: Certificate Too Long Valid","The remote server's SSL/TLS certificate expiration date is too
+  far in the future.","The certificate of the remote service is valid for more than 15 years from now and will expire on 2076-11-10 16:40:34.
+
+Certificate details:
+fingerprint (SHA-1)             | ADCBB36554BDBE62D221D78766CB3B9267C44986
+fingerprint (SHA-256)           | 1F7A8B3A2EED111A27EE5571C9879DB45AD2A91D700A4E4970A15FEAEEA0866A
+issued by                       | CN=AnyDesk Client
+public key algorithm            | RSA
+public key size (bits)          | 2048
+serial                          | 01
+signature algorithm             | sha256WithRSAEncryption
+subject                         | CN=AnyDesk Client
+subject alternative names (SAN) | None
+valid from                      | 2026-11-23 16:40:34 UTC
+valid until                     | 2076-11-10 16:40:34 UTC
+",1.3.6.1.4.1.25623.1.0.103958,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,f9c7d3e1-668c-4856-a858-8c003f91e66e,"","Replace the SSL/TLS certificate by a new one.","","This script checks expiry dates of certificates associated with
+  SSL/TLS-enabled services on the target and reports whether any do not have a reasonable expiration
+  date.","
+Details:
+SSL/TLS: Certificate Too Long Valid
+(OID: 1.3.6.1.4.1.25623.1.0.103958)
+Version used: 2026-03-13T05:54:58Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Collect and Report Certificate Details
+(OID: 1.3.6.1.4.1.25623.1.0.103692)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,80,"","SSL/TLS: Client Certificate Required","The remote SSL/TLS service requires an SSL/TLS client
+  certificate.","The remote SSL/TLS service requires a client certificate when accessing it via the following SSL/TLS protocol version(s):
+
+TLSv1.2
+",1.3.6.1.4.1.25623.1.0.117810,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,355b2627-9bfd-4484-90cc-67db23e59eda,"","","","","Sends multiple connection requests to the remote SSL/TLS
+  service and attempts to determine if the service requires an SSL/TLS client certificate.
+Details:
+SSL/TLS: Client Certificate Required
+(OID: 1.3.6.1.4.1.25623.1.0.117810)
+Version used: 2024-09-27T05:05:23Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Collect and Report Certificate Details","This script collects and reports the details of all SSL/TLS
+  certificates.
+
+  This data will be used by other tests to verify server certificates.","The following certificate details of the remote service were collected.
+
+Certificate details:
+fingerprint (SHA-1)             | ADCBB36554BDBE62D221D78766CB3B9267C44986
+fingerprint (SHA-256)           | 1F7A8B3A2EED111A27EE5571C9879DB45AD2A91D700A4E4970A15FEAEEA0866A
+issued by                       | CN=AnyDesk Client
+public key algorithm            | RSA
+public key size (bits)          | 2048
+serial                          | 01
+signature algorithm             | sha256WithRSAEncryption
+subject                         | CN=AnyDesk Client
+subject alternative names (SAN) | None
+valid from                      | 2026-11-23 16:40:34 UTC
+valid until                     | 2076-11-10 16:40:34 UTC
+",1.3.6.1.4.1.25623.1.0.103692,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,2d2b778a-d906-42cd-b7f2-af330da76e78,"","","","","
+Details:
+SSL/TLS: Collect and Report Certificate Details
+(OID: 1.3.6.1.4.1.25623.1.0.103692)
+Version used: 2026-04-17T15:51:27Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Report Medium Cipher Suites","This routine reports all Medium SSL/TLS cipher suites accepted
+  by a service.","'Medium' cipher suites accepted by this service via the TLSv1.2 protocol:
+
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_RSA_WITH_AES_128_CBC_SHA
+TLS_RSA_WITH_AES_128_CBC_SHA256
+TLS_RSA_WITH_AES_128_GCM_SHA256
+TLS_RSA_WITH_AES_256_CBC_SHA
+TLS_RSA_WITH_AES_256_CBC_SHA256
+TLS_RSA_WITH_AES_256_GCM_SHA384
+
+'Medium' cipher suites accepted by this service via the TLSv1.3 protocol:
+
+TLS_AES_128_GCM_SHA256
+
+
+",1.3.6.1.4.1.25623.1.0.902816,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,7843f4ba-8a1b-4d5e-9538-3d041e096279,"","","","Any cipher suite considered to be secure for only the next 10
+  years is considered as medium.","
+Details:
+SSL/TLS: Report Medium Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.902816)
+Version used: 2024-09-27T05:05:23Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Report Supported Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.802067)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Report Non Weak Cipher Suites","This routine reports all Non Weak SSL/TLS cipher suites
+  accepted by a service.","'Non Weak' cipher suites accepted by this service via the TLSv1.2 protocol:
+
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+TLS_RSA_WITH_AES_128_CBC_SHA
+TLS_RSA_WITH_AES_128_CBC_SHA256
+TLS_RSA_WITH_AES_128_GCM_SHA256
+TLS_RSA_WITH_AES_256_CBC_SHA
+TLS_RSA_WITH_AES_256_CBC_SHA256
+TLS_RSA_WITH_AES_256_GCM_SHA384
+
+'Non Weak' cipher suites accepted by this service via the TLSv1.3 protocol:
+
+TLS_AES_128_GCM_SHA256
+TLS_AES_256_GCM_SHA384
+TLS_CHACHA20_POLY1305_SHA256
+
+
+",1.3.6.1.4.1.25623.1.0.103441,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,b75596a0-92e8-4adc-b738-ad01d8b8ee04,"","","","","
+Details:
+SSL/TLS: Report Non Weak Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.103441)
+Version used: 2024-09-27T05:05:23Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Report Supported Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.802067)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Report Perfect Forward Secrecy (PFS) Cipher Suites","This routine reports all SSL/TLS cipher suites accepted by a
+  service which are supporting Perfect Forward Secrecy (PFS).","Cipher suites supporting Perfect Forward Secrecy (PFS) are accepted by this service via the TLSv1.2 protocol:
+
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+
+Cipher suites supporting Perfect Forward Secrecy (PFS) are accepted by this service via the TLSv1.3 protocol:
+
+TLS_AES_128_GCM_SHA256
+TLS_AES_256_GCM_SHA384
+TLS_CHACHA20_POLY1305_SHA256
+
+
+",1.3.6.1.4.1.25623.1.0.105018,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,3da5cbe6-fce3-4fff-aa5e-603c9b07f573,"","","","","
+Details:
+SSL/TLS: Report Perfect Forward Secrecy (PFS) Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.105018)
+Version used: 2026-03-13T05:54:58Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Report Supported Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.802067)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Report Supported Cipher Suites","This routine reports all SSL/TLS cipher suites accepted by a
+  service.","'Strong' cipher suites accepted by this service via the TLSv1.2 protocol:
+
+KEX groups: secp256r1 (NIST P-256), secp384r1 (NIST P-384), secp521r1 (NIST P-521), x25519, x448
+
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA
+TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+
+'Medium' cipher suites accepted by this service via the TLSv1.2 protocol:
+
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_RSA_WITH_AES_128_CBC_SHA
+TLS_RSA_WITH_AES_128_CBC_SHA256
+TLS_RSA_WITH_AES_128_GCM_SHA256
+TLS_RSA_WITH_AES_256_CBC_SHA
+TLS_RSA_WITH_AES_256_CBC_SHA256
+TLS_RSA_WITH_AES_256_GCM_SHA384
+
+No 'Weak' cipher suites accepted by this service via the TLSv1.2 protocol.
+
+No 'Null' cipher suites accepted by this service via the TLSv1.2 protocol.
+
+No 'Anonymous' cipher suites accepted by this service via the TLSv1.2 protocol.
+
+'Strong' cipher suites accepted by this service via the TLSv1.3 protocol:
+
+KEX groups: ffdhe2048, ffdhe3072, ffdhe4096, ffdhe6144, ffdhe8192, secp256r1 (NIST P-256), secp384r1 (NIST P-384), secp521r1 (NIST P-521), x25519, x448
+
+TLS_AES_256_GCM_SHA384
+TLS_CHACHA20_POLY1305_SHA256
+
+'Medium' cipher suites accepted by this service via the TLSv1.3 protocol:
+
+TLS_AES_128_GCM_SHA256
+
+No 'Weak' cipher suites accepted by this service via the TLSv1.3 protocol.
+
+No 'Null' cipher suites accepted by this service via the TLSv1.3 protocol.
+
+No 'Anonymous' cipher suites accepted by this service via the TLSv1.3 protocol.
+
+Server Key Exchange Group(s):
+TLSv1.3  112 bits  ffdhe2048
+TLSv1.3  128 bits  ffdhe3072
+TLSv1.3  152 bits  ffdhe4096
+TLSv1.3  176 bits  ffdhe6144
+TLSv1.3  192 bits  ffdhe8192
+TLSv1.3  128 bits  secp256r1 (NIST P-256)
+TLSv1.3  192 bits  secp384r1 (NIST P-384)
+TLSv1.3  256 bits  secp521r1 (NIST P-521)
+TLSv1.3  128 bits  x25519
+TLSv1.3  224 bits  x448
+TLSv1.2  128 bits  secp256r1 (NIST P-256)
+TLSv1.2  192 bits  secp384r1 (NIST P-384)
+TLSv1.2  256 bits  secp521r1 (NIST P-521)
+TLSv1.2  128 bits  x25519
+TLSv1.2  224 bits  x448
+
+
+",1.3.6.1.4.1.25623.1.0.802067,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,029f3b83-1cb3-42fd-81af-bd69f734d7ba,"","","","Notes:
+
+  - As the VT 'SSL/TLS: Check Supported Cipher Suites' (OID: 1.3.6.1.4.1.25623.1.0.900234) might run
+  into a timeout the actual reporting of all accepted cipher suites takes place in this VT instead.
+
+  - SSLv2 ciphers are not getting reported as the protocol itself is deprecated, needs to be
+  considered as weak and is reported separately as deprecated.","
+Details:
+SSL/TLS: Report Supported Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.802067)
+Version used: 2026-03-13T05:54:58Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Safe/Secure Renegotiation Support Status","Checks and reports if a remote SSL/TLS service supports
+  safe/secure renegotiation.","Protocol Version | Safe/Secure Renegotiation Support Status
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SSLv3            | Unknown, Reason: Scanner failed to negotiate an SSL/TLS connection (Either the scanner or the remote host is probably not supporting / accepting this SSL/TLS protocol version).
+TLSv1.0          | Unknown, Reason: Scanner failed to negotiate an SSL/TLS connection (Either the scanner or the remote host is probably not supporting / accepting this SSL/TLS protocol version).
+TLSv1.1          | Unknown, Reason: Scanner failed to negotiate an SSL/TLS connection (Either the scanner or the remote host is probably not supporting / accepting this SSL/TLS protocol version).
+TLSv1.2          | Unknown, Reason: Scanner failed to negotiate an SSL/TLS connection (Either the scanner or the remote host is probably not supporting / accepting this SSL/TLS protocol version).
+TLSv1.3          | Disabled (The TLSv1.3 protocol generally doesn't support renegotiation so this is always reported as 'Disabled')
+",1.3.6.1.4.1.25623.1.0.117757,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,cac12c85-e9bc-4917-925a-eb632f0c502c,"","","","","
+Details:
+SSL/TLS: Safe/Secure Renegotiation Support Status
+(OID: 1.3.6.1.4.1.25623.1.0.117757)
+Version used: 2026-03-13T05:54:58Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Untrusted Certificate Detection","Checks and reports if a remote SSL/TLS service is using a
+  certificate which is untrusted / the verification against the system wide trust store has failed.","The remote SSL/TLS server is using the following certificate(s) which failed the verification against the system wide trust store (serial:issuer):
+
+01:CN=AnyDesk Client (Server certificate)
+",1.3.6.1.4.1.25623.1.0.117764,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,e0783700-7cb6-4dd9-b066-538f59c5a7ba,"","","","","
+Details:
+SSL/TLS: Untrusted Certificate Detection
+(OID: 1.3.6.1.4.1.25623.1.0.117764)
+Version used: 2026-03-13T05:54:58Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,80,"","SSL/TLS: Version Detection","Enumeration and reporting of SSL/TLS protocol versions supported
+  by a remote service.","The remote SSL/TLS service supports the following SSL/TLS protocol version(s):
+
+TLSv1.2
+TLSv1.3
+",1.3.6.1.4.1.25623.1.0.105782,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,e9691793-47a4-4cc7-a2b9-5f08562db64b,"","","","","Sends multiple SSL/TLS client hello messages to the remote
+  service and attempts to determine the SSL/TLS protocol versions supported by the service from the
+  received SSL/TLS server hello message.
+
+  Notes:
+
+  - The supported SSL/TLS protocol versions included in the report of this VT are reported
+  independently from the allowed / supported SSL/TLS ciphers.
+
+  - Additional debug logging can be enabled by setting the preferences 'Log verbosity' to 'Debug'
+  and 'Debug level' to '1' within the VT 'Global variable settings'
+  (OID: 1.3.6.1.4.1.25623.1.0.12288). The relevant logs will end up in the scanner log file.
+Details:
+SSL/TLS: Version Detection
+(OID: 1.3.6.1.4.1.25623.1.0.105782)
+Version used: 2026-05-22T06:54:41Z
+","","","",""
+192.168.20.58,fedora,,,2.6,Low,80,"Mitigation","TCP Timestamps Information Disclosure","The remote host implements TCP timestamps and therefore allows
+  to compute the uptime.","It was detected that the host implements RFC1323/RFC7323.
+
+The following timestamps were retrieved with a delay of 1 seconds in-between:
+Packet 1: 1338991616
+Packet 2: 377148023
+",1.3.6.1.4.1.25623.1.0.80091,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,bc462bdb-f874-4a60-9908-ca8310b5287f,"A side effect of this feature is that the uptime of the remote
+  host can sometimes be computed.","To disable TCP timestamps on linux add the line
+  'net.ipv4.tcp_timestamps = 0' to /etc/sysctl.conf. Execute 'sysctl -p' to apply the settings at
+  runtime.
+
+  To disable TCP timestamps on Windows execute 'netsh int tcp set global timestamps=disabled'
+
+  Starting with Windows Server 2008 and Vista, the timestamp can not be completely disabled.
+
+  The default behavior of the TCP/IP stack on this Systems is to not use the Timestamp options when
+  initiating TCP connections, but use them if the TCP peer that is initiating communication includes
+  them in their synchronize (SYN) segment.
+
+  See the references for more information.","TCP implementations that implement RFC1323/RFC7323.","The remote host implements TCP timestamps, as defined by
+  RFC1323/RFC7323.","Special IP packets are forged and sent with a little delay in
+  between to the target IP. The responses are searched for a timestamps. If found, the timestamps
+  are reported.
+Details:
+TCP Timestamps Information Disclosure
+(OID: 1.3.6.1.4.1.25623.1.0.80091)
+Version used: 2023-12-15T16:10:08Z
+","","","",""
+192.168.20.58,fedora,,,0.0,Log,80,"","Traceroute","Collect information about the network route and
+  network distance between the scanner host and the target host.","Network route from scanner (172.19.0.2) to target (192.168.20.58):
+
+172.19.0.2
+192.168.20.58
+
+Network distance between scanner and target: 2
+",1.3.6.1.4.1.25623.1.0.51662,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,93b6c866-2de9-4a1d-b45d-1deac8954a74,"","","","For internal networks, the distances are usually
+  small, often less than 4 hosts between scanner and target. For public targets the
+  distance is greater and might be 10 hosts or more.","A combination of the protocols ICMP and TCP is used
+  to determine the route. This method is applicable for IPv4 only and it is also known as
+  'traceroute'.
+Details:
+Traceroute
+(OID: 1.3.6.1.4.1.25623.1.0.51662)
+Version used: 2022-10-17T11:13:19Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,80,"","Unknown OS and Service Banner Reporting","This VT consolidates and reports the information collected by
+  the following VTs:
+
+  - Collect banner of unknown services (OID: 1.3.6.1.4.1.25623.1.0.11154)
+
+  - Service Detection (unknown) with nmap (OID: 1.3.6.1.4.1.25623.1.0.66286)
+
+  - Service Detection (wrapped) with nmap (OID: 1.3.6.1.4.1.25623.1.0.108525)
+
+  - OS Detection Consolidation and Reporting (OID: 1.3.6.1.4.1.25623.1.0.105937)
+
+  If you know any of the information reported here, please send the full output to
+  the referenced community forum.","Nmap service detection (unknown) result for this port: ssl|realserver
+
+This is a guess. A confident identification of the service was not possible.
+
+Hint: If you're running a recent nmap version try to run nmap with the following command: 'nmap -sV -Pn -p 7070 192.168.20.58' and submit a possible collected fingerprint to the nmap database.
+",1.3.6.1.4.1.25623.1.0.108441,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,177e263c-43b3-466e-b6cf-aef3475acba5,"","","","","
+Details:
+Unknown OS and Service Banner Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.108441)
+Version used: 2023-06-22T10:34:15Z
+","","","",""
+192.168.20.58,fedora,5355,tcp,0.0,Log,80,"","Unknown OS and Service Banner Reporting","This VT consolidates and reports the information collected by
+  the following VTs:
+
+  - Collect banner of unknown services (OID: 1.3.6.1.4.1.25623.1.0.11154)
+
+  - Service Detection (unknown) with nmap (OID: 1.3.6.1.4.1.25623.1.0.66286)
+
+  - Service Detection (wrapped) with nmap (OID: 1.3.6.1.4.1.25623.1.0.108525)
+
+  - OS Detection Consolidation and Reporting (OID: 1.3.6.1.4.1.25623.1.0.105937)
+
+  If you know any of the information reported here, please send the full output to
+  the referenced community forum.","Nmap service detection (wrapped) result for this port: llmnr
+
+This is a guess. A confident identification of the service was not possible.
+
+Hint: If you're running a recent nmap version try to run nmap with the following command: 'nmap -sV -Pn -p 5355 192.168.20.58' and submit a possible collected fingerprint to the nmap database.
+",1.3.6.1.4.1.25623.1.0.108441,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T15:48:42Z,779b9967-024b-4174-be7a-aaf5039896e4,"","","","","
+Details:
+Unknown OS and Service Banner Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.108441)
+Version used: 2023-06-22T10:34:15Z
+","","","",""

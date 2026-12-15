@@ -18,7 +18,7 @@ type GeneratorModelName = Literal[
     'gemini_hydrogen',
 ]
 
-load_dotenv()
+_ = load_dotenv()
 DEEPSEEK = OpenAI(
     api_key=os.getenv('DEEPSEEK_API_KEY'),
     base_url='https://api.deepseek.com',

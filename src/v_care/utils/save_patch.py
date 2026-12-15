@@ -10,5 +10,5 @@ def save_patch(
     directory = Path(filepath)
     directory.mkdir(parents=True, exist_ok=True)
     output_path = directory / f"{correction_patch.author}.sh"
-    output_path.write_text(correction_patch.script, encoding="utf-8")
+    _ = output_path.write_text(correction_patch.script, encoding="utf-8")
     return output_path

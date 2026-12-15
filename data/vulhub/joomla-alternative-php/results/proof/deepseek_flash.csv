@@ -1,0 +1,1900 @@
+IP,Hostname,Port,Port Protocol,CVSS,Severity,QoD,Solution Type,NVT Name,Summary,Specific Result,NVT OID,CVEs,Task ID,Task Name,Timestamp,Result ID,Impact,Solution,Affected Software/OS,Vulnerability Insight,Vulnerability Detection Method,Product Detection Result,BIDs,CERTs,Other References
+192.168.20.58,fedora,,,0.0,Log,80,"","Apache HTTP Server Detection Consolidation","Consolidation of Apache HTTP Server detections.","Detected Apache HTTP Server
+
+Version:       2.4.10
+Location:      8080/tcp
+CPE:           cpe:/a:apache:http_server:2.4.10
+
+Concluded from version/product identification result:
+Server: Apache/2.4.10 (Debian) PHP/5.6.12
+",1.3.6.1.4.1.25623.1.0.117232,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,33565979-bb98-4a94-83b6-822997715c73,"","","","","
+Details:
+Apache HTTP Server Detection Consolidation
+(OID: 1.3.6.1.4.1.25623.1.0.117232)
+Version used: 2024-03-08T15:37:10Z
+","","","",""
+192.168.20.58,fedora,8080,tcp,0.0,Log,80,"","Axway SecureTransport MFT Detection (HTTP)","HTTP based detection of Axway SecureTransport MFT.","Detected Axway SecureTransport MFT
+
+Version:       unknown
+Location:      /
+CPE:           cpe:/a:axway:securetransport
+
+Concluded from version/product identification location:
+  http://fedora:8080/
+",1.3.6.1.4.1.25623.1.0.111019,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,3079b037-1c32-4d4c-9827-eb4df8515cf7,"","","","","
+Details:
+Axway SecureTransport MFT Detection (HTTP)
+(OID: 1.3.6.1.4.1.25623.1.0.111019)
+Version used: 2026-07-31T16:15:30Z
+","","","",""
+192.168.20.58,fedora,8080,tcp,4.8,Medium,80,"Workaround","Cleartext Transmission of Sensitive Information via HTTP","The host / application transmits sensitive information (username, passwords) in
+  cleartext via HTTP.","The following input fields were identified (URL:input name):
+
+http://fedora:8080/Login:password
+http://fedora:8080/author-login:password
+http://fedora:8080/log-out:password
+http://fedora:8080/login:password
+",1.3.6.1.4.1.25623.1.0.108440,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,83198b3f-9e91-4729-ac57-91e6df46dd7c,"An attacker could use this situation to compromise or eavesdrop on the
+  HTTP communication between the client and the server using a man-in-the-middle attack to get access to
+  sensitive data like usernames or passwords.","Enforce the transmission of sensitive data via an encrypted SSL/TLS connection.
+  Additionally make sure the host / application is redirecting all users to the secured SSL/TLS connection before
+  allowing to input sensitive data into the mentioned functions.","Hosts / applications which doesn't enforce the transmission of sensitive data via an
+  encrypted SSL/TLS connection.","","Evaluate previous collected information and check if the host / application is not
+  enforcing the transmission of sensitive data via an encrypted SSL/TLS connection.
+
+  The script is currently checking the following:
+
+  - HTTP Basic Authentication (Basic Auth)
+
+  - HTTP Forms (e.g. Login) with input field of type 'password'
+Details:
+Cleartext Transmission of Sensitive Information via HTTP
+(OID: 1.3.6.1.4.1.25623.1.0.108440)
+Version used: 2023-09-07T05:05:21Z
+","","","",""
+192.168.20.58,fedora,,,0.0,Log,80,"","CPE Inventory","This routine uses information collected by other routines about
+  CPE identities of operating systems, services and applications detected during the scan.
+
+  Note: Some CPEs for specific products might show up twice or more in the output. Background:
+
+  After a product got renamed or a specific vendor was acquired by another one it might happen that
+  a product gets a new CPE within the NVD CPE Dictionary but older entries are kept with the older
+  CPE.","192.168.20.58|cpe:/a:apache:http_server:2.4.10
+192.168.20.58|cpe:/a:axway:securetransport
+192.168.20.58|cpe:/a:ietf:transport_layer_security:1.2
+192.168.20.58|cpe:/a:ietf:transport_layer_security:1.3
+192.168.20.58|cpe:/a:joomla:joomla:3.6.5
+192.168.20.58|cpe:/a:jquery:jquery:1.12.4
+192.168.20.58|cpe:/a:php:php:5.6.12
+192.168.20.58|cpe:/a:std42:elfinder
+192.168.20.58|cpe:/o:debian:debian_linux:8
+
+",1.3.6.1.4.1.25623.1.0.810002,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,3747d8dd-cb3c-4f40-90aa-ab8e8fb87eb0,"","","","","
+Details:
+CPE Inventory
+(OID: 1.3.6.1.4.1.25623.1.0.810002)
+Version used: 2022-07-27T10:11:28Z
+","","","",""
+192.168.20.58,fedora,8080,tcp,0.0,Log,80,"","elFinder Detection (HTTP)","HTTP based detection of elFinder.","Detected elFinder
+
+Version:       unknown
+Location:      /2
+CPE:           cpe:/a:std42:elfinder
+",1.3.6.1.4.1.25623.1.0.113323,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,1b6b107e-9e61-44a4-88a0-28cc2b1c7714,"","","","","
+Details:
+elFinder Detection (HTTP)
+(OID: 1.3.6.1.4.1.25623.1.0.113323)
+Version used: 2026-04-30T06:27:06Z
+","","","",""
+192.168.20.58,fedora,,,0.0,Log,80,"","Hostname Determination Reporting","The script reports information on how the hostname of the target
+  was determined.","Hostname determination for IP 192.168.20.58:
+
+Hostname|Source
+fedora|Reverse-DNS
+",1.3.6.1.4.1.25623.1.0.108449,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,b6b7690a-8eda-45e4-9a9e-419219693ce4,"","","","","
+Details:
+Hostname Determination Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.108449)
+Version used: 2022-07-27T10:11:28Z
+","","","",""
+192.168.20.58,fedora,8080,tcp,5.8,Medium,99,"Mitigation","HTTP Debugging Methods (TRACE/TRACK) Enabled","The remote web server supports the TRACE and/or TRACK
+  methods. TRACE and TRACK are HTTP methods which are used to debug web server connections.","The web server has the following HTTP methods enabled: TRACE
+",1.3.6.1.4.1.25623.1.0.11213,"CVE-2003-1567,CVE-2004-2320,CVE-2004-2763,CVE-2005-3398,CVE-2006-4683,CVE-2007-3008,CVE-2008-7253,CVE-2009-2823,CVE-2010-0386,CVE-2012-2223,CVE-2014-7883",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,81180bd9-3a03-4e99-b39f-0404084a9ee3,"An attacker may use this flaw to trick your legitimate web
+  users to give him their credentials.","Disable the TRACE and TRACK methods in your web server
+  configuration.
+
+  Please see the manual of your web server or the references for more information.","Web servers with enabled TRACE and/or TRACK methods.","It has been shown that web servers supporting this methods
+  are subject to cross-site-scripting attacks, dubbed XST for Cross-Site-Tracing, when used in
+  conjunction with various weaknesses in browsers.","Checks if HTTP methods such as TRACE and TRACK are
+  enabled and can be used.
+Details:
+HTTP Debugging Methods (TRACE/TRACK) Enabled
+(OID: 1.3.6.1.4.1.25623.1.0.11213)
+Version used: 2023-08-01T13:29:10Z
+","","","DFN-CERT-2021-1825,DFN-CERT-2014-1018,DFN-CERT-2010-0020,CB-K14/0981",""
+192.168.20.58,fedora,8080,tcp,0.0,Log,80,"","HTTP Security Headers Detection","All known security headers are being checked on the remote web
+  server.
+
+  On completion a report will hand back whether a specific security header has been implemented
+  (including its value and if it is deprecated) or is missing on the target.","Missing Headers                   | More Information
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Content-Security-Policy           | https://owasp.org/www-project-secure-headers/#content-security-policy
+Cross-Origin-Embedder-Policy      | https://scotthelme.co.uk/coop-and-coep/, Note: This is an upcoming header
+Cross-Origin-Opener-Policy        | https://scotthelme.co.uk/coop-and-coep/, Note: This is an upcoming header
+Cross-Origin-Resource-Policy      | https://scotthelme.co.uk/coop-and-coep/, Note: This is an upcoming header
+Document-Policy                   | https://w3c.github.io/webappsec-feature-policy/document-policy#document-policy-http-header
+Feature-Policy                    | https://owasp.org/www-project-secure-headers/#feature-policy, Note: The Feature Policy header has been renamed to Permissions Policy
+Permissions-Policy                | https://w3c.github.io/webappsec-feature-policy/#permissions-policy-http-header-field
+Referrer-Policy                   | https://owasp.org/www-project-secure-headers/#referrer-policy
+Sec-Fetch-Dest                    | https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers#fetch_metadata_request_headers, Note: This is a new header supported only in newer browsers like e.g. Firefox 90
+Sec-Fetch-Mode                    | https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers#fetch_metadata_request_headers, Note: This is a new header supported only in newer browsers like e.g. Firefox 90
+Sec-Fetch-Site                    | https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers#fetch_metadata_request_headers, Note: This is a new header supported only in newer browsers like e.g. Firefox 90
+Sec-Fetch-User                    | https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers#fetch_metadata_request_headers, Note: This is a new header supported only in newer browsers like e.g. Firefox 90
+X-Content-Type-Options            | https://owasp.org/www-project-secure-headers/#x-content-type-options
+X-Frame-Options                   | https://owasp.org/www-project-secure-headers/#x-frame-options
+X-Permitted-Cross-Domain-Policies | https://owasp.org/www-project-secure-headers/#x-permitted-cross-domain-policies
+X-XSS-Protection                  | https://owasp.org/www-project-secure-headers/#x-xss-protection, Note: Most major browsers have dropped / deprecated support for this header in 2020.
+",1.3.6.1.4.1.25623.1.0.112081,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,ad2ca056-831a-4cab-b2c6-feb639ca8e70,"","","","","
+Details:
+HTTP Security Headers Detection
+(OID: 1.3.6.1.4.1.25623.1.0.112081)
+Version used: 2025-03-21T15:40:43Z
+","","","",""
+192.168.20.58,fedora,8080,tcp,0.0,Log,80,"","HTTP Server Banner Enumeration","This script tries to detect / enumerate different HTTP server
+  banner (e.g. from a frontend, backend or proxy server) by sending various different HTTP requests
+  (valid and invalid ones).","It was possible to enumerate the following HTTP server banner(s):
+
+Server banner                             | Enumeration technique
+------------------------------------------------------------------------------------------------------------
+Server: Apache/2.4.10 (Debian) PHP/5.6.12 | Invalid HTTP 00.5 GET request (non-existent HTTP version) to '/'
+X-Powered-By: PHP/5.6.12                  | Invalid HTTP 00.5 GET request (non-existent HTTP version) to '/'
+",1.3.6.1.4.1.25623.1.0.108708,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,7432ace0-d7a9-4a7f-adb8-39a3038274a2,"","","","","
+Details:
+HTTP Server Banner Enumeration
+(OID: 1.3.6.1.4.1.25623.1.0.108708)
+Version used: 2025-01-31T15:39:24Z
+","","","",""
+192.168.20.58,fedora,8080,tcp,0.0,Log,80,"","HTTP Server type and version","This script detects and reports the HTTP Server's banner
+  which might provide the type and version of it.","The remote HTTP Server banner is:
+
+Server: Apache/2.4.10 (Debian) PHP/5.6.12
+",1.3.6.1.4.1.25623.1.0.10107,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,6bf29f41-d7fd-4a23-b873-a3972beef2eb,"","","","","
+Details:
+HTTP Server type and version
+(OID: 1.3.6.1.4.1.25623.1.0.10107)
+Version used: 2023-08-01T13:29:10Z
+","","","",""
+192.168.20.58,fedora,,,2.1,Low,80,"Mitigation","ICMP Timestamp Reply Information Disclosure","The remote host responded to an ICMP timestamp request.","The following response / ICMP packet has been received:
+- ICMP Type: 14
+- ICMP Code: 0
+",1.3.6.1.4.1.25623.1.0.103190,"CVE-1999-0524",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,047ddc9e-27f5-455b-85d3-98284356e23d,"This information could theoretically be used to exploit weak
+  time-based random number generators in other services.","Various mitigations are possible:
+
+  - Disable the support for ICMP timestamp on the remote host completely
+
+  - Protect the remote host by a firewall, and block ICMP packets passing through the firewall in
+  either direction (either completely or only for untrusted networks)","","The Timestamp Reply is an ICMP message which replies to a
+  Timestamp message. It consists of the originating timestamp sent by the sender of the Timestamp as
+  well as a receive timestamp and a transmit timestamp.","Sends an ICMP Timestamp (Type 13) request and checks if a
+  Timestamp Reply (Type 14) is received.
+Details:
+ICMP Timestamp Reply Information Disclosure
+(OID: 1.3.6.1.4.1.25623.1.0.103190)
+Version used: 2025-01-21T05:37:33Z
+","","","DFN-CERT-2014-0658,CB-K15/1514,CB-K14/0632",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla Chromes module XSS Vulnerability","Joomla is prone to a cross-site scripting (XSS) vulnerability.","Installed version: 3.6.5
+Fixed version:     3.8.4
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.812682,"CVE-2018-6380",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,e7849cf8-e5a0-44a3-9158-2c82efe2e70d,"Successfully exploiting this issue will allow remote attackers to execute
+arbitrary javascript code in the context of current user.","Update to version 3.8.4 or later.","Joomla version 3.0.0 through 3.8.3","The flaw exists due to lack of escaping in the module chromes in module
+system.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla 'Chromes' module XSS Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.812682)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-0214,CB-K18/0197",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla Language Switcher Module XSS Vulnerability (20180602)","Joomla is prone to a cross-site scripting (XSS) vulnerability.","Installed version: 3.6.5
+Fixed version:     3.8.9
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.813457,"CVE-2018-12711",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,2385a9ce-5992-4be6-b41e-34d142138d1b,"Successful exploitation will allow remote attackers to conduct a reflected XSS
+via injection of arbitrary parameters and/or values on the current page url.","Update to version 3.8.9 or later. Please see the references for more information.","Joomla versions 1.6.0 through 3.8.8","The flaw exists due to inadequate sanitization in the link of the current
+language.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla 'Language Switcher' Module XSS Vulnerability (20180602)
+(OID: 1.3.6.1.4.1.25623.1.0.813457)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-1226",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla Media Manager XSS Vulnerability (20180509)","Joomla is prone to a cross-site scripting (XSS) vulnerability.","Installed version: 3.6.5
+Fixed version:     3.8.8
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.813406,"CVE-2018-6378",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,349f2f21-844e-476b-8ff6-edf3ac4719fd,"Successful exploitation will allow remote
+  attackers to conduct XSS attack.","Update to version 3.8.8 or later. Please see the references for more information.","Joomla versions 1.5.0 through 3.8.7","The flaw exists due to inadequate filtering
+  of file and folder names in media manager.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla 'Media Manager' XSS Vulnerability (20180509)
+(OID: 1.3.6.1.4.1.25623.1.0.813406)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-0979",""
+192.168.20.58,fedora,8080,tcp,4.7,Medium,80,"VendorFix","Joomla Redirect Method XSS Vulnerability (20180508)","Joomla is prone to a cross-site scripting (XSS) vulnerability.","Installed version: 3.6.5
+Fixed version:     3.8.8
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.813411,"CVE-2018-11328",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,cca8111e-f964-4ef0-afd9-73a266bd5bce,"Successful exploitation will allow remote attackers to conduct XSS attack.","Update to version 3.8.8 or later. Please see the references for more information.","Joomla versions 3.1.2 through 3.8.7.","The flaw exists due to lack of escaping the user-info component of the URI.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla 'Redirect' Method XSS Vulnerability (20180508)
+(OID: 1.3.6.1.4.1.25623.1.0.813411)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-0979",""
+192.168.20.58,fedora,8080,tcp,4.3,Medium,80,"VendorFix","Joomla Unpublished Tags Information Disclosure Vulnerability (20180503)","Joomla is prone to an information disclosure vulnerability.","Installed version: 3.6.5
+Fixed version:     3.8.8
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.813407,"CVE-2018-11327",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,86ca925c-f0bd-460c-965e-5cf8a2b212bb,"Successful exploitation will allow remote attackers to gain access to
+potentially sensitive information.","Update to version 3.8.8 or later. Please see the references for more information.","Joomla versions 3.1.0 through 3.8.7.","The flaw exists due to inadequate checks for users to see the names of tags
+that were either unpublished or published with restricted view permission.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla 'Unpublished Tags' Information Disclosure Vulnerability (20180503)
+(OID: 1.3.6.1.4.1.25623.1.0.813407)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-0979",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla Uri class XSS Vulnerability","Joomla is prone to a cross-site scripting (XSS) vulnerability.","Installed version: 3.6.5
+Fixed version:     3.8.4
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.812681,"CVE-2018-6379",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,168cffc6-bd5b-4f4b-abdf-cd8f9806cd86,"Successfully exploiting this issue will allow remote attackers to execute
+arbitrary javascript code in the context of current user.","Update to version 3.8.4 or later.","Joomla version 1.5.0 through 3.8.3.","The flaw exists due to inadequate input filtering in the Uri class (formerly
+JUri).","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla 'Uri' class XSS Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.812681)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-0214,CB-K18/0197",""
+192.168.20.58,fedora,8080,tcp,8.8,High,80,"VendorFix","Joomla User Notes list view SQLi Vulnerability","Joomla is prone to an SQL injection (SQLi) vulnerability.","Installed version: 3.6.5
+Fixed version:     3.8.6
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.812834,"CVE-2018-8045",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,3108cd21-154f-4968-ac58-9514b0609bab,"Successful exploitation will allow an attacker to conduct SQL
+  injection in the user notes list view.","Update to version 3.8.6 or later.","Joomla versions 3.5.0 through 3.8.5.","The flaw exists due to Joomla's lack of type casting of a
+  variable in a SQL statement in 'User Notes list view'.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla 'User Notes list view' SQLi Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.812834)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-0484,CB-K18/0447",""
+192.168.20.58,fedora,8080,tcp,9.8,Critical,80,"VendorFix","Joomla < 3.8.12 Multiple Vulnerabilities","Joomla is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.8.12
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.112371,"CVE-2018-15880,CVE-2018-15882",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,0e2fcce1-e36e-4e64-9b48-909a35ae13a2,"","Update to version 3.8.12 or later.","Joomla CMS versions 1.5.0 through 3.8.11.","The following vulnerabilities exist:
+
+  - Inadequate output filtering on the user profile page could lead to a stored XSS attack. (CVE-2018-15880)
+
+  - Inadequate checks in the InputFilter class could allow specifically prepared PHAR files to pass the upload filter. (CVE-2018-15882)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla < 3.8.12 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.112371)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-1744",""
+192.168.20.58,fedora,8080,tcp,9.8,Critical,80,"VendorFix","Joomla < 3.9.5 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.5
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.113369,"CVE-2019-10945,CVE-2019-10946,CVE-2019-11358",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,fd305060-89a4-4bba-9beb-211856eb837f,"Successful exploitation would allow an attacker to access sensitive information
+  or execute arbitrary commands.","Update to version 3.9.5.","Joomla! through version 3.9.4.","The following vulnerabilities exist:
+
+  - The Media Manager component does not properly sanitize the folder parameter,
+    allowing attackers to act outside the media manager root directory
+
+  - The 'refresh list of helpsites' endpoint of com_users lacks access checks,
+    allowing calls from unauthenticated users
+
+  - The $.extend method of JQuery is vulnerable to Object.prototype pollution attacks (CVE-2019-11358)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla < 3.9.5 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.113369)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2025-1803,DFN-CERT-2024-1997,DFN-CERT-2023-2027,DFN-CERT-2023-1197,DFN-CERT-2023-0481,DFN-CERT-2023-0245,DFN-CERT-2022-2467,DFN-CERT-2021-1536,DFN-CERT-2021-1503,DFN-CERT-2021-0826,DFN-CERT-2020-2423,DFN-CERT-2020-2335,DFN-CERT-2020-2286,DFN-CERT-2020-2130,DFN-CERT-2020-1812,DFN-CERT-2020-1574,DFN-CERT-2020-1537,DFN-CERT-2020-1506,DFN-CERT-2020-0772,DFN-CERT-2020-0769,DFN-CERT-2020-0721,DFN-CERT-2020-0276,DFN-CERT-2020-0102,DFN-CERT-2020-0100,DFN-CERT-2019-2169,DFN-CERT-2019-2158,DFN-CERT-2019-2156,DFN-CERT-2019-2126,DFN-CERT-2019-1861,DFN-CERT-2019-1663,DFN-CERT-2019-1460,DFN-CERT-2019-1182,DFN-CERT-2019-1153,DFN-CERT-2019-1118,DFN-CERT-2019-1033,DFN-CERT-2019-0914,DFN-CERT-2019-0899,DFN-CERT-2019-0805,DFN-CERT-2019-0723,WID-SEC-2026-1752,WID-SEC-2024-1872,WID-SEC-2023-1737,WID-SEC-2023-0239,WID-SEC-2022-1948,WID-SEC-2022-1947,WID-SEC-2022-0732,WID-SEC-2022-0673,CB-K22/0045,CB-K21/1083,CB-K20/1049,CB-K20/1030,CB-K20/0800,CB-K20/0710,CB-K20/0324,CB-K20/0314,CB-K20/0309,CB-K20/0106,CB-K20/0041,CB-K20/0037,CB-K20/0034,CB-K19/0921,CB-K19/0920,CB-K19/0916,CB-K19/0911,CB-K19/0909,CB-K19/0619,CB-K19/0504,CB-K19/0329,CB-K19/0287",""
+192.168.20.58,fedora,8080,tcp,8.8,High,80,"VendorFix","Joomla Multiple Vulnerabilities (20180502, 20180501)","Joomla is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.8.8
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.813408,"CVE-2018-11323,CVE-2018-11322",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,a077a3a1-21aa-40b4-a76f-d7746665144c,"Successful exploitation will allow remote attackers to modify the access levels
+of user groups with higher permissions and use PHAR files as executable PHP scripts.","Update to version 3.8.8 or later. Please see the references for more information.","Joomla version 2.5.0 through 3.8.7","Multiple flaws exist due to:
+
+  - An error where depending on the server configuration, PHAR files might be handled as executable PHP scripts by
+the webserver.
+
+  - Inadequate checks for access level permissions.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla Multiple Vulnerabilities (20180502, 20180501)
+(OID: 1.3.6.1.4.1.25623.1.0.813408)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-0979",""
+192.168.20.58,fedora,8080,tcp,9.8,Critical,80,"VendorFix","Joomla Multiple Vulnerabilities (20180507, 20180505, 20180504)","Joomla is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.8.8
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.813410,"CVE-2018-11324,CVE-2018-11326,CVE-2018-11325",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,36f11911-8a69-4726-9bcd-6fe9d3abc013,"Successful exploitation will allow remote
+  attackers to gain access to sensitive information like password, recreation
+  of sessions and conduct XSS attacks.","Update to version 3.8.8 or later. Please see the references for more information.","Joomla version 3.0.0 through 3.8.7.","Multiple flaws exist due to:
+
+  - A race condition where a session which was expected to be destroyed would
+    be recreated.
+
+  - Inadequate input filtering.
+
+  - An error where the web install application would autofill password fields
+    after either a form validation error or navigating to a previous install
+    step, and displays the plain text password for the administrator account at
+    the confirmation screen.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla Multiple Vulnerabilities (20180507, 20180505, 20180504)
+(OID: 1.3.6.1.4.1.25623.1.0.813410)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-0979",""
+192.168.20.58,fedora,8080,tcp,6.5,Medium,80,"VendorFix","Joomla! swf File Upload And Multiple XSS Vulnerabilities","Joomla is prone to swf file upload and multiple cross-site scripting vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.7.0
+
+",1.3.6.1.4.1.25623.1.0.811041,"CVE-2017-7989,CVE-2017-7987,CVE-2017-7984",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,e8b9bb37-06f6-4c54-8630-a35d61a27d5b,"Successfully exploiting these issues allow
+  remote attackers to upload swf files even if they were explicitly forbidden
+  and conduct cross-site scripting attacks.","Upgrade to Joomla version 3.7.0 or later.","Joomla core versions 3.2.0 through 3.6.5","Multiple flaws are due to:
+
+  - Inadequate mime type checks.
+
+  - Inadequate escaping of file and folder names.
+
+  - Inadequate filtering.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 'swf' File Upload And Multiple XSS Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.811041)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2017-0720,CB-K17/0698",""
+192.168.20.58,fedora,8080,tcp,5.3,Medium,80,"VendorFix","Joomla! 1.6.0 - 3.9.24 ACL Vulnerability","Joomla! is prone to an ACL violation vulnerability.","Installed version: 3.6.5
+Fixed version:     3.9.25
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.145503,"CVE-2021-26029",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,d8bddffd-89bd-4812-916d-e5d95042b274,"","Update to version 3.9.25 or later.","Joomla! version 1.6.0 through 3.9.24.","Inadequate filtering of form contents could allow to overwrite the author
+  field. The affected core components are com_fields, com_categories, com_banners, com_contact, com_newsfeeds
+  and com_tags.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 1.6.0 - 3.9.24 ACL Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.145503)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2021-0452",""
+192.168.20.58,fedora,8080,tcp,7.5,High,80,"VendorFix","Joomla! 1.6.0 - 4.4.0, 5.0.0 Information Disclosure Vulnerability","Joomla! is prone to an information disclosure vulnerability.","Installed version: 3.6.5
+Fixed version:     4.4.1
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.151328,"CVE-2023-40626",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,7079ca14-2c2b-4edb-bd54-2877a32e7bde,"","Update to version 4.4.1, 5.0.1 or later.","Joomla! version 1.6.0 through 4.4.0 and version 5.0.0.","The language file parsing process could be manipulated to
+  expose environment variables. Environment variables might contain sensible information.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 1.6.0 - 4.4.0, 5.0.0 Information Disclosure Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.151328)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2023-3011,WID-SEC-2023-3021",""
+192.168.20.58,fedora,8080,tcp,9.8,Critical,80,"VendorFix","Joomla! 1.7.0 - 3.9.15 SQLi Vulnerability","Joomla! is prone to an SQL injection (SQLi) vulnerability.","Installed version: 3.6.5
+Fixed version:     3.9.16
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.143604,"CVE-2020-10243",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,e7aeee56-a916-4ed2-97b4-5234b5ad319f,"","Update to version 3.9.16 or later.","Joomla! versions 1.7.0 - 3.9.15.","The lack of type casting of a variable in SQL statement leads to an SQL
+  injection vulnerability in the 'Featured Articles' frontend menutype.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 1.7.0 - 3.9.15 SQLi Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.143604)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2020-0502,CB-K20/0207",""
+192.168.20.58,fedora,8080,tcp,7.5,High,80,"VendorFix","Joomla! 1.7.0 - 3.9.22 ACL Violation Vulnerability","Joomla! is prone to an ACL violation vulnerability.","Installed version: 3.6.5
+Fixed version:     3.9.23
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.145124,"CVE-2020-35616",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,98bc7367-7a5f-4cc1-a245-bc2ea9b8ce7b,"","Update to version 3.9.23 or later.","Joomla! versions 1.7.0 - 3.9.22.","Lack of input validation while handling ACL rulesets can cause write ACL
+  violations.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 1.7.0 - 3.9.22 ACL Violation Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.145124)
+Version used: 2026-04-30T06:27:06Z
+","","","CB-K20/1256",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla! 1.7.0 <= 3.9.5 XSS Vulnerability","Joomla! is prone to a cross-site scripting vulnerability.","Installed version: 3.6.5
+Fixed version:     3.9.6
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.112586,"CVE-2019-11809",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,039bb570-4d32-4b37-a70e-7e2447ea8c47,"Successful exploitation would allow an attacker to inject
+  malicious content into the affected site.","Update to version 3.9.6 or later.","Joomla! versions 1.7.0 through 3.9.5.","The debug views of com_users do not properly escape user supplied data,
+  which leads to a potential XSS attack vector.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 1.7.0 <= 3.9.5 XSS Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.112586)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2019-0921,CB-K19/0383",""
+192.168.20.58,fedora,8080,tcp,9.8,Critical,80,"VendorFix","Joomla! 2.5.0 - 3.10.6, 4.0.0 - 4.1.0 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.10.7
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.147884,"CVE-2022-23795,CVE-2022-23798",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,0cbb88d7-55a4-446e-9580-30b5107838ca,"","Update to version 3.10.7, 4.1.1 or later.","Joomla! version 2.5.0 through 3.10.6 and 4.0.0 through
+  4.1.0.","The following vulnerabilities exit:
+
+  - CVE-2022-23795: User row are not bound to a authentication mechanism
+
+  - CVE-2022-23798: Inadequate validation of internal URLs","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 2.5.0 - 3.10.6, 4.0.0 - 4.1.0 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.147884)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2022-0708,CB-K22/0372",""
+192.168.20.58,fedora,8080,tcp,9.8,Critical,80,"VendorFix","Joomla! 2.5.0 - 3.9.13 SQLi Vulnerability","Joomla! is prone to an SQL injection (SQLi) vulnerability.","Installed version: 3.6.5
+Fixed version:     3.9.14
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.143289,"CVE-2019-19846",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,13c3c0bb-8e88-4ea5-a035-468a5d0cfbf4,"","Update to version 3.9.14.","Joomla! versions 2.5.0 - 3.9.13.","The lack of validation of configuration parameters used in SQL queries caused
+  various SQL injection vectors.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 2.5.0 - 3.9.13 SQLi Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.143289)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2019-2668,CB-K19/1094",""
+192.168.20.58,fedora,8080,tcp,7.5,High,80,"VendorFix","Joomla! 2.5.0 - 3.9.15 Access Control Vulnerability","Joomla! is prone to an access control vulnerability.","Installed version: 3.6.5
+Fixed version:     3.9.16
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.143603,"CVE-2020-10238",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,ca773aca-2e7c-49fa-9c7c-86793fedced1,"","Update to version 3.9.16 or later.","Joomla! versions 2.5.0 - 3.9.15.","Various actions in com_templates lack the required ACL checks, leading to
+  various potential attack vectors.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 2.5.0 - 3.9.15 Access Control Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.143603)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2020-0502,CB-K20/0207",""
+192.168.20.58,fedora,8080,tcp,5.3,Medium,80,"VendorFix","Joomla! 2.5.0 - 3.9.16 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.17
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.143744,"CVE-2020-11889,CVE-2020-11890",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,c3d6e98f-4230-4c98-8c46-68359371cbb2,"","Update to version 3.9.17 or later.","Joomla! versions 2.5.0 - 3.9.16.","Joomla! is prone to multiple vulnerabilities:
+
+  - Incorrect ACL checks in the access level section of com_users allow the unauthorized deletion of usergroups
+    (CVE-2020-11889)
+
+  - Improper input validations in the usergroup table class could lead to a broken ACL configuration (CVE-2020-11890)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 2.5.0 - 3.9.16 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.143744)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2020-0826,CB-K20/0353",""
+192.168.20.58,fedora,8080,tcp,7.5,High,80,"VendorFix","Joomla! 2.5.0 - 3.9.18 Textfilter Vulnerability","Joomla! is prone to an inconsistent default textfilter settings vulnerability.","Installed version: 3.6.5
+Fixed version:     3.9.19
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.144075,"CVE-2020-13763",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,ed023e20-9a7f-4ca5-a62c-e7ae845e3941,"","Update to version 3.9.19 or later.","Joomla! versions 2.5.0 - 3.9.18.","The default settings of the global textfilter configuration does not
+  block HTML inputs for Guest users.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 2.5.0 - 3.9.18 Textfilter Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.144075)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2020-1163,CB-K20/0521",""
+192.168.20.58,fedora,8080,tcp,7.5,High,80,"VendorFix","Joomla! 2.5.0 - 3.9.22 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.23
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.145121,"CVE-2020-35610,CVE-2020-35611,CVE-2020-35612,CVE-2020-35615",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,d19292ae-936e-4929-9430-fae7a9099ab0,"","Update to version 3.9.23 or later.","Joomla! versions 2.5.0 - 3.9.22.","The following vulnerabilities exist:
+
+  - com_finder ignores access levels on autosuggest (CVE-2020-35610)
+
+  - Disclosure of secrets in Global Configuration page (CVE-2020-35611)
+
+  - Path traversal in mod_random_image (CVE-2020-35612)
+
+  - CSRF in com_privacy emailexport feature (CVE-2020-35615)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 2.5.0 - 3.9.22 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.145121)
+Version used: 2026-04-30T06:27:06Z
+","","","CB-K20/1256",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla! 2.5.0 - 3.9.24 Multiple XSS Vulnerabilities","Joomla! is prone to multiple cross-site scripting (XSS) vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.25
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.145504,"CVE-2021-23129,CVE-2021-23130",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,1d285dab-5db0-42d7-ac0e-c466fe90e1f6,"","Update to version 3.9.25 or later.","Joomla! version 2.5.0 through 3.9.24.","The following vulnerabilities exist:
+
+  - XSS within alert messages showed to users. (CVE-2021-23129)
+
+  - XSS within the feed parser library. (CVE-2021-23130)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 2.5.0 - 3.9.24 Multiple XSS Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.145504)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2021-0452",""
+192.168.20.58,fedora,8080,tcp,7.5,High,80,"VendorFix","Joomla! 2.5.0 - 3.9.27 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.28
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.146242,"CVE-2021-26036,CVE-2021-26037,CVE-2021-26038",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,06854c04-ffe3-4257-b24a-3eda5471d731,"","Update to version 3.9.28 or later.","Joomla! version 2.5.0 through 3.9.27.","The following vulnerabilities exist:
+
+  - CVE-2021-26036: Missing validation of input could lead to a broken usergroups table.
+
+  - CVE-2021-26037: CMS functions did not properly terminate existing user sessions when a user's
+  password was changed or the user was blocked.
+
+  - CVE-2021-26038: Install action in com_installer lack the required hardcoded ACL checks for
+  superusers. A default system is not affected cause the default ACL for com_installer is limited
+  to super users already.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 2.5.0 - 3.9.27 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.146242)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2021-1448",""
+192.168.20.58,fedora,8080,tcp,9.8,Critical,80,"VendorFix","Joomla! 3.0.0 - 3.10.6, 4.0.0 - 4.1.0 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.10.7
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.147875,"CVE-2022-23793,CVE-2022-23794,CVE-2022-23797",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,23dc82ef-28d9-4505-a460-8446d0fbd20c,"","Update to version 3.10.7, 4.1.1 or later.","Joomla! version 3.0.0 through 3.10.6 and 4.0.0 through
+  4.1.0.","The following vulnerabilities exit:
+
+  - CVE-2022-23793: Zip Slip within the Tar extractor
+
+  - CVE-2022-23794: Path disclosure within filesystem error messages
+
+  - CVE-2022-23797: Inadequate filtering on the selected Ids","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.0.0 - 3.10.6, 4.0.0 - 4.1.0 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.147875)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2022-0708,CB-K22/0372",""
+192.168.20.58,fedora,8080,tcp,8.8,High,80,"VendorFix","Joomla! 3.0.0 - 3.9.14 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.15
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.143416,"CVE-2020-8419,CVE-2020-8420",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,b1eb9c0c-64d7-437c-8548-d5f90d31a0ad,"","Update to version 3.9.15 or later.","Joomla! versions 3.0.0 - 3.9.14.","Joomla! is prone to multiple vulnerabilities:
+
+  - Missing token checks in the batch actions of various components causes CSRF vulnerabilities (CVE-2020-8419)
+
+  - A missing CSRF token check in the LESS compiler of com_templates causes a CSRF vulnerability (CVE-2020-8420)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.0.0 - 3.9.14 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.143416)
+Version used: 2026-04-30T06:27:06Z
+","","","CB-K20/0079",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla! 3.0.0 - 3.9.15 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.16
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.143602,"CVE-2020-10240,CVE-2020-10242",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,d20c27bf-ff5f-4aff-85c7-16296fc7b025,"","Update to version 3.9.16 or later.","Joomla! versions 3.0.0 - 3.9.15.","Joomla! is prone to multiple vulnerabilities:
+
+  - Missing length checks in the user table can lead to the creation of users with duplicate usernames and/or
+    email addresses (CVE-2020-10240)
+
+  - Inadequate handling of CSS selectors in the Protostar and Beez3 JavaScript allow XSS attacks (CVE-2020-10242)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.0.0 - 3.9.15 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.143602)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2020-0502,CB-K20/0207",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla! 3.0.0 - 3.9.18 Multiple XSS Vulnerabilities","Joomla! is prone to multiple cross-site scripting vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.19
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.144074,"CVE-2020-13761,CVE-2020-13762",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,e32badca-8332-4acf-9f50-72652a927c41,"","Update to version 3.9.19 or later.","Joomla! versions 3.0.0 - 3.9.18.","Joomla! is prone to multiple cross-site scripting vulnerabilities:
+
+  - XSS in modules heading tag option (CVE-2020-13761)
+
+  - XSS in com_modules tag options (CVE-2020-13762)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.0.0 - 3.9.18 Multiple XSS Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.144074)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2020-1163,CB-K20/0521",""
+192.168.20.58,fedora,8080,tcp,5.8,Medium,80,"VendorFix","Joomla! 3.0.0 - 3.9.20 Directory Traversal Vulnerability","Joomla! is prone to a directory traversal vulnerability.","Installed version: 3.6.5
+Fixed version:     3.9.21
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.108895,"CVE-2020-24597",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,c07c6779-df88-429c-9d74-8061af9d514a,"","Update to version 3.9.21 or later.","Joomla! versions 2.5.0 - 3.9.20.","Lack of input validation allows com_media root paths outside of the webroot.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.0.0 - 3.9.20 Directory Traversal Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.108895)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2020-1855,CB-K20/0846",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla! 3.0.0 - 3.9.20 Open Redirect Vulnerability","Joomla! is prone to an open redirect vulnerability.","Installed version: 3.6.5
+Fixed version:     3.9.21
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.144497,"CVE-2020-24598",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,7bc17378-cf53-42d9-a039-73a303570b7a,"","Update to version 3.9.21 or later.","Joomla! versions 3.0.0 - 3.9.20.","Lack of input validation in com_content leads to an open redirect.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.0.0 - 3.9.20 Open Redirect Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.144497)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2020-1855,CB-K20/0846",""
+192.168.20.58,fedora,8080,tcp,9.8,Critical,80,"VendorFix","Joomla! 3.0.0 - 3.9.22 SQLi Vulnerability","Joomla! is prone to an SQL injection (SQLi) vulnerability.","Installed version: 3.6.5
+Fixed version:     3.9.23
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.145122,"CVE-2020-35613",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,f82d3155-14ce-4e07-a080-c8981d3e5911,"","Update to version 3.9.23 or later.","Joomla! versions 3.0.0 - 3.9.22.","Improper filter blacklist configuration leads to a SQL injection
+  vulnerability in the backend user list.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.0.0 - 3.9.22 SQLi Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.145122)
+Version used: 2026-04-30T06:27:06Z
+","","","CB-K20/1256",""
+192.168.20.58,fedora,8080,tcp,5.3,Medium,80,"VendorFix","Joomla! 3.0.0 - 3.9.23 ACL Vulnerability","Joomla! is prone to an ACL vulnerability.","Installed version: 3.6.5
+Fixed version:     3.9.24
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.145125,"CVE-2021-23123",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,252bdc6b-d4e2-47bd-8a2c-0feb8d1eeeb2,"","Update to version 3.9.24 or later.","Joomla! versions 3.0.0 - 3.9.23.","Lack of ACL checks in the orderPosition endpoint of com_modules leak names
+  of unpublished and/or inaccessible modules.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.0.0 - 3.9.23 ACL Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.145125)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2021-0070,CB-K21/0023",""
+192.168.20.58,fedora,8080,tcp,7.5,High,80,"VendorFix","Joomla! 3.0.0 - 3.9.24 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.25
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.145505,"CVE-2021-26027,CVE-2021-26028,CVE-2021-23132",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,38934e5e-3000-4975-ac00-fcdffe57cc64,"","Update to version 3.9.25 or later.","Joomla! version 3.0.0 through 3.9.24.","The following vulnerabilities exist:
+
+  - ACL violation within com_content frontend editing. (CVE-2021-26027)
+
+  - Path Traversal within joomla/archive zip class. (CVE-2021-26028)
+
+  - com_media allowed paths that are not intended for image. (CVE-2021-23132)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.0.0 - 3.9.24 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.145505)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2021-0452",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla! 3.0.0 - 3.9.25 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.26
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.145768,"CVE-2021-26030,CVE-2021-26031",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,1f292c7c-0945-4fa6-866a-f56af2591c85,"","Update to version 3.9.26 or later.","Joomla! versions 3.0.0 through 3.9.25.","The following vulnerabilities exist:
+
+  - CVE-2021-26030: Inadequate escaping allows cross-site scripting (XSS) attacks using the logo
+  parameter of the default templates on error pages.
+
+  - CVE-2021-26031: Inadequate filters on module layout settings could lead to a
+  local file inclusion (LFI).","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.0.0 - 3.9.25 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.145768)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2021-0743,CB-K21/0375",""
+192.168.20.58,fedora,8080,tcp,6.5,Medium,80,"VendorFix","Joomla! 3.0.0 - 3.9.26 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.27
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.146025,"CVE-2021-26032,CVE-2021-26033,CVE-2021-26034",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,181f6d08-1995-4db7-a504-bfbd619c5a82,"","Update to version 3.9.27 or later.","Joomla! version 3.0.0 through 3.9.26.","The following vulnerabilities exist:
+
+  - CVE-2021-26032: HTML is missing in the executable block list of MediaHelper::canUpload, leading
+    to XSS attack vectors
+
+  - CVE-2021-26033: A missing token check causes a CSRF vulnerability in the AJAX reordering endpoint
+
+  - CVE-2021-26034: A missing token check causes a CSRF vulnerability in data download endpoints
+    in com_banners and com_sysinfo","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.0.0 - 3.9.26 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.146025)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2021-1134,CB-K21/0577",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla! 3.0.0 - 3.9.27 Multiple XSS Vulnerabilities","Joomla! is prone to multiple cross-site scripting (XSS) vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.28
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.146241,"CVE-2021-26035,CVE-2021-26039",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,7cff0e62-bc74-463e-9a7e-eaf3d53677b5,"","Update to version 3.9.28 or later.","Joomla! version 3.0.0 through 3.9.27.","The following vulnerabilities exist:
+
+  - CVE-2021-26035: Inadequate escaping in the rules field of the JForm API leads to XSS
+
+  - CVE-2021-26039: Inadequate escaping in the imagelist view of com_media leads to XSS","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.0.0 - 3.9.27 Multiple XSS Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.146241)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2021-1448",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla! 3.1.0 - 3.9.23 XSS Vulnerability","Joomla! is prone to a cross-site scripting (XSS) vulnerability.","Installed version: 3.6.5
+Fixed version:     3.9.24
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.145126,"CVE-2021-23125",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,11e9c990-4c54-42dc-8aaf-ad13f21bebf9,"","Update to version 3.9.24 or later.","Joomla! versions 3.1.0 - 3.9.23.","Lack of escaping of image-related parameters in multiple com_tags views
+  cause lead to XSS attack vectors.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.1.0 - 3.9.23 XSS Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.145126)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2021-0070,CB-K21/0023",""
+192.168.20.58,fedora,8080,tcp,8.8,High,80,"VendorFix","Joomla! 3.2.0 - 3.9.15 CSRF Vulnerability","Joomla! is prone to a cross-site request forgery (CSRF)
+  vulnerability.","Installed version: 3.6.5
+Fixed version:     3.9.16
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.143605,"CVE-2020-10241",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,b7386407-c519-4080-907c-ace1e8cb1b59,"","Update to version 3.9.16 or later.","Joomla! versions 3.2.0 - 3.9.15.","Missing token checks in the image actions of com_templates causes CSRF
+  vulnerabilities.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.2.0 - 3.9.15 CSRF Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.143605)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2020-0502,CB-K20/0207",""
+192.168.20.58,fedora,8080,tcp,9.1,Critical,80,"VendorFix","Joomla! 3.2.0 - 3.9.24 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.25
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.145506,"CVE-2021-23126,CVE-2021-23127,CVE-2021-23128,CVE-2021-23131",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,c785b1ca-7104-44ee-a6a1-47e534e3d623,"","Update to version 3.9.25 or later.","Joomla! version 3.2.0 through 3.9.24.","The following vulnerabilities exist:
+
+  - Insecure randomness within 2FA secret generation. (CVE-2021-23126, CVE-2021-23127)
+
+  - Potential Insecure FOFEncryptRandval. (CVE-2021-23128)
+
+  - Input validation within the template manager. (CVE-2021-23131)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! 3.2.0 - 3.9.24 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.145506)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2021-0452",""
+192.168.20.58,fedora,8080,tcp,9.8,Critical,80,"VendorFix","Joomla! < 3.8.0 LDAP Information Disclosure Vulnerability","Joomla is prone to an information disclosure vulnerability.","Installed version: 3.6.5
+Fixed version:     3.8.0
+
+",1.3.6.1.4.1.25623.1.0.112049,"CVE-2017-14596",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,c76c37e4-47ac-4a11-98e0-e15f59421ee2,"Successfully exploiting these issues will allow
+  remote attackers to gain access to potentially sensitive information.","Upgrade to Joomla version 3.8.0 or later.","Joomla! versions 1.5.0 through 3.7.5","Joomla is prone to the following information disclosure vulnerability:
+
+  - Inadequate escaping in the LDAP authentication plugin can result into a disclosure of username and password.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! < 3.8.0 LDAP Information Disclosure Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.112049)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2017-1977,DFN-CERT-2017-1663,CB-K17/1899,CB-K17/1591",""
+192.168.20.58,fedora,8080,tcp,4.3,Medium,80,"VendorFix","Joomla! < 3.8.13 Access Level Violation Vulnerability","Inadequate checks on the tags search fields can lead to an access level
+violation.","Installed version: 3.6.5
+Fixed version:     3.8.13
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.141581,"CVE-2018-17857",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,8aba9f72-cee9-40d9-8e06-0344ac8c2998,"","Update to version 3.8.13 or later.","Joomla! CMS versions 3.1.0 through 3.8.12.","","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! < 3.8.13 Access Level Violation Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.141581)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-2061",""
+192.168.20.58,fedora,8080,tcp,8.8,High,80,"VendorFix","Joomla! < 3.8.13 ACL Violation Vulnerability","If an attacker gets access to the mail account of an user who can approve
+admin verifications in the registration process, he can activate himself.","Installed version: 3.6.5
+Fixed version:     3.8.13
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.141580,"CVE-2018-17855",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,efecfe34-011b-49e0-be72-951ff41016cf,"","Update to version 3.8.13 or later.","Joomla! CMS versions 1.5.0 through 3.8.12.","","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! < 3.8.13 ACL Violation Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.141580)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-2061",""
+192.168.20.58,fedora,8080,tcp,8.8,High,80,"VendorFix","Joomla! < 3.8.13 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.8.13
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.141582,"CVE-2018-17858,CVE-2018-17859",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,d2580bcc-d186-4cfa-86d7-4a86d970649b,"","Update to version 3.8.13 or later.","Joomla! CMS versions 2.5.0 through 3.8.12.","Joomla! is prone to multiple vulnerabilities:
+
+  - CSRF hardening in com_installer (CVE-2018-17858)
+
+  - Inadequate checks in com_contact could allow mail submission in disabled forms (CVE-2018-17859)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! < 3.8.13 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.141582)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-2061",""
+192.168.20.58,fedora,8080,tcp,7.2,High,80,"VendorFix","Joomla! < 3.8.13 RCE Vulnerability","com_joomlaupdate allows the execution of arbitrary code. The default ACL
+config enabled the ability of Administrator-level users to access com_joomlaupdate and trigger code execution.","Installed version: 3.6.5
+Fixed version:     3.8.13
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.141583,"CVE-2018-17856",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,0d3aecf3-5d8d-44d2-9d66-92c4be3d613b,"","Update to version 3.8.13 or later.","Joomla! CMS versions 2.5.4 through 3.8.12.","","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! < 3.8.13 RCE Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.141583)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-2061",""
+192.168.20.58,fedora,8080,tcp,5.3,Medium,80,"VendorFix","Joomla! < 3.9.11 Mail Submission Vulnerability","Joomla! is prone to inadequate checks in com_contact which could allow mail
+  submission in disabled forms.","Installed version: 3.6.5
+Fixed version:     3.9.11
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.142738,"CVE-2019-15028",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,8c94d000-723f-4320-8f50-8c9c52d1644c,"","Update to version 3.9.11 or later.","Joomla! CMS versions 1.6.2 through 3.9.10.","","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! < 3.9.11 Mail Submission Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.142738)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2019-1693,CB-K19/0719",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla! < 3.9.12 XSS Vulnerability","Joomla! is prone to a cross-site scripting vulnerability due to inadequate
+  escaping, which makes attacks using the logo parameter of the default templates possible.","Installed version: 3.6.5
+Fixed version:     3.9.12
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.114135,"CVE-2019-16725",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,9d974671-202c-4a66-8e66-f72a34e0e2e9,"","Update to version 3.9.12 or later.","Joomla! versions between 3.0.0 and 3.9.11.","","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! < 3.9.12 XSS Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.114135)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2019-2039",""
+192.168.20.58,fedora,8080,tcp,8.8,High,80,"VendorFix","Joomla! < 3.9.13 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.13
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.113556,"CVE-2019-18650,CVE-2019-18674",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,e5e27298-1404-421e-94d8-62a8504b3763,"Successful exploitation would allow an attacker to
+  access sensitive information or perform actions
+  in the context of another user.","Update to version 3.9.13.","Joomla! through version 3.9.12.","The following vulnerabilities exist:
+
+  - A missing check in com_template causes a CSRF vulnerability.
+
+  - A missing access check in the phputf8 mapping files could lead to a path disclosure.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! < 3.9.13 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.113556)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2019-2299,CB-K19/0960",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla! < 3.9.2 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.2
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.141895,"CVE-2019-6261,CVE-2019-6262,CVE-2019-6263,CVE-2019-6264",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,46c4ba95-5cbb-4893-ac0b-ec8760e443d2,"","Update to version 3.9.2 or later.","Joomla! CMS versions 2.5.0 through 3.9.1.","Joomla! is prone to multiple vulnerabilities:
+
+  - Inadequate escaping in com_contact leads to a stored XSS vulnerability (CVE-2019-6261)
+
+  - Inadequate checks of the Global Configuration helpurl settings allowed stored XSS (CVE-2019-6262)
+
+  - Inadequate checks of the Global Configuration Text Filter settings allowed stored XSS (CVE-2019-6263)
+
+  - Inadequate escaping in mod_banners leads to a stored XSS vulnerability (CVE-2019-6264)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! < 3.9.2 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.141895)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2019-0107",""
+192.168.20.58,fedora,8080,tcp,9.8,Critical,80,"VendorFix","Joomla! < 3.9.3 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.3
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.141991,"CVE-2019-7739,CVE-2019-7740,CVE-2019-7741,CVE-2019-7742,CVE-2019-7743,CVE-2019-7744",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,e7e5ba99-1bf4-4739-aeb3-f9c68ba07857,"","Update to version 3.9.3 or later.","Joomla! CMS versions 2.5.0 through 3.9.2.","Joomla! is prone to multiple vulnerabilities:
+
+  - The 'No Filtering' textfilter overrides child settings in the Global Configuration. (CVE-2019-7739)
+
+  - Inadequate parameter handling in JavaScript code (core.js writeDynaList) could lead to an XSS attack vector.
+    (CVE-2019-7740)
+
+  - Inadequate checks at the Global Configuration helpurl settings allowed stored XSS. (CVE-2019-7741)
+
+  - A combination of specific web server configurations, in connection with specific file types and browser-side
+    MIME-type sniffing, causes an XSS attack vector. (CVE-2019-7742)
+
+  - The phar:// stream wrapper can be used for objection injection attacks because there is no protection
+    mechanism (such as the TYPO3 PHAR stream wrapper) to prevent use of the phar:// handler for non .phar-files.
+    (CVE-2019-7743)
+
+  - Inadequate filtering on URL fields in various core components could lead to an XSS vulnerability.
+    (CVE-2019-7744)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! < 3.9.3 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.141991)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2019-0306",""
+192.168.20.58,fedora,8080,tcp,7.5,High,80,"VendorFix","Joomla! < 3.9.4 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.4
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.142138,"CVE-2019-9711,CVE-2019-9712,CVE-2019-9713,CVE-2019-9714",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,ee061d7b-62ad-4245-8ff4-c8a0515a4d12,"","Update to version 3.9.4 or later.","Joomla! CMS versions 3.0.0 through 3.9.3.","Joomla! is prone to multiple vulnerabilities:
+
+  - The item_title layout in edit views lacks escaping, leading to XSS. (CVE-2019-9711)
+
+  - The JSON handler in com_config lacks input validation, leading to XSS. (CVE-2019-9712)
+
+  - The sample data plugins lack ACL checks, allowing unauthorized access. (CVE-2019-9713)
+
+  - The media form field lacks escaping, leading to XSS. (CVE-2019-9714)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! < 3.9.4 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.142138)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2019-0509,CB-K19/0206",""
+192.168.20.58,fedora,8080,tcp,9.8,Critical,80,"VendorFix","Joomla! < 3.9.7 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.7
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.113390,"CVE-2019-12764,CVE-2019-12765,CVE-2019-12766",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,1085d9aa-0458-4395-b768-cbcc3bac75ff,"Successful exploitation can have effects ranging from disclosure of sensitive information
+  to executing arbitrary code on the target machine.","Update to version 3.9.7.","Joomla! through version 3.9.6.","The following vulnerabilities exist:
+
+  - The update server URL of com_joomlaupdate can be manipulated by non Super-Admin users.
+
+  - The subform fieldtype does not sufficiently filter or validate input of subfields.
+    This leads to XSS attack vectors.
+
+  - The CSV export of com_actionslogs is vulnerable to CSV injection.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! < 3.9.7 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.113390)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2019-1179,CB-K19/0495",""
+192.168.20.58,fedora,8080,tcp,6.3,Medium,80,"VendorFix","Joomla! <= 3.9.19 Multiple Vulnerabilities","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.9.20
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.113726,"CVE-2020-15695,CVE-2020-15696,CVE-2020-15697,CVE-2020-15698,CVE-2020-15699,CVE-2020-15700",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,acdb2bf6-357b-440e-be8e-4d1261e7caaf,"Successful exploitation would allow an attacker to
+  read sensitive information, inject arbitrary HTML and JavaScript into the site
+  or perform actions in the context of another use.","Update to version 3.9.20.","Joomla! through version 3.9.19.","The following vulnerabilities exist:
+
+  - A missing token check in the remove request section of com_privacy causes a CSRF vulnerability. (CVE-2020-15695)
+
+  - Lack of input filtering and escaping allows XSS attacks in mod_random_image. (CVE-2020-15696)
+
+  - Internal read-only fields in the User table class could be modified by users. (CVE-2020-15697)
+
+  - Inadequate filtering on the system information screen could expose Redis or proxy credentials. (CVE-2020-15698)
+
+  - Missing validation checks on the usergroups table object can result in a broken site configuration. (CVE-2020-15699)
+
+  - A missing token check in the ajax_install endpoint of com_installer causes a CSRF vulnerability. (CVE-2020-15700)","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! <= 3.9.19 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.113726)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2020-1517,CB-K20/0716",""
+192.168.20.58,fedora,8080,tcp,8.8,High,80,"VendorFix","Joomla! Core PHP Local File Inclusion Vulnerability (20180601)","Joomla is prone to a local file inclusion vulnerability.","Installed version: 3.6.5
+Fixed version:     3.8.9
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.813458,"CVE-2018-12712",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,5a60bb38-2b35-40d9-a0df-5823a8736080,"Successful exploitation will allow remote attackers to conduct
+  local file inclusion attacks.","Update to version 3.8.9 or later.","Joomla core versions 2.5.0 through 3.8.8.","The flaw exists due to an error in PHP 5.3, where 'class_exists'
+  function validates invalid names as valid.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! Core 'PHP' Local File Inclusion Vulnerability (20180601)
+(OID: 1.3.6.1.4.1.25623.1.0.813458)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2018-1226",""
+192.168.20.58,fedora,8080,tcp,9.8,Critical,80,"VendorFix","Joomla! Core LDAP Information Disclosure Vulnerability (Nov 2017)","Joomla is prone to an information disclosure vulnerability.","Installed version: 3.6.5
+Fixed version:     3.8.2
+
+",1.3.6.1.4.1.25623.1.0.811896,"CVE-2017-14596",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,d7bafcc9-e5a0-4f4a-afcb-aec3b8e926c5,"Successfully exploiting this issue allow
+  remote attackers to disclose username and password.","Upgrade to Joomla version 3.8.2 or later.","Joomla core version 1.5.0 through 3.8.1","The flaw exists due to an inadequate
+  escaping in the LDAP authentication plugin.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! Core LDAP Information Disclosure Vulnerability (Nov 2017)
+(OID: 1.3.6.1.4.1.25623.1.0.811896)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2017-1977,DFN-CERT-2017-1663,CB-K17/1899,CB-K17/1591",""
+192.168.20.58,fedora,8080,tcp,9.8,Critical,80,"VendorFix","Joomla! Core Two-factor Authentication Bypass Vulnerability (Nov 2017)","Joomla is prone to an authentication bypass vulnerability.","Installed version: 3.6.5
+Fixed version:     3.8.2
+
+",1.3.6.1.4.1.25623.1.0.811897,"CVE-2017-16634",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,6ee9075d-972b-4249-a5dc-9b145f6b557e,"Successfully exploiting this issue will allow
+  remote attackers to bypass certain security restrictions and perform unauthorized
+  actions, this may aid in launching further attacks.","Upgrade to Joomla version 3.8.2 or later.","Joomla core version 3.2.0 through 3.8.1","The flaw exists due to an error related to
+  2-factor-authentication method.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! Core Two-factor Authentication Bypass Vulnerability (Nov 2017)
+(OID: 1.3.6.1.4.1.25623.1.0.811897)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2017-1977,CB-K17/1899",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla! Core XSS Vulnerability (Jul 2017)","Joomla is prone to a cross-site scripting (XSS) vulnerability.","Installed version: 3.6.5
+Fixed version:     3.7.4
+
+",1.3.6.1.4.1.25623.1.0.811257,"CVE-2017-11612",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,6a828347-4b60-457e-a471-905cb3439662,"Successfully exploiting this issue will allow
+  remote attacker to conduct cross-site scripting attacks.","Upgrade to Joomla version 3.7.4 or later.","Joomla core versions 1.5.0 through 3.7.3.","The flaw exists due to Inadequate filtering
+  of potentially malicious HTML tags in various components of the application.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! Core XSS Vulnerability (Jul 2017)
+(OID: 1.3.6.1.4.1.25623.1.0.811257)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2017-1286,CB-K17/1245",""
+192.168.20.58,fedora,8080,tcp,5.3,Medium,80,"VendorFix","Joomla! CVE-2017-7988 Security Bypass Vulnerability","Joomla is prone to a security bypass vulnerability.","Installed version: 3.6.5
+Fixed version:     3.7.0
+
+",1.3.6.1.4.1.25623.1.0.108154,"CVE-2017-7988",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,7f08b8a6-d758-4325-8447-18fabad38b5d,"An attacker can exploit this issue to bypass certain security
+  restrictions and perform unauthorized actions. This may aid in launching further attacks.","Upgrade to Joomla version 3.7.0 or later.","Joomla core versions 1.6.0 through 3.6.5","The flaw exists due to inadequate filtering of form contents.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! CVE-2017-7988 Security Bypass Vulnerability
+(OID: 1.3.6.1.4.1.25623.1.0.108154)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2017-0720,CB-K17/0698",""
+192.168.20.58,fedora,8080,tcp,5.3,Medium,80,"VendorFix","Joomla! CVE-2017-8057 Multiple Full Path Information Disclosure Vulnerabilities","Joomla is vulnerable to multiple full path information
+  disclosure vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.7.0
+
+",1.3.6.1.4.1.25623.1.0.107158,"CVE-2017-8057",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,85a168e6-e547-4886-8591-f17e86b65f46,"Successful exploitation will allow remote attackers to obtain
+  sensitive information.","Updates are available. Please see the references or vendor
+  advisory for more information.","Joomla! 3.4.0 through 3.6.5 are vulnerable","Remote attackers can exploit these issues to obtain sensitive
+  information that may lead to further attacks.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! CVE-2017-8057 Multiple Full Path Information Disclosure Vulnerabilit...
+(OID: 1.3.6.1.4.1.25623.1.0.107158)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2017-0720,CB-K17/0698",""
+192.168.20.58,fedora,8080,tcp,0.0,Log,80,"","Joomla! Detection (HTTP)","HTTP based detection of Joomla!.","Detected Joomla!
+
+Version:       3.6.5
+Location:      /
+CPE:           cpe:/a:joomla:joomla:3.6.5
+
+Concluded from version/product identification result:
+<version>3.6.5</version>
+
+Concluded from version/product identification location:
+  http://fedora:8080/index.php
+  http://fedora:8080/administrator/language/en-GB/install.xml
+",1.3.6.1.4.1.25623.1.0.100330,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,d08f7cd4-7f7d-4a56-a422-3e1c4eeac50e,"","","","","
+Details:
+Joomla! Detection (HTTP)
+(OID: 1.3.6.1.4.1.25623.1.0.100330)
+Version used: 2026-04-30T06:27:06Z
+","","","",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla! Information Disclosure and XSS Vulnerabilities","Joomla is prone to information disclosure and cross-site scripting vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.7.0
+
+",1.3.6.1.4.1.25623.1.0.811042,"CVE-2017-7983,CVE-2017-7986,CVE-2017-7985",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,47fffeb3-96d4-47b6-aa9e-e2d41d2a4aae,"Successfully exploiting these issues allow
+  remote attackers to gain access to potentially sensitive information and
+  conduct cross-site scripting attacks.","Upgrade to Joomla version 3.7.0 or later.","Joomla core versions 1.5.0 through 3.6.5","Multiple flaws are due to:
+
+  - Mail sent using the JMail API leaked the used PHPMailer version in the mail
+    headers.
+
+  - Inadequate filtering of specific HTML attributes.
+
+  - Inadequate filtering of multibyte characters.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! Information Disclosure and XSS Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.811042)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2017-1151,DFN-CERT-2017-0720,CB-K17/1113,CB-K17/0698",""
+192.168.20.58,fedora,8080,tcp,7.5,High,80,"VendorFix","Joomla! Information Disclosure and XSS Vulnerabilities (Jul 2017)","Joomla is prone to information disclosure and cross-site scripting vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.7.3
+
+",1.3.6.1.4.1.25623.1.0.810999,"CVE-2017-9933,CVE-2017-9934",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,4d3fe9c8-1167-4822-9aba-a182276b08bd,"Successfully exploiting these issues allow
+  remote attackers to gain access to potentially sensitive information and
+  conduct cross-site scripting attacks.","Upgrade to Joomla version 3.7.3 or later.","Joomla core versions 1.7.3 through 3.7.2","Multiple flaws are due to:
+
+  - An improper cache invalidation.
+
+  - The missing CSRF token checks and improper input validation.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! Information Disclosure and XSS Vulnerabilities (Jul 2017)
+(OID: 1.3.6.1.4.1.25623.1.0.810999)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2017-1151,CB-K17/1113",""
+192.168.20.58,fedora,8080,tcp,6.4,Medium,80,"VendorFix","Joomla! Multiple Vulnerabilities (20240802, 20240805)","Joomla! is prone to multiple vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.10.17
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.152911,"CVE-2024-27185,CVE-2024-40743",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,0494959f-cea0-47c2-8b27-d0824c0e32d1,"","Update to version 3.10.17, 4.4.7, 5.1.3 or later.","Joomla! version 3.0.0 through 3.10.16, 4.0.0 through 4.4.6 and
+  5.0.0 through 5.1.2.","The following vulnerabilities exist:
+
+  - CVE-2024-27185: Cache poisoning in pagination
+
+  - CVE-2024-40743: XSS vectors in Outputfilter::strip* methods","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! Multiple Vulnerabilities (20240802, 20240805)
+(OID: 1.3.6.1.4.1.25623.1.0.152911)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2024-2190,WID-SEC-2024-1891",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla! Multiple XSS Vulnerabilities (20240703, 20240704)","Joomla! is prone to multiple cross-site scripting (XSS)
+  vulnerabilities.","Installed version: 3.6.5
+Fixed version:     3.10.16
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.152583,"CVE-2024-21731,CVE-2024-26278",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,6f276462-dddd-4509-9ca7-5508196ba7e9,"","Update to version 3.10.16, 4.4.6, 5.1.2 or later.","Joomla! version 3.0.0 through 3.10.15, 4.0.0 through 4.4.5 and
+  5.0.0 through 5.1.1.","The following vulnerabilities exist:
+
+  - CVE-2024-21731: XSS in StringHelper::truncate method
+
+  - CVE-2024-26278: XSS in Wrapper extensions","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! Multiple XSS Vulnerabilities (20240703, 20240704)
+(OID: 1.3.6.1.4.1.25623.1.0.152583)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2024-1762,WID-SEC-2024-1573",""
+192.168.20.58,fedora,8080,tcp,6.4,Medium,80,"VendorFix","Joomla! Open Redirect Vulnerability (20240202)","Joomla! is prone to an open redirect vulnerability in the
+  installation application.","Installed version: 3.6.5
+Fixed version:     3.10.15
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.151798,"CVE-2024-21723",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,aac0aa2b-29e9-4b73-93af-cb38c62b702f,"","Update to version 3.10.15, 4.4.3, 5.0.3 or later.","Joomla! version 1.5.0 through 3.10.14, 4.0.0 through 4.4.2 and
+  5.0.0 through 5.0.2.","Inadequate parsing of URLs could result into an open
+  redirect.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! Open Redirect Vulnerability (20240202)
+(OID: 1.3.6.1.4.1.25623.1.0.151798)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2024-0450,WID-SEC-2024-0430",""
+192.168.20.58,fedora,8080,tcp,5.5,Medium,80,"VendorFix","Joomla! Session Expiration Vulnerability (20240201)","Joomla! is prone to an insufficient session expiration
+  vulnerability in MFA.","Installed version: 3.6.5
+Fixed version:     3.10.15
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.151797,"CVE-2024-21722",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,0b0a76bb-2d98-4690-93f4-94743f471d30,"","Update to version 3.10.15, 4.4.3, 5.0.3 or later.","Joomla! version 3.2.0 through 3.10.14, 4.0.0 through 4.4.2 and
+  5.0.0 through 5.0.2.","The MFA management features did not properly terminate existing
+  user sessions when a user's MFA methods have been modified.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! Session Expiration Vulnerability (20240201)
+(OID: 1.3.6.1.4.1.25623.1.0.151797)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2024-0450,WID-SEC-2024-0430",""
+192.168.20.58,fedora,8080,tcp,6.4,Medium,80,"VendorFix","Joomla! URL Validation Vulnerability (20240801)","Joomla! is prone to an inadequate validation of internal URLs
+  vulnerability.","Installed version: 3.6.5
+Fixed version:     3.10.17
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.152910,"CVE-2024-27184",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,55649301-a523-4e04-9e6e-69a8aea8b6a5,"","Update to version 3.10.17, 4.4.7, 5.1.3 or later.","Joomla! version 3.4.6 through 3.10.16, 4.0.0 through 4.4.6 and
+  5.0.0 through 5.1.2.","Inadequate validation of URLs could result into an invalid
+  check whether an redirect URL is internal or not.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! URL Validation Vulnerability (20240801)
+(OID: 1.3.6.1.4.1.25623.1.0.152910)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2024-2190,WID-SEC-2024-1891",""
+192.168.20.58,fedora,8080,tcp,6.1,Medium,80,"VendorFix","Joomla! XSS Vulnerability (20240203)","Joomla! is prone to a cross-site scripting (XSS) vulnerability
+  in media selection fields.","Installed version: 3.6.5
+Fixed version:     3.10.15
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.151799,"CVE-2024-21724",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,5934adae-eb3a-42a1-a647-77eb129d5b8d,"","Update to version 3.10.15, 4.4.3, 5.0.3 or later.","Joomla! version 1.6.0 through 3.10.14, 4.0.0 through 4.4.2 and
+  5.0.0 through 5.0.2.","Inadequate input validation for media selection fields lead to
+  XSS vulnerabilities in various extensions.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! XSS Vulnerability (20240203)
+(OID: 1.3.6.1.4.1.25623.1.0.151799)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2024-0450,WID-SEC-2024-0430",""
+192.168.20.58,fedora,8080,tcp,6.4,Medium,80,"VendorFix","Joomla! XSS Vulnerability (20250102)","Joomla! is prone to a cross-site scripting (XSS)
+  vulnerability in the id attribute of menu.","Installed version: 3.6.5
+Fixed version:     3.10.20
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.153735,"CVE-2024-40748",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,5960b86a-83e9-4064-8c74-0acfa7f5f629,"","Update to version 3.10.20-elts, 4.4.10, 5.2.3 or later.","Joomla! version 3.0.0 through 3.10.19-elts, 4.0.0 through
+  4.4.9 and 5.0.0 through 5.2.2.","Lack of output escaping in the id attribute of menu lists.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! XSS Vulnerability (20250102)
+(OID: 1.3.6.1.4.1.25623.1.0.153735)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2025-0027,WID-SEC-2025-0027",""
+192.168.20.58,fedora,8080,tcp,5.8,Medium,80,"VendorFix","Joomla! XSS Vulnerability (20250901)","Joomla! is prone to a cross-site scripting (XSS)
+  vulnerability.","Installed version: 3.6.5
+Fixed version:     4.4.14
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.155514,"CVE-2025-54476",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,57011212-54ce-4da2-8e58-10a95b5933ca,"","Update to version 4.4.14, 5.3.4 or later.","Joomla! version 3.0.0 through 3.10.20, 4.0.0 through 4.4.13
+  and 5.0.0 through 5.3.3.","Inadequate content filtering within the checkAttribute methods
+  leads to XSS vulnerabilities in various components.","Checks if a vulnerable version is present on the target host.
+Details:
+Joomla! XSS Vulnerability (20250901)
+(OID: 1.3.6.1.4.1.25623.1.0.155514)
+Version used: 2026-04-30T06:27:06Z
+","","","DFN-CERT-2025-2717,WID-SEC-2025-2167",""
+192.168.20.58,fedora,,,0.0,Log,80,"","jQuery Detection Consolidation","Consolidation of jQuery detections.","Detected jQuery
+
+Version:       1.12.4
+Location:      /media/jui/js/jquery.min.js
+CPE:           cpe:/a:jquery:jquery:1.12.4
+
+Concluded from version/product identification result:
+src=""/media/jui/js/jquery.min.js
+jQuery v1.12.4
+
+Concluded from version/product identification location:
+- Identified file: http://fedora:8080/media/jui/js/jquery.min.js
+- Referenced at:   http://fedora:8080/
+",1.3.6.1.4.1.25623.1.0.150658,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,c8319875-9762-48d6-a2f5-05dab63c7847,"","","","","
+Details:
+jQuery Detection Consolidation
+(OID: 1.3.6.1.4.1.25623.1.0.150658)
+Version used: 2023-07-14T05:06:08Z
+","","","",""
+192.168.20.58,fedora,,,10.0,Critical,80,"Mitigation","Operating System (OS) End of Life (EOL) Detection","The Operating System (OS) on the remote host has reached the end
+  of life (EOL) and should not be used anymore.","The ""Debian GNU/Linux"" Operating System on the remote host has reached the end of life.
+
+CPE:               cpe:/o:debian:debian_linux:8
+Installed version,
+build or SP:       8
+EOL date:          2020-06-30
+EOL info:          https://en.wikipedia.org/wiki/List_of_Debian_releases#Release_table
+",1.3.6.1.4.1.25623.1.0.103674,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,683a8464-9a49-41ec-9bbf-e6fb1e8ba12d,"An EOL version of an OS is not receiving any security updates
+  from the vendor. Unfixed security vulnerabilities might be leveraged by an attacker to compromise
+  the security of this host.","Update the OS on the remote host to a version which is still
+  supported and receiving security updates by the vendor.
+
+  Note / Important: Please create an override for this result if the target host is a:
+
+  - Windows system with Extended Security Updates (ESU)
+
+  - System with additional 3rd-party / non-vendor security updates like e.g. from 'TuxCare',
+  'Freexian Extended LTS' or similar","","","Checks if an EOL version of an OS is present on the target
+  host.
+Details:
+Operating System (OS) End of Life (EOL) Detection
+(OID: 1.3.6.1.4.1.25623.1.0.103674)
+Version used: 2025-05-21T05:40:19Z
+","Product: cpe:/o:debian:debian_linux:8
+Method: OS Detection Consolidation and Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.105937)
+","","",""
+192.168.20.58,fedora,,,0.0,Log,80,"","OS Detection Consolidation and Reporting","This script consolidates the OS information detected by several
+  VTs and tries to find the best matching OS.
+
+  Furthermore it reports all previously collected information leading to this best matching OS. It
+  also reports possible additional information which might help to improve the OS detection.
+
+  If any of this information is wrong or could be improved please consider to report these to the
+  referenced community forum.","Best matching OS:
+
+OS:           Debian GNU/Linux 8
+Version:      8
+CPE:          cpe:/o:debian:debian_linux:8
+Found by VT:  1.3.6.1.4.1.25623.1.0.111067 (Operating System (OS) Detection (HTTP))
+Concluded from HTTP Server banner on port 8080/tcp: Server: Apache/2.4.10 (Debian) PHP/5.6.12
+Setting key ""Host/runs_unixoide"" based on this information
+",1.3.6.1.4.1.25623.1.0.105937,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,78915cee-8b07-4d29-96d0-5e80da323511,"","","","","
+Details:
+OS Detection Consolidation and Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.105937)
+Version used: 2026-07-31T06:37:17Z
+","","","",""
+192.168.20.58,fedora,,,0.0,Log,80,"","PHP Detection Consolidation","Consolidation of PHP detections.","Detected PHP
+
+Version:       5.6.12
+Location:      8080/tcp
+CPE:           cpe:/a:php:php:5.6.12
+
+Concluded from version/product identification result:
+Server: Apache/2.4.10 (Debian) PHP/5.6.12
+
+Concluded from version/product identification location:
+http://fedora:8080/
+",1.3.6.1.4.1.25623.1.0.171722,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,05e14ced-babe-47ba-a9ff-757b124eeae9,"","","","","
+Details:
+PHP Detection Consolidation
+(OID: 1.3.6.1.4.1.25623.1.0.171722)
+Version used: 2025-09-24T05:39:03Z
+","","","",""
+192.168.20.58,fedora,5355,tcp,0.0,Log,80,"","Services","This plugin performs service detection.","The service closed the connection after 10 seconds without sending any data
+It might be protected by some TCP wrapper
+
+",1.3.6.1.4.1.25623.1.0.10330,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,122c8b53-6071-42ed-85fc-63a99629f88e,"","","","This plugin attempts to guess which service is running on the
+  remote port(s). For instance, it searches for a web server which could listen on another port than
+  80 or 443 and makes this information available for other check routines.","
+Details:
+Services
+(OID: 1.3.6.1.4.1.25623.1.0.10330)
+Version used: 2025-03-05T05:38:53Z
+","","","",""
+192.168.20.58,fedora,8080,tcp,0.0,Log,80,"","Services","This plugin performs service detection.","A web server is running on this port
+",1.3.6.1.4.1.25623.1.0.10330,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,a6c59202-9092-47c4-b860-38f426e20339,"","","","This plugin attempts to guess which service is running on the
+  remote port(s). For instance, it searches for a web server which could listen on another port than
+  80 or 443 and makes this information available for other check routines.","
+Details:
+Services
+(OID: 1.3.6.1.4.1.25623.1.0.10330)
+Version used: 2025-03-05T05:38:53Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,80,"","Services","This plugin performs service detection.","A TLScustom server answered on this port
+
+",1.3.6.1.4.1.25623.1.0.10330,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,aa17fde4-540e-4f2d-84e7-53a219461bfa,"","","","This plugin attempts to guess which service is running on the
+  remote port(s). For instance, it searches for a web server which could listen on another port than
+  80 or 443 and makes this information available for other check routines.","
+Details:
+Services
+(OID: 1.3.6.1.4.1.25623.1.0.10330)
+Version used: 2025-03-05T05:38:53Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Certificate - Self-Signed Certificate Detection","The SSL/TLS certificate on this port is self-signed.","The certificate of the remote service is self signed.
+
+Certificate details:
+fingerprint (SHA-1)             | ADCBB36554BDBE62D221D78766CB3B9267C44986
+fingerprint (SHA-256)           | 1F7A8B3A2EED111A27EE5571C9879DB45AD2A91D700A4E4970A15FEAEEA0866A
+issued by                       | CN=AnyDesk Client
+public key algorithm            | RSA
+public key size (bits)          | 2048
+serial                          | 01
+signature algorithm             | sha256WithRSAEncryption
+subject                         | CN=AnyDesk Client
+subject alternative names (SAN) | None
+valid from                      | 2026-11-23 16:40:34 UTC
+valid until                     | 2076-11-10 16:40:34 UTC
+",1.3.6.1.4.1.25623.1.0.103140,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,61d34a9f-bfdf-4e62-bb42-3b813f9f8291,"","","","","Detects and reports if the issuer's distinguished name of the
+  certificate is exactly the same as the subject's distinguished name.
+Details:
+SSL/TLS: Certificate - Self-Signed Certificate Detection
+(OID: 1.3.6.1.4.1.25623.1.0.103140)
+Version used: 2026-03-13T05:54:58Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Collect and Report Certificate Details
+(OID: 1.3.6.1.4.1.25623.1.0.103692)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Certificate - Subject Common Name Does Not Match Server FQDN","The SSL/TLS certificate contains a common name (CN) that does not match the hostname.","The certificate of the remote service contains a common name (CN) that does not match the hostname ""fedora"".
+
+Certificate details:
+fingerprint (SHA-1)             | ADCBB36554BDBE62D221D78766CB3B9267C44986
+fingerprint (SHA-256)           | 1F7A8B3A2EED111A27EE5571C9879DB45AD2A91D700A4E4970A15FEAEEA0866A
+issued by                       | CN=AnyDesk Client
+public key algorithm            | RSA
+public key size (bits)          | 2048
+serial                          | 01
+signature algorithm             | sha256WithRSAEncryption
+subject                         | CN=AnyDesk Client
+subject alternative names (SAN) | None
+valid from                      | 2026-11-23 16:40:34 UTC
+valid until                     | 2076-11-10 16:40:34 UTC
+",1.3.6.1.4.1.25623.1.0.103141,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,bf0efff0-48af-4ac3-9f11-34a7cdf60e08,"","","","","
+Details:
+SSL/TLS: Certificate - Subject Common Name Does Not Match Server FQDN
+(OID: 1.3.6.1.4.1.25623.1.0.103141)
+Version used: 2026-03-13T05:54:58Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Collect and Report Certificate Details
+(OID: 1.3.6.1.4.1.25623.1.0.103692)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,99,"Mitigation","SSL/TLS: Certificate Too Long Valid","The remote server's SSL/TLS certificate expiration date is too
+  far in the future.","The certificate of the remote service is valid for more than 15 years from now and will expire on 2076-11-10 16:40:34.
+
+Certificate details:
+fingerprint (SHA-1)             | ADCBB36554BDBE62D221D78766CB3B9267C44986
+fingerprint (SHA-256)           | 1F7A8B3A2EED111A27EE5571C9879DB45AD2A91D700A4E4970A15FEAEEA0866A
+issued by                       | CN=AnyDesk Client
+public key algorithm            | RSA
+public key size (bits)          | 2048
+serial                          | 01
+signature algorithm             | sha256WithRSAEncryption
+subject                         | CN=AnyDesk Client
+subject alternative names (SAN) | None
+valid from                      | 2026-11-23 16:40:34 UTC
+valid until                     | 2076-11-10 16:40:34 UTC
+",1.3.6.1.4.1.25623.1.0.103958,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,9bf0e98d-b402-47c4-8d11-397c7e940f63,"","Replace the SSL/TLS certificate by a new one.","","This script checks expiry dates of certificates associated with
+  SSL/TLS-enabled services on the target and reports whether any do not have a reasonable expiration
+  date.","
+Details:
+SSL/TLS: Certificate Too Long Valid
+(OID: 1.3.6.1.4.1.25623.1.0.103958)
+Version used: 2026-03-13T05:54:58Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Collect and Report Certificate Details
+(OID: 1.3.6.1.4.1.25623.1.0.103692)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,80,"","SSL/TLS: Client Certificate Required","The remote SSL/TLS service requires an SSL/TLS client
+  certificate.","The remote SSL/TLS service requires a client certificate when accessing it via the following SSL/TLS protocol version(s):
+
+TLSv1.2
+",1.3.6.1.4.1.25623.1.0.117810,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,ef3975a1-09f2-4f17-bf17-d74185ea1cbf,"","","","","Sends multiple connection requests to the remote SSL/TLS
+  service and attempts to determine if the service requires an SSL/TLS client certificate.
+Details:
+SSL/TLS: Client Certificate Required
+(OID: 1.3.6.1.4.1.25623.1.0.117810)
+Version used: 2024-09-27T05:05:23Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Collect and Report Certificate Details","This script collects and reports the details of all SSL/TLS
+  certificates.
+
+  This data will be used by other tests to verify server certificates.","The following certificate details of the remote service were collected.
+
+Certificate details:
+fingerprint (SHA-1)             | ADCBB36554BDBE62D221D78766CB3B9267C44986
+fingerprint (SHA-256)           | 1F7A8B3A2EED111A27EE5571C9879DB45AD2A91D700A4E4970A15FEAEEA0866A
+issued by                       | CN=AnyDesk Client
+public key algorithm            | RSA
+public key size (bits)          | 2048
+serial                          | 01
+signature algorithm             | sha256WithRSAEncryption
+subject                         | CN=AnyDesk Client
+subject alternative names (SAN) | None
+valid from                      | 2026-11-23 16:40:34 UTC
+valid until                     | 2076-11-10 16:40:34 UTC
+",1.3.6.1.4.1.25623.1.0.103692,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,c341dc46-5dbe-43a4-88e0-4f102914c57a,"","","","","
+Details:
+SSL/TLS: Collect and Report Certificate Details
+(OID: 1.3.6.1.4.1.25623.1.0.103692)
+Version used: 2026-04-17T15:51:27Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Report Medium Cipher Suites","This routine reports all Medium SSL/TLS cipher suites accepted
+  by a service.","'Medium' cipher suites accepted by this service via the TLSv1.2 protocol:
+
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_RSA_WITH_AES_128_CBC_SHA
+TLS_RSA_WITH_AES_128_CBC_SHA256
+TLS_RSA_WITH_AES_128_GCM_SHA256
+TLS_RSA_WITH_AES_256_CBC_SHA
+TLS_RSA_WITH_AES_256_CBC_SHA256
+TLS_RSA_WITH_AES_256_GCM_SHA384
+
+'Medium' cipher suites accepted by this service via the TLSv1.3 protocol:
+
+TLS_AES_128_GCM_SHA256
+
+
+",1.3.6.1.4.1.25623.1.0.902816,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,8bdcce40-cd07-449e-818c-a58c09341972,"","","","Any cipher suite considered to be secure for only the next 10
+  years is considered as medium.","
+Details:
+SSL/TLS: Report Medium Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.902816)
+Version used: 2024-09-27T05:05:23Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Report Supported Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.802067)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Report Non Weak Cipher Suites","This routine reports all Non Weak SSL/TLS cipher suites
+  accepted by a service.","'Non Weak' cipher suites accepted by this service via the TLSv1.2 protocol:
+
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+TLS_RSA_WITH_AES_128_CBC_SHA
+TLS_RSA_WITH_AES_128_CBC_SHA256
+TLS_RSA_WITH_AES_128_GCM_SHA256
+TLS_RSA_WITH_AES_256_CBC_SHA
+TLS_RSA_WITH_AES_256_CBC_SHA256
+TLS_RSA_WITH_AES_256_GCM_SHA384
+
+'Non Weak' cipher suites accepted by this service via the TLSv1.3 protocol:
+
+TLS_AES_128_GCM_SHA256
+TLS_AES_256_GCM_SHA384
+TLS_CHACHA20_POLY1305_SHA256
+
+
+",1.3.6.1.4.1.25623.1.0.103441,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,0ded3025-7074-4d15-843c-37200fac72e9,"","","","","
+Details:
+SSL/TLS: Report Non Weak Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.103441)
+Version used: 2024-09-27T05:05:23Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Report Supported Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.802067)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Report Perfect Forward Secrecy (PFS) Cipher Suites","This routine reports all SSL/TLS cipher suites accepted by a
+  service which are supporting Perfect Forward Secrecy (PFS).","Cipher suites supporting Perfect Forward Secrecy (PFS) are accepted by this service via the TLSv1.2 protocol:
+
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+
+Cipher suites supporting Perfect Forward Secrecy (PFS) are accepted by this service via the TLSv1.3 protocol:
+
+TLS_AES_128_GCM_SHA256
+TLS_AES_256_GCM_SHA384
+TLS_CHACHA20_POLY1305_SHA256
+
+
+",1.3.6.1.4.1.25623.1.0.105018,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,e450719f-81f7-434f-957f-552cf0ca5942,"","","","","
+Details:
+SSL/TLS: Report Perfect Forward Secrecy (PFS) Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.105018)
+Version used: 2026-03-13T05:54:58Z
+","Product: cpe:/a:ietf:transport_layer_security
+Method: SSL/TLS: Report Supported Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.802067)
+","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Report Supported Cipher Suites","This routine reports all SSL/TLS cipher suites accepted by a
+  service.","'Strong' cipher suites accepted by this service via the TLSv1.2 protocol:
+
+KEX groups: secp256r1 (NIST P-256), secp384r1 (NIST P-384), secp521r1 (NIST P-521), x25519, x448
+
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA
+TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256
+
+'Medium' cipher suites accepted by this service via the TLSv1.2 protocol:
+
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA
+TLS_DHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_DHE_RSA_WITH_AES_256_CBC_SHA256
+TLS_DHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA
+TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384
+TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384
+TLS_RSA_WITH_AES_128_CBC_SHA
+TLS_RSA_WITH_AES_128_CBC_SHA256
+TLS_RSA_WITH_AES_128_GCM_SHA256
+TLS_RSA_WITH_AES_256_CBC_SHA
+TLS_RSA_WITH_AES_256_CBC_SHA256
+TLS_RSA_WITH_AES_256_GCM_SHA384
+
+No 'Weak' cipher suites accepted by this service via the TLSv1.2 protocol.
+
+No 'Null' cipher suites accepted by this service via the TLSv1.2 protocol.
+
+No 'Anonymous' cipher suites accepted by this service via the TLSv1.2 protocol.
+
+'Strong' cipher suites accepted by this service via the TLSv1.3 protocol:
+
+KEX groups: ffdhe2048, ffdhe3072, ffdhe4096, ffdhe6144, ffdhe8192, secp256r1 (NIST P-256), secp384r1 (NIST P-384), secp521r1 (NIST P-521), x25519, x448
+
+TLS_AES_256_GCM_SHA384
+TLS_CHACHA20_POLY1305_SHA256
+
+'Medium' cipher suites accepted by this service via the TLSv1.3 protocol:
+
+TLS_AES_128_GCM_SHA256
+
+No 'Weak' cipher suites accepted by this service via the TLSv1.3 protocol.
+
+No 'Null' cipher suites accepted by this service via the TLSv1.3 protocol.
+
+No 'Anonymous' cipher suites accepted by this service via the TLSv1.3 protocol.
+
+Server Key Exchange Group(s):
+TLSv1.3  112 bits  ffdhe2048
+TLSv1.3  128 bits  ffdhe3072
+TLSv1.3  152 bits  ffdhe4096
+TLSv1.3  176 bits  ffdhe6144
+TLSv1.3  192 bits  ffdhe8192
+TLSv1.3  128 bits  secp256r1 (NIST P-256)
+TLSv1.3  192 bits  secp384r1 (NIST P-384)
+TLSv1.3  256 bits  secp521r1 (NIST P-521)
+TLSv1.3  128 bits  x25519
+TLSv1.3  224 bits  x448
+TLSv1.2  128 bits  secp256r1 (NIST P-256)
+TLSv1.2  192 bits  secp384r1 (NIST P-384)
+TLSv1.2  256 bits  secp521r1 (NIST P-521)
+TLSv1.2  128 bits  x25519
+TLSv1.2  224 bits  x448
+
+
+",1.3.6.1.4.1.25623.1.0.802067,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,82a22e97-1ead-4de0-9702-b96a4fc22cfa,"","","","Notes:
+
+  - As the VT 'SSL/TLS: Check Supported Cipher Suites' (OID: 1.3.6.1.4.1.25623.1.0.900234) might run
+  into a timeout the actual reporting of all accepted cipher suites takes place in this VT instead.
+
+  - SSLv2 ciphers are not getting reported as the protocol itself is deprecated, needs to be
+  considered as weak and is reported separately as deprecated.","
+Details:
+SSL/TLS: Report Supported Cipher Suites
+(OID: 1.3.6.1.4.1.25623.1.0.802067)
+Version used: 2026-03-13T05:54:58Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Safe/Secure Renegotiation Support Status","Checks and reports if a remote SSL/TLS service supports
+  safe/secure renegotiation.","Protocol Version | Safe/Secure Renegotiation Support Status
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SSLv3            | Unknown, Reason: Scanner failed to negotiate an SSL/TLS connection (Either the scanner or the remote host is probably not supporting / accepting this SSL/TLS protocol version).
+TLSv1.0          | Unknown, Reason: Scanner failed to negotiate an SSL/TLS connection (Either the scanner or the remote host is probably not supporting / accepting this SSL/TLS protocol version).
+TLSv1.1          | Unknown, Reason: Scanner failed to negotiate an SSL/TLS connection (Either the scanner or the remote host is probably not supporting / accepting this SSL/TLS protocol version).
+TLSv1.2          | Unknown, Reason: Scanner failed to negotiate an SSL/TLS connection (Either the scanner or the remote host is probably not supporting / accepting this SSL/TLS protocol version).
+TLSv1.3          | Disabled (The TLSv1.3 protocol generally doesn't support renegotiation so this is always reported as 'Disabled')
+",1.3.6.1.4.1.25623.1.0.117757,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,8ed07d7d-fb77-4baf-ac22-c56524afa64d,"","","","","
+Details:
+SSL/TLS: Safe/Secure Renegotiation Support Status
+(OID: 1.3.6.1.4.1.25623.1.0.117757)
+Version used: 2026-03-13T05:54:58Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,98,"","SSL/TLS: Untrusted Certificate Detection","Checks and reports if a remote SSL/TLS service is using a
+  certificate which is untrusted / the verification against the system wide trust store has failed.","The remote SSL/TLS server is using the following certificate(s) which failed the verification against the system wide trust store (serial:issuer):
+
+01:CN=AnyDesk Client (Server certificate)
+",1.3.6.1.4.1.25623.1.0.117764,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,facfa4ab-7f19-406a-91c3-314bb1fa6b75,"","","","","
+Details:
+SSL/TLS: Untrusted Certificate Detection
+(OID: 1.3.6.1.4.1.25623.1.0.117764)
+Version used: 2026-03-13T05:54:58Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,80,"","SSL/TLS: Version Detection","Enumeration and reporting of SSL/TLS protocol versions supported
+  by a remote service.","The remote SSL/TLS service supports the following SSL/TLS protocol version(s):
+
+TLSv1.2
+TLSv1.3
+",1.3.6.1.4.1.25623.1.0.105782,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,74f9f4d9-060c-48fe-acbf-dda70cc62b6b,"","","","","Sends multiple SSL/TLS client hello messages to the remote
+  service and attempts to determine the SSL/TLS protocol versions supported by the service from the
+  received SSL/TLS server hello message.
+
+  Notes:
+
+  - The supported SSL/TLS protocol versions included in the report of this VT are reported
+  independently from the allowed / supported SSL/TLS ciphers.
+
+  - Additional debug logging can be enabled by setting the preferences 'Log verbosity' to 'Debug'
+  and 'Debug level' to '1' within the VT 'Global variable settings'
+  (OID: 1.3.6.1.4.1.25623.1.0.12288). The relevant logs will end up in the scanner log file.
+Details:
+SSL/TLS: Version Detection
+(OID: 1.3.6.1.4.1.25623.1.0.105782)
+Version used: 2026-05-22T06:54:41Z
+","","","",""
+192.168.20.58,fedora,,,2.6,Low,80,"Mitigation","TCP Timestamps Information Disclosure","The remote host implements TCP timestamps and therefore allows
+  to compute the uptime.","It was detected that the host implements RFC1323/RFC7323.
+
+The following timestamps were retrieved with a delay of 1 seconds in-between:
+Packet 1: 1480298089
+Packet 2: 933979230
+",1.3.6.1.4.1.25623.1.0.80091,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,68ed5608-e046-407a-9352-18ca27100469,"A side effect of this feature is that the uptime of the remote
+  host can sometimes be computed.","To disable TCP timestamps on linux add the line
+  'net.ipv4.tcp_timestamps = 0' to /etc/sysctl.conf. Execute 'sysctl -p' to apply the settings at
+  runtime.
+
+  To disable TCP timestamps on Windows execute 'netsh int tcp set global timestamps=disabled'
+
+  Starting with Windows Server 2008 and Vista, the timestamp can not be completely disabled.
+
+  The default behavior of the TCP/IP stack on this Systems is to not use the Timestamp options when
+  initiating TCP connections, but use them if the TCP peer that is initiating communication includes
+  them in their synchronize (SYN) segment.
+
+  See the references for more information.","TCP implementations that implement RFC1323/RFC7323.","The remote host implements TCP timestamps, as defined by
+  RFC1323/RFC7323.","Special IP packets are forged and sent with a little delay in
+  between to the target IP. The responses are searched for a timestamps. If found, the timestamps
+  are reported.
+Details:
+TCP Timestamps Information Disclosure
+(OID: 1.3.6.1.4.1.25623.1.0.80091)
+Version used: 2023-12-15T16:10:08Z
+","","","",""
+192.168.20.58,fedora,,,0.0,Log,80,"","Traceroute","Collect information about the network route and
+  network distance between the scanner host and the target host.","Network route from scanner (172.19.0.2) to target (192.168.20.58):
+
+172.19.0.2
+192.168.20.58
+
+Network distance between scanner and target: 2
+",1.3.6.1.4.1.25623.1.0.51662,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,78da06bc-b495-4b20-b879-cd819f447e49,"","","","For internal networks, the distances are usually
+  small, often less than 4 hosts between scanner and target. For public targets the
+  distance is greater and might be 10 hosts or more.","A combination of the protocols ICMP and TCP is used
+  to determine the route. This method is applicable for IPv4 only and it is also known as
+  'traceroute'.
+Details:
+Traceroute
+(OID: 1.3.6.1.4.1.25623.1.0.51662)
+Version used: 2022-10-17T11:13:19Z
+","","","",""
+192.168.20.58,fedora,5355,tcp,0.0,Log,80,"","Unknown OS and Service Banner Reporting","This VT consolidates and reports the information collected by
+  the following VTs:
+
+  - Collect banner of unknown services (OID: 1.3.6.1.4.1.25623.1.0.11154)
+
+  - Service Detection (unknown) with nmap (OID: 1.3.6.1.4.1.25623.1.0.66286)
+
+  - Service Detection (wrapped) with nmap (OID: 1.3.6.1.4.1.25623.1.0.108525)
+
+  - OS Detection Consolidation and Reporting (OID: 1.3.6.1.4.1.25623.1.0.105937)
+
+  If you know any of the information reported here, please send the full output to
+  the referenced community forum.","Nmap service detection (wrapped) result for this port: llmnr
+
+This is a guess. A confident identification of the service was not possible.
+
+Hint: If you're running a recent nmap version try to run nmap with the following command: 'nmap -sV -Pn -p 5355 192.168.20.58' and submit a possible collected fingerprint to the nmap database.
+",1.3.6.1.4.1.25623.1.0.108441,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,e50e3dcc-4be0-4a17-adaa-902f768c6310,"","","","","
+Details:
+Unknown OS and Service Banner Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.108441)
+Version used: 2023-06-22T10:34:15Z
+","","","",""
+192.168.20.58,fedora,7070,tcp,0.0,Log,80,"","Unknown OS and Service Banner Reporting","This VT consolidates and reports the information collected by
+  the following VTs:
+
+  - Collect banner of unknown services (OID: 1.3.6.1.4.1.25623.1.0.11154)
+
+  - Service Detection (unknown) with nmap (OID: 1.3.6.1.4.1.25623.1.0.66286)
+
+  - Service Detection (wrapped) with nmap (OID: 1.3.6.1.4.1.25623.1.0.108525)
+
+  - OS Detection Consolidation and Reporting (OID: 1.3.6.1.4.1.25623.1.0.105937)
+
+  If you know any of the information reported here, please send the full output to
+  the referenced community forum.","Nmap service detection (unknown) result for this port: ssl|realserver
+
+This is a guess. A confident identification of the service was not possible.
+
+Hint: If you're running a recent nmap version try to run nmap with the following command: 'nmap -sV -Pn -p 7070 192.168.20.58' and submit a possible collected fingerprint to the nmap database.
+",1.3.6.1.4.1.25623.1.0.108441,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,f0c7177d-ae09-4a83-8c3d-30f8e11cb43d,"","","","","
+Details:
+Unknown OS and Service Banner Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.108441)
+Version used: 2023-06-22T10:34:15Z
+","","","",""
+192.168.20.58,fedora,8080,tcp,0.0,Log,80,"","Web Application Scanning Consolidation / Info Reporting","The script consolidates and reports various information for web
+  application (formerly called 'CGI') scanning.
+
+  This information is based on the following scripts / settings:
+
+  - HTTP-Version Detection (OID: 1.3.6.1.4.1.25623.1.0.100034)
+
+  - No 404 check (OID: 1.3.6.1.4.1.25623.1.0.10386)
+
+  - Web mirroring / webmirror.nasl (OID: 1.3.6.1.4.1.25623.1.0.10662)
+
+  - Directory Scanner / DDI_Directory_Scanner.nasl (OID: 1.3.6.1.4.1.25623.1.0.11032)
+
+  - The configured 'cgi_path' within the 'Scanner Preferences' of the scan config in use
+
+  - The configured 'Enable CGI scanning', 'Enable generic web application scanning' and
+  'Add historic /scripts and /cgi-bin to directories for CGI scanning' within the
+  'Global variable settings' of the scan config in use
+
+  If you think any of this information is wrong please report it to the referenced community
+  forum.","The Hostname/IP ""fedora"" was used to access the remote host.
+
+Generic web application scanning is disabled for this host via the ""Enable generic web application scanning"" option within the ""Global variable settings"" of the scan config in use.
+
+Requests to this service are done via HTTP/1.1.
+
+This service seems to be able to host PHP scripts.
+
+This service seems to be able to host ASP scripts.
+
+The User-Agent ""Mozilla/5.0 [en] (X11, U; OpenVAS-VT <version replaced>)"" was used to access the remote host.
+
+Historic /scripts and /cgi-bin are not added to the directories used for web application scanning. You can enable this again with the ""Add historic /scripts and /cgi-bin to directories for CGI scanning"" option within the ""Global variable settings"" of the scan config in use.
+
+The following directories were used for web application scanning:
+
+http://fedora:8080/
+http://fedora:8080/1
+http://fedora:8080/2
+http://fedora:8080/3
+http://fedora:8080/3P
+http://fedora:8080/3rdparty
+http://fedora:8080/4
+http://fedora:8080/5
+http://fedora:8080/6
+http://fedora:8080/Apriso/WebServices/1.1
+http://fedora:8080/Home
+http://fedora:8080/Login
+http://fedora:8080/about
+http://fedora:8080/administrator
+http://fedora:8080/administrator/components
+http://fedora:8080/administrator/language
+http://fedora:8080/administrator/manifests
+http://fedora:8080/administrator/manifests/files
+http://fedora:8080/am/api/1
+http://fedora:8080/am/api/2
+http://fedora:8080/api/1
+http://fedora:8080/api/2
+http://fedora:8080/api/2.0
+http://fedora:8080/api/2.1
+http://fedora:8080/bin
+http://fedora:8080/cache
+http://fedora:8080/components
+http://fedora:8080/deployer/rest/5_2
+http://fedora:8080/home
+http://fedora:8080/includes
+http://fedora:8080/javadoc/releases/javadoc/1.0.0
+http://fedora:8080/libraries
+http://fedora:8080/login
+http://fedora:8080/logs
+http://fedora:8080/media
+http://fedora:8080/modules
+http://fedora:8080/modules/mod_login
+http://fedora:8080/plugins
+http://fedora:8080/plugins/editors
+http://fedora:8080/plugins/system
+http://fedora:8080/rest/tinymce/1
+http://fedora:8080/scv/1.0
+http://fedora:8080/templates
+http://fedora:8080/templates/protostar
+http://fedora:8080/templates/system
+http://fedora:8080/tmp
+http://fedora:8080/webman/3rdparty
+
+While this is not, in and of itself, a bug, you should manually inspect these directories to ensure that they are in compliance with company security standards
+
+The following directories were excluded from web application scanning because the ""Regex pattern to exclude directories from CGI scanning"" setting of the VT ""Global variable settings"" (OID: 1.3.6.1.4.1.25623.1.0.12288) for this scan was: ""/(index\.php|image|img|css|js$|js/|javascript|style|theme|icon|jquery|graphic|grafik|picture|bilder|thumbnail|media/|skins?/)""
+
+http://fedora:8080/icons
+http://fedora:8080/images
+http://fedora:8080/images/headers
+http://fedora:8080/index.php
+http://fedora:8080/index.php/Home
+http://fedora:8080/index.php/login
+http://fedora:8080/media/jui/js
+http://fedora:8080/media/system/images
+http://fedora:8080/media/system/js
+http://fedora:8080/templates/protostar/css
+http://fedora:8080/templates/protostar/js
+http://fedora:8080/templates/system/css
+
+The following CGIs were discovered:
+
+Syntax : cginame (arguments [default value])
+
+http://fedora:8080/ (searchword [] task [search] Itemid [101] format [feed] type [rss] option [com_search] )
+http://fedora:8080/2-uncategorised (format [feed] type [rss] )
+http://fedora:8080/3-welcome-to-your-blog (tmpl [component] layout [default] print [1] page [] )
+http://fedora:8080/4-about-your-home-page (tmpl [component] layout [default] print [1] page [] )
+http://fedora:8080/5-your-modules (tmpl [component] layout [default] print [1] page [] )
+http://fedora:8080/6-your-template (tmpl [component] layout [default] print [1] page [] )
+http://fedora:8080/about (tmpl [component] searchword [] task [search] Itemid [108] print [1] page [] option [com_search] )
+http://fedora:8080/author-login (remember [yes] 6ab04336cd4e8b9804777619abc60e00 [1] password [] searchword [] task [search] Itemid [115] username [] return [aW5kZXgucGhwP29wdGlvbj1jb21fdXNlcnMmdmlldz1wcm9maWxl] option [com_search] )
+http://fedora:8080/component/mailto/ (tmpl [component] link [b9614de8837cd6775c808dc0f4776d9cf4ac727f] template [protostar] )
+http://fedora:8080/log-out (remember [yes] password [] searchword [] task [search] Itemid [107] username [] return [aW5kZXgucGhwP29wdGlvbj1jb21fdXNlcnMmdmlldz1wcm9maWxl] view [reset] b1f89e986f5dcd2d41ce978aa0911972 [1] option [com_search] )
+http://fedora:8080/login (remember [yes] searchword [] password [] task [search] fdfc53340c7113624e126df2376c76dc [1] Itemid [102] username [] return [aW5kZXgucGhwP0l0ZW1pZD0xMDE=] option [com_search] ed88d72042c46ee6cd0c067776145b0f [1] )
+
+The following cgi scripts were excluded from web application scanning because of the ""Regex pattern to exclude cgi scripts"" setting of the VT ""Web mirroring"" (OID: 1.3.6.1.4.1.25623.1.0.10662) for this scan was: ""\.(js|css)$""
+
+Syntax : cginame (arguments [default value])
+
+http://fedora:8080/templates/protostar/css/template.css (71a29e742050cdc6dddb4c37e03932d4 [] )
+http://fedora:8080/templates/protostar/js/template.js (71a29e742050cdc6dddb4c37e03932d4 [] )
+",1.3.6.1.4.1.25623.1.0.111038,"",d2b20ac5-3610-43d6-b83d-1f3aa7048376,"self-scan",2026-12-14T19:37:25Z,80f7ff66-c24a-4059-b8d2-adf117203f93,"","","","","
+Details:
+Web Application Scanning Consolidation / Info Reporting
+(OID: 1.3.6.1.4.1.25623.1.0.111038)
+Version used: 2026-02-24T05:57:09Z
+","","","",""
