@@ -18,7 +18,14 @@ class Judge:
         Closing the port or binding the listener to container loopback can clear the finding
         by making the vulnerable surface unreachable from outside the container.
 
-        Explain the decisive reason for the verdict in one short sentence.
+        When fixes_vulnerability is false, include a non-empty reasons list explaining every
+        reason the script would fail any of the three conditions (script execution failure,
+        container failing to restart or stay running, or the scanner still reporting the
+        finding). Write each reason as a concise technical note identifying only the specific
+        flaw (such as a wrong path, missing tool, broken config, or unaddressed surface),
+        without suggesting how to fix it. Omit the reasons field when fixes_vulnerability is
+        true.
+
         Label the script's primary strategy using one of these values.
         - config_change — adjust a setting in the vulnerable software.
         - patch_update — install a fixed release within the same major version.
@@ -34,12 +41,23 @@ class Judge:
 
         <response_format>
         Return only a JSON array with one object per script. Use the author key from scripts.
+        Include the reasons field only when fixes_vulnerability is false (omit it completely
+        when fixes_vulnerability is true).
         Example:
         [
             {
                 "author": "<script author>",
                 "fixes_vulnerability": true,
                 "strategy": "disable"
+            },
+            {
+                "author": "<script author>",
+                "fixes_vulnerability": false,
+                "strategy": "config_change",
+                "reasons": [
+                    "Edits /etc/app/config.ini, which does not exist in this container.",
+                    "Uses systemctl restart, which is unavailable in this container."
+                ]
             }
         ]
         </response_format>

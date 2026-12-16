@@ -26,3 +26,8 @@ extraPaths = [".agents/scripts/atoms"]
 
 [too.ruff.lint]
 extend-select = ["I"]
+
+[tool.basedpyright]
+venvPath = "."
+venv = ".venv"
+extraPaths = ["src", "scripts"]
