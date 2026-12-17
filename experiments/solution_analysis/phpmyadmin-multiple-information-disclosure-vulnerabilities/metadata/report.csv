@@ -1,0 +1,19 @@
+IP,Hostname,Port,Port Protocol,CVSS,Severity,QoD,Solution Type,NVT Name,Summary,Specific Result,NVT OID,CVEs,Task ID,Task Name,Timestamp,Result ID,Impact,Solution,Affected Software/OS,Vulnerability Insight,Vulnerability Detection Method,Product Detection Result,BIDs,CERTs,Other References
+192.168.20.58,fedora,8080,tcp,5.3,Medium,95,VendorFix,phpMyAdmin Multiple Information Disclosure Vulnerabilities,phpMyAdmin is prone to multiple information disclosure vulnerabilities.,"Vulnerable URL: http://fedora:8080//libraries/error_report.lib.php
+",1.3.6.1.4.1.25623.1.0.808252,"CVE-2016-5098,CVE-2016-5097",d2b20ac5-3610-43d6-b83d-1f3aa7048376,self-scan,2026-12-17T01:30:03Z,aeb7311a-bee7-42cf-83fb-1d9dbf056fbd,"Successful exploitation will allow remote
+  attackers to determine the existence of arbitrary files by triggering an error
+  and also to obtain sensitive information by reading (1) HTTP requests or (2)
+  server logs.","Upgrade to phpMyAdmin version 4.6.2 or
+  later.",phpMyAdmin versions before 4.6.2,"Multiple flaws exist due to:
+
+  - A directory traversal vulnerability in 'libraries/error_report.lib.php'
+    script.
+
+  - The tokens are placed in query strings and does not arrange for them to be
+    stripped before external navigation.","Send a crafted request via HTTP GET and
+  check whether it is able to obtain sensitive information or not.
+Details:
+phpMyAdmin Multiple Information Disclosure Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.808252)
+Version used: 2023-10-17T05:05:34Z
+",,,"DFN-CERT-2016-0851,CB-K16/0799",

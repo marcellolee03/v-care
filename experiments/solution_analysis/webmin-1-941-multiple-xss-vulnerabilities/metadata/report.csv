@@ -1,0 +1,16 @@
+IP,Hostname,Port,Port Protocol,CVSS,Severity,QoD,Solution Type,NVT Name,Summary,Specific Result,NVT OID,CVEs,Task ID,Task Name,Timestamp,Result ID,Impact,Solution,Affected Software/OS,Vulnerability Insight,Vulnerability Detection Method,Product Detection Result,BIDs,CERTs,Other References
+192.168.20.58,fedora,10000,tcp,6.1,Medium,80,VendorFix,Webmin <= 1.941 Multiple XSS Vulnerabilities,Webmin is prone to multiple cross-site scripting vulnerabilities.,"Installed version: 1.910
+Fixed version:     1.953
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.144734,"CVE-2020-8820,CVE-2020-8821,CVE-2020-12670",d2b20ac5-3610-43d6-b83d-1f3aa7048376,self-scan,2026-12-17T16:37:47Z,210b4f09-d700-462c-b6dd-1cb3ba940a73,,Update to version 1.953 or later.,Webmin version 1.941 and prior.,"The following vulnerabilities exist:
+
+  - XSS in the Command Shell module (CVE-2020-8820 and CVE-2020-8821)
+
+  - XSS in the Read Mail module (CVE-2020-12670)","Checks if a vulnerable version is present on the target host.
+Details:
+Webmin <= 1.941 Multiple XSS Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.144734)
+Version used: 2021-08-16T12:00:57Z
+",,,CB-K20/0973,

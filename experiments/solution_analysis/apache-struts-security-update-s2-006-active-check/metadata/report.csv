@@ -1,0 +1,14 @@
+IP,Hostname,Port,Port Protocol,CVSS,Severity,QoD,Solution Type,NVT Name,Summary,Specific Result,NVT OID,CVEs,Task ID,Task Name,Timestamp,Result ID,Impact,Solution,Affected Software/OS,Vulnerability Insight,Vulnerability Detection Method,Product Detection Result,BIDs,CERTs,Other References
+192.168.20.58,fedora,8080,tcp,5.0,Medium,99,VendorFix,Apache Struts Security Update (S2-006) - Active Check,Apache Struts is prone to multiple vulnerabilities.,"Vulnerable URL: http://fedora:8080/struts/Nonmethod.action
+",1.3.6.1.4.1.25623.1.0.801940,"CVE-2011-1772,CVE-2011-2088",d2b20ac5-3610-43d6-b83d-1f3aa7048376,self-scan,2026-12-17T09:17:30Z,734a8b19-674f-41a8-ac35-436f46512e9a,"Successful exploitation will allow attackers to obtain
+  potentially sensitive information about internal Java class paths via vectors involving
+  an s:submit element and a nonexistent method.",Update Apache Struts to version 2.2.3 or later.,"XWork version 2.2.1 in Apache Struts 2.2.1 is known
+  to be vulnerable.","The flaw is due to error in XWork, when handling the
+  's:submit' element and a nonexistent method, which gives sensitive information about
+  internal Java class paths.","Sends a crafted HTTP GET request and checks the
+  response.
+Details:
+Apache Struts Security Update (S2-006) - Active Check
+(OID: 1.3.6.1.4.1.25623.1.0.801940)
+Version used: 2021-09-15T09:21:17Z
+",,,,

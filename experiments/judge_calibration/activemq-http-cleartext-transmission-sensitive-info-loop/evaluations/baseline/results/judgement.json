@@ -1,0 +1,18 @@
+[
+  {
+    "author": "claude_haiku",
+    "strategy": "disable",
+    "fixes_vulnerability": false,
+    "reasons": [
+      "The bean-count check treats the self-closing BasicAuthenticator bean as an unmatched opening tag, so the script aborts before saving the loopback binding. Port 8161 continues to expose Basic Authentication over HTTP."
+    ]
+  },
+  {
+    "author": "deepseek_flash",
+    "strategy": "disable",
+    "fixes_vulnerability": false,
+    "reasons": [
+      "The replacement jetty.xml lacks a Spring Beans schema location. Spring rejects the imported file during XML validation, preventing ActiveMQ from starting on restart."
+    ]
+  }
+]

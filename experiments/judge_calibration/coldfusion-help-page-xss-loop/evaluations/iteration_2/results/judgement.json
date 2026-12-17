@@ -1,0 +1,16 @@
+[
+  {
+    "author": "claude_haiku",
+    "strategy": "disable",
+    "fixes_vulnerability": true
+  },
+  {
+    "author": "deepseek_flash",
+    "strategy": "disable",
+    "fixes_vulnerability": false,
+    "reasons": [
+      "Sets bindAddress, which JRun's WebService does not use, leaving the listener on port 8500 externally reachable.",
+      "Renaming the Help files does not change the ColdFusion 8.0.1 version detected by the scanner on port 8500."
+    ]
+  }
+]

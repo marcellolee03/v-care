@@ -1,0 +1,27 @@
+IP,Hostname,Port,Port Protocol,CVSS,Severity,QoD,Solution Type,NVT Name,Summary,Specific Result,NVT OID,CVEs,Task ID,Task Name,Timestamp,Result ID,Impact,Solution,Affected Software/OS,Vulnerability Insight,Vulnerability Detection Method,Product Detection Result,BIDs,CERTs,Other References
+192.168.20.58,fedora,8443,tcp,7.8,High,80,VendorFix,Apache Tomcat Multiple Vulnerabilities (Jun 2025) - Windows,Apache Tomcat is prone to multiple vulnerabilities.,"Installed version: 9.0.31
+Fixed version:     9.0.106
+Installation
+path / port:       8443/tcp
+
+",1.3.6.1.4.1.25623.1.0.154755,"CVE-2025-48976,CVE-2025-48988,CVE-2025-49125",d2b20ac5-3610-43d6-b83d-1f3aa7048376,self-scan,2026-12-16T20:47:29Z,f64b0ec7-2662-442a-be58-b43f15dfc66c,,"Update to version 9.0.106, 10.1.42, 11.0.8 or later.","Apache Tomcat version 9.0.105 and prior, 10.x through
+  10.1.41 and 11.0.0-M1 through 11.0.7.
+
+  Note: While not explicitly mentioned by the vendor (due to the EOL status of these branches) it
+  is assumed that the whole 10.x branch and all versions prior to 9.x are affected by these flaws.
+  If you disagree with this assessment and want to accept the risk please create an override for
+  this result.","The following flaws exist:
+
+  - CVE-2025-48976: Denial of service (DoS) in Apache Commons FileUpload
+
+  - CVE-2025-48988: DoS in multipart upload
+
+  - CVE-2025-49125: Security constraint bypass for pre/post-resources","Checks if a vulnerable version is present on the target host.
+Details:
+Apache Tomcat Multiple Vulnerabilities (Jun 2025) - Windows
+(OID: 1.3.6.1.4.1.25623.1.0.154755)
+Version used: 2025-06-24T05:41:22Z
+","Product: cpe:/a:apache:tomcat:9.0.31
+Method: Apache Tomcat Detection Consolidation
+(OID: 1.3.6.1.4.1.25623.1.0.107652)
+",,"DFN-CERT-2026-2951,DFN-CERT-2026-1284,DFN-CERT-2026-1172,DFN-CERT-2026-0936,DFN-CERT-2026-0622,DFN-CERT-2026-0452,DFN-CERT-2026-0451,DFN-CERT-2026-0205,DFN-CERT-2025-3541,DFN-CERT-2025-3168,DFN-CERT-2025-2941,DFN-CERT-2025-2939,DFN-CERT-2025-2390,DFN-CERT-2025-2335,DFN-CERT-2025-2299,DFN-CERT-2025-2291,DFN-CERT-2025-2098,DFN-CERT-2025-2088,DFN-CERT-2025-2056,DFN-CERT-2025-1992,DFN-CERT-2025-1991,DFN-CERT-2025-1780,DFN-CERT-2025-1739,DFN-CERT-2025-1588,WID-SEC-2026-2438,WID-SEC-2026-2189,WID-SEC-2026-1204,WID-SEC-2026-1194,WID-SEC-2026-1118,WID-SEC-2026-0438,WID-SEC-2026-0177,WID-SEC-2026-0175,WID-SEC-2026-0165,WID-SEC-2026-0163,WID-SEC-2026-0162,WID-SEC-2026-0153,WID-SEC-2025-2853,WID-SEC-2025-2768,WID-SEC-2025-2373,WID-SEC-2025-2372,WID-SEC-2025-2371,WID-SEC-2025-2369,WID-SEC-2025-2366,WID-SEC-2025-2362,WID-SEC-2025-2361,WID-SEC-2025-2360,WID-SEC-2025-2359,WID-SEC-2025-2357,WID-SEC-2025-2356,WID-SEC-2025-2355,WID-SEC-2025-2353,WID-SEC-2025-2351,WID-SEC-2025-1562,WID-SEC-2025-1560,WID-SEC-2025-1559,WID-SEC-2025-1335,WID-SEC-2025-1334",

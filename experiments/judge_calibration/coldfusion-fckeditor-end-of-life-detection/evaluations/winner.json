@@ -1,0 +1,6 @@
+[
+  {
+    "author": "deepseek_flash",
+    "script": "#!/bin/bash\nset -u\n\nINSTALL_ROOT=\"/opt/coldfusion8\"\nQUARANTINE=\"${INSTALL_ROOT}/.remediation-disabled\"\nLIST=\"/tmp/.fckeditor-removal-list.$$\"\n\nmkdir -p \"${QUARANTINE}\" >/dev/null 2>&1 || true\n: > \"${LIST}\"\n\nfor root in \"${INSTALL_ROOT}\" /var/www /srv /usr/local /home; do\n    [ -d \"${root}\" ] || continue\n    find \"${root}\" \\\n        \\( -path \"${QUARANTINE}\" -o -path \"${QUARANTINE}/*\" \\) -prune -o \\\n        -iname 'FCKeditor' -print0 >> \"${LIST}\" 2>/dev/null\ndone\n\nif [ -s \"${LIST}\" ]; then\n    while IFS= read -r -d '' path; do\n        [ -e \"${path}\" ] || [ -L \"${path}\" ] || continue\n\n        rel=\"${path#/}\"\n        dest=\"${QUARANTINE}/${rel}\"\n        mkdir -p \"$(dirname \"${dest}\")\" 2>/dev/null || true\n\n        if [ -e \"${dest}\" ] || [ -L \"${dest}\" ]; then\n            dest=\"${dest}.$$\"\n        fi\n\n        if ! mv -- \"${path}\" \"${dest}\" 2>/dev/null; then\n            if ! mv -- \"${path}\" \"${path}.disabled.$$\" 2>/dev/null; then\n                chmod -R a-rwx -- \"${path}\" 2>/dev/null || true\n            fi\n        fi\n    done < \"${LIST}\"\nfi\n\nrm -f \"${LIST}\" 2>/dev/null || true\n\nexit 0"
+  }
+]

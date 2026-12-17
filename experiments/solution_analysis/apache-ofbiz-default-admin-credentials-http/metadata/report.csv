@@ -1,0 +1,12 @@
+IP,Hostname,Port,Port Protocol,CVSS,Severity,QoD,Solution Type,NVT Name,Summary,Specific Result,NVT OID,CVEs,Task ID,Task Name,Timestamp,Result ID,Impact,Solution,Affected Software/OS,Vulnerability Insight,Vulnerability Detection Method,Product Detection Result,BIDs,CERTs,Other References
+192.168.20.58,fedora,8443,tcp,7.5,High,98,Mitigation,Apache OFBiz Default Admin Credentials (HTTP),"Apache OFBiz is using a default administrator username and
+  password.","It was possible to login with the default credentials ""admin:ofbiz"" at the following modules:
+
+https://fedora:8443/myportal/control/login
+",1.3.6.1.4.1.25623.1.0.101023,,d2b20ac5-3610-43d6-b83d-1f3aa7048376,self-scan,2026-12-16T20:47:29Z,0fcebfd1-1db9-4f60-9833-3b9d2ca7c3bf,"This allows an attacker to gain administrative access to the
+  remote application.",Set a strong password for the 'admin' account.,,,"
+Details:
+Apache OFBiz Default Admin Credentials (HTTP)
+(OID: 1.3.6.1.4.1.25623.1.0.101023)
+Version used: 2025-12-17T05:46:28Z
+",,,,

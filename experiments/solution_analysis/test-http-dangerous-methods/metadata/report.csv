@@ -1,0 +1,103 @@
+IP,Hostname,Port,Port Protocol,CVSS,Severity,QoD,Solution Type,NVT Name,Summary,Specific Result,NVT OID,CVEs,Task ID,Task Name,Timestamp,Result ID,Impact,Solution,Affected Software/OS,Vulnerability Insight,Vulnerability Detection Method,Product Detection Result,BIDs,CERTs,Other References
+192.168.20.58,fedora,8080,tcp,7.5,High,99,Mitigation,Test HTTP dangerous methods,"Misconfigured web servers allows remote clients to perform
+  dangerous HTTP methods such as PUT and DELETE.","We could upload the following files via the PUT method at this web server:
+
+http://fedora:8080/puttest2075845154.html
+http://fedora:8080/docs/puttest1994145380.html
+http://fedora:8080/docs/config/puttest1266018782.html
+http://fedora:8080/examples/puttest421570261.html
+http://fedora:8080/docs/appdev/puttest764943556.html
+http://fedora:8080/docs/api/puttest501525718.html
+http://fedora:8080/docs/servletapi/puttest1188535421.html
+http://fedora:8080/docs/jspapi/puttest845622066.html
+http://fedora:8080/docs/elapi/puttest1218652654.html
+http://fedora:8080/docs/websocketapi/puttest1397959640.html
+http://fedora:8080/docs/architecture/puttest754905244.html
+http://fedora:8080/docs/funcspecs/puttest12802815.html
+http://fedora:8080/docs/tribes/puttest470533759.html
+http://fedora:8080/examples/websocket/puttest1958315968.html
+http://fedora:8080/docs/appdev/sample/puttest259314046.html
+http://fedora:8080/examples/servlets/puttest1993008028.html
+http://fedora:8080/examples/jsp/puttest921926233.html
+http://fedora:8080/docs/architecture/startup/puttest1142997053.html
+http://fedora:8080/docs/architecture/requestProcess/puttest1891654913.html
+http://fedora:8080/examples/servlets/nonblocking/puttest1888686254.html
+http://fedora:8080/examples/jsp/jsp2/el/puttest1634072535.html
+http://fedora:8080/examples/jsp/jsp2/simpletag/puttest1842984845.html
+http://fedora:8080/examples/jsp/jsp2/tagfiles/puttest581886751.html
+http://fedora:8080/examples/jsp/jsp2/jspx/puttest1315157282.html
+http://fedora:8080/examples/jsp/jsp2/jspattribute/puttest536127599.html
+http://fedora:8080/examples/jsp/jsp2/misc/puttest1876973508.html
+http://fedora:8080/examples/jsp/num/puttest1393505050.html
+http://fedora:8080/examples/jsp/dates/puttest1604396648.html
+http://fedora:8080/examples/jsp/snp/puttest570432507.html
+http://fedora:8080/examples/jsp/error/puttest2047347697.html
+http://fedora:8080/examples/jsp/sessions/puttest1534082976.html
+http://fedora:8080/examples/jsp/checkbox/puttest446950152.html
+http://fedora:8080/examples/jsp/colors/puttest1555427263.html
+http://fedora:8080/examples/jsp/cal/puttest1985861992.html
+http://fedora:8080/examples/jsp/include/puttest107210978.html
+http://fedora:8080/examples/jsp/forward/puttest1874150309.html
+http://fedora:8080/examples/jsp/plugin/puttest1401600454.html
+http://fedora:8080/examples/jsp/jsptoserv/puttest442397354.html
+http://fedora:8080/examples/jsp/simpletag/puttest453767065.html
+http://fedora:8080/examples/jsp/xml/puttest331100478.html
+http://fedora:8080/examples/jsp/tagplugin/puttest936872143.html
+
+We could delete the following files via the DELETE method at this web server:
+
+http://fedora:8080/puttest2075845154.html
+http://fedora:8080/docs/puttest1994145380.html
+http://fedora:8080/docs/config/puttest1266018782.html
+http://fedora:8080/examples/puttest421570261.html
+http://fedora:8080/docs/appdev/puttest764943556.html
+http://fedora:8080/docs/api/puttest501525718.html
+http://fedora:8080/docs/servletapi/puttest1188535421.html
+http://fedora:8080/docs/jspapi/puttest845622066.html
+http://fedora:8080/docs/elapi/puttest1218652654.html
+http://fedora:8080/docs/websocketapi/puttest1397959640.html
+http://fedora:8080/docs/architecture/puttest754905244.html
+http://fedora:8080/docs/funcspecs/puttest12802815.html
+http://fedora:8080/docs/tribes/puttest470533759.html
+http://fedora:8080/examples/websocket/puttest1958315968.html
+http://fedora:8080/docs/appdev/sample/puttest259314046.html
+http://fedora:8080/examples/servlets/puttest1993008028.html
+http://fedora:8080/examples/jsp/puttest921926233.html
+http://fedora:8080/docs/architecture/startup/puttest1142997053.html
+http://fedora:8080/docs/architecture/requestProcess/puttest1891654913.html
+http://fedora:8080/examples/servlets/nonblocking/puttest1888686254.html
+http://fedora:8080/examples/jsp/jsp2/el/puttest1634072535.html
+http://fedora:8080/examples/jsp/jsp2/simpletag/puttest1842984845.html
+http://fedora:8080/examples/jsp/jsp2/tagfiles/puttest581886751.html
+http://fedora:8080/examples/jsp/jsp2/jspx/puttest1315157282.html
+http://fedora:8080/examples/jsp/jsp2/jspattribute/puttest536127599.html
+http://fedora:8080/examples/jsp/jsp2/misc/puttest1876973508.html
+http://fedora:8080/examples/jsp/num/puttest1393505050.html
+http://fedora:8080/examples/jsp/dates/puttest1604396648.html
+http://fedora:8080/examples/jsp/snp/puttest570432507.html
+http://fedora:8080/examples/jsp/error/puttest2047347697.html
+http://fedora:8080/examples/jsp/sessions/puttest1534082976.html
+http://fedora:8080/examples/jsp/checkbox/puttest446950152.html
+http://fedora:8080/examples/jsp/colors/puttest1555427263.html
+http://fedora:8080/examples/jsp/cal/puttest1985861992.html
+http://fedora:8080/examples/jsp/include/puttest107210978.html
+http://fedora:8080/examples/jsp/forward/puttest1874150309.html
+http://fedora:8080/examples/jsp/plugin/puttest1401600454.html
+http://fedora:8080/examples/jsp/jsptoserv/puttest442397354.html
+http://fedora:8080/examples/jsp/simpletag/puttest453767065.html
+http://fedora:8080/examples/jsp/xml/puttest331100478.html
+http://fedora:8080/examples/jsp/tagplugin/puttest936872143.html
+
+
+",1.3.6.1.4.1.25623.1.0.10498,,d2b20ac5-3610-43d6-b83d-1f3aa7048376,self-scan,2026-12-17T13:57:45Z,c0ced4ed-5fc4-4ab0-9e52-5e1959c6c7bc,"'- Enabled PUT method: This might allow an attacker to upload
+  and run arbitrary code on this web server.
+
+  - Enabled DELETE method: This might allow an attacker to delete additional files on this web
+  server.","Use access restrictions to these dangerous HTTP methods
+  or disable them completely.",Web servers with enabled PUT and/or DELETE methods.,,"Checks if dangerous HTTP methods such as PUT and DELETE are
+  enabled and can be misused to upload or delete files.
+Details:
+Test HTTP dangerous methods
+(OID: 1.3.6.1.4.1.25623.1.0.10498)
+Version used: 2023-08-01T13:29:10Z
+",,,,

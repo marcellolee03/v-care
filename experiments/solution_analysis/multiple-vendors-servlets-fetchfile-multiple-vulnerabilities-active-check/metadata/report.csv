@@ -1,0 +1,14 @@
+IP,Hostname,Port,Port Protocol,CVSS,Severity,QoD,Solution Type,NVT Name,Summary,Specific Result,NVT OID,CVEs,Task ID,Task Name,Timestamp,Result ID,Impact,Solution,Affected Software/OS,Vulnerability Insight,Vulnerability Detection Method,Product Detection Result,BIDs,CERTs,Other References
+192.168.20.58,fedora,3000,tcp,7.5,High,95,WillNotFix,Multiple Vendors /servlets/FetchFile Multiple Vulnerabilities - Active Check,"Multiple vulnerabilities affecting the remote device have been
+  found, these vulnerabilities allows uploading of arbitrary files and their execution, arbitrary
+  file download (with directory traversal), use of a weak algorithm for storing passwords and
+  session hijacking.","Vulnerable URL: http://fedora:3000/servlets/FetchFile?fileName=../../../../../../../etc/passwd
+",1.3.6.1.4.1.25623.1.0.105858,CVE-2016-6601,d2b20ac5-3610-43d6-b83d-1f3aa7048376,self-scan,2026-12-17T15:18:36Z,8101d1c8-386d-45fa-bcde-4c8333190ed8,,"No known solution was made available for at least one year
+  since the disclosure of this vulnerability. Likely none will be provided anymore. General
+  solution options are to upgrade to a newer release, disable respective features, remove the
+  product or replace the product by another one.",,,"Try to read files like /etc/passwd or conf/securitydbData.xml.
+Details:
+Multiple Vendors '/servlets/FetchFile' Multiple Vulnerabilities - Active Che...
+(OID: 1.3.6.1.4.1.25623.1.0.105858)
+Version used: 2025-04-15T05:54:49Z
+",,,,

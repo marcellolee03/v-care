@@ -1,0 +1,27 @@
+IP,Hostname,Port,Port Protocol,CVSS,Severity,QoD,Solution Type,NVT Name,Summary,Specific Result,NVT OID,CVEs,Task ID,Task Name,Timestamp,Result ID,Impact,Solution,Affected Software/OS,Vulnerability Insight,Vulnerability Detection Method,Product Detection Result,BIDs,CERTs,Other References
+192.168.20.58,fedora,8080,tcp,8.0,High,80,VendorFix,ownCloud < 10.15.3 Multiple Vulnerabilities,ownCloud is prone to multiple vulnerabilities.,"Installed version: 10.12.1
+Fixed version:     10.15.3
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.125576,"CVE-2025-53827,CVE-2025-53828,CVE-2025-53829,CVE-2025-53830,CVE-2025-53831",d2b20ac5-3610-43d6-b83d-1f3aa7048376,self-scan,2026-12-16T23:36:31Z,3c2c37a9-a765-467d-b9ed-51b41449e58b,,Update to version 10.15.3 or later.,ownCloud prior to version 10.15.3.,"The following flaws exist:
+
+  - CVE-2025-53827: The web updater functionality presents security risks and is not
+  recommended for use. It can cause more security issues than benefits.
+
+  - CVE-2025-53828: Attackers with administrative privileges can use a server-side request
+  forgery (SSRF) vulnerability in the SharePoint app to execute arbitrary code on the system.
+
+  - CVE-2025-53829: ownCloud allows arbitrary remote service resolution for services such
+  as webdav, caldav, etc, which could potentially be exploited by attackers.
+
+  - CVE-2025-53830: Attackers with administrative privileges can exploit an SSRF
+  vulnerability to load and execute arbitrary code.
+
+  - CVE-2025-53831: Attackers with access to the DrawIO app can leverage improper neutralization of
+  input during web page generation to achieve stored cross-site scripting (XSS).","Checks if a vulnerable version is present on the target host.
+Details:
+ownCloud < 10.15.3 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.125576)
+Version used: 2026-07-21T06:26:46Z
+",,,,

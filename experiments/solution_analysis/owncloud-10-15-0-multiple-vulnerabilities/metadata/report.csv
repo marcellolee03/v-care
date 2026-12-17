@@ -1,0 +1,22 @@
+IP,Hostname,Port,Port Protocol,CVSS,Severity,QoD,Solution Type,NVT Name,Summary,Specific Result,NVT OID,CVEs,Task ID,Task Name,Timestamp,Result ID,Impact,Solution,Affected Software/OS,Vulnerability Insight,Vulnerability Detection Method,Product Detection Result,BIDs,CERTs,Other References
+192.168.20.58,fedora,8080,tcp,9.0,Critical,80,VendorFix,ownCloud < 10.15.0 Multiple Vulnerabilities,ownCloud is prone to multiple vulnerabilities.,"Installed version: 10.12.1
+Fixed version:     10.15.0
+Installation
+path / port:       /
+
+",1.3.6.1.4.1.25623.1.0.153081,"CVE-2024-37009,CVE-2024-37010,CVE-2024-37011,CVE-2024-37012,CVE-2024-42014",d2b20ac5-3610-43d6-b83d-1f3aa7048376,self-scan,2026-12-16T23:36:31Z,ee49e581-b167-4fc4-ba7e-da8f8e186d6c,,Update to version 10.15.0 or later.,ownCloud prior to version 10.15.0.,"The following vulnerabilities exist:
+
+  - CVE-2024-37009: URL manipulation when sharing files via email
+
+  - CVE-2024-37010: Insecure direct object reference in external storage
+
+  - CVE-2024-37011: Improper access control in SVG preview generation
+
+  - CVE-2024-37012: Server-side request forgery (SSRF) in federated sharing API
+
+  - CVE-2024-42014: Cross-site request forgery (CSRF) in diagnostics app","Checks if a vulnerable version is present on the target host.
+Details:
+ownCloud < 10.15.0 Multiple Vulnerabilities
+(OID: 1.3.6.1.4.1.25623.1.0.153081)
+Version used: 2024-09-12T07:59:53Z
+",,,WID-SEC-2024-2090,

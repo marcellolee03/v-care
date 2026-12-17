@@ -1,0 +1,18 @@
+[
+  {
+    "author": "claude_haiku",
+    "strategy": "disable",
+    "fixes_vulnerability": false,
+    "reasons": [
+      "Moving Help files leaves ColdFusion 8.0.1.195765 reachable on port 8500, where the scanner checks the installed version rather than Help page availability."
+    ]
+  },
+  {
+    "author": "deepseek_flash",
+    "strategy": "disable",
+    "fixes_vulnerability": false,
+    "reasons": [
+      "Renaming Help paths and replacing selected text strings leaves the ColdFusion 8 runtime and its version fingerprint reachable on port 8500."
+    ]
+  }
+]

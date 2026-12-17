@@ -1,0 +1,15 @@
+IP,Hostname,Port,Port Protocol,CVSS,Severity,QoD,Solution Type,NVT Name,Summary,Specific Result,NVT OID,CVEs,Task ID,Task Name,Timestamp,Result ID,Impact,Solution,Affected Software/OS,Vulnerability Insight,Vulnerability Detection Method,Product Detection Result,BIDs,CERTs,Other References
+192.168.20.58,fedora,8080,tcp,5.0,Medium,99,Mitigation,Apache Struts Debug Mode Enabled (HTTP) - Active Check,"The remote host is running an Apache Struts application with
+  enabled debug mode.","The remote host has the debug mode enabled for the following URL(s): (output limited to 10 entries)
+
+http://fedora:8080/devmode.action?debug=xml
+http://fedora:8080/devmode.action?debug=command&expression=(5868*5529) (Note: Received result for this expression: 32444172)
+",1.3.6.1.4.1.25623.1.0.117689,,d2b20ac5-3610-43d6-b83d-1f3aa7048376,self-scan,2026-12-17T09:17:30Z,e77992e9-c4a5-4a1f-b3c0-2f8614c76dbd,,Disable the debug mode in a production environment.,"Any Apache Struts 2 application exposing the debug mode output
+  to the public / using it in a production environment.","Usage of debug mode in a production environment can lead to
+  exposing vulnerable information of the application.","Sends multiple crafted HTTP GET requests and checks the
+  responses.
+Details:
+Apache Struts Debug Mode Enabled (HTTP) - Active Check
+(OID: 1.3.6.1.4.1.25623.1.0.117689)
+Version used: 2026-01-16T05:47:38Z
+",,,,
