@@ -1,0 +1,99 @@
+{
+  "service": {
+    "port_internal": 8080,
+    "protocol": "tcp",
+    "application": "tomcat",
+    "version": "",
+    "install_method": "tarball",
+    "install_root": "/opt/liferay/tomcat",
+    "config_paths": [
+      "/opt/liferay/tomcat/conf/logging.properties",
+      "/opt/liferay/tomcat/conf"
+    ]
+  },
+  "os": {
+    "distro": "alpine",
+    "release": "3.9.3",
+    "package_manager": "apk",
+    "repos_reachable": true,
+    "tools": [
+      "apk",
+      "awk",
+      "base64",
+      "bash",
+      "cat",
+      "chmod",
+      "chown",
+      "cp",
+      "crontab",
+      "curl",
+      "cut",
+      "egrep",
+      "find",
+      "getent",
+      "grep",
+      "gzip",
+      "head",
+      "hostname",
+      "ifconfig",
+      "ip",
+      "java",
+      "javac",
+      "killall",
+      "ls",
+      "lsof",
+      "mkdir",
+      "mount",
+      "mv",
+      "nc",
+      "netstat",
+      "nslookup",
+      "od",
+      "ping",
+      "pkill",
+      "ps",
+      "readlink",
+      "realpath",
+      "rm",
+      "route",
+      "sed",
+      "sh",
+      "sort",
+      "strings",
+      "tail",
+      "tar",
+      "touch",
+      "tr",
+      "uname",
+      "uniq",
+      "wget",
+      "xargs"
+    ]
+  },
+  "filesystem": {
+    "exec_user": "1000",
+    "writable": [
+      "/dev/shm",
+      "/opt/liferay",
+      "/opt/liferay/tomcat",
+      "/opt/liferay/tomcat/conf",
+      "/tmp",
+      "/usr/lib/jvm/zulu-8/bin"
+    ],
+    "mounts": [],
+    "volatile_paths": [
+      "/dev/shm",
+      "/run",
+      "/tmp"
+    ],
+    "capabilities": [
+      "none"
+    ],
+    "init_system": false,
+    "read_only_rootfs": false
+  },
+  "config_lifecycle": {
+    "applies_on_restart": true,
+    "main_pid_is_1": false
+  }
+}

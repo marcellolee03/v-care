@@ -1,0 +1,112 @@
+{
+  "service": {
+    "port_internal": 8081,
+    "protocol": "tcp",
+    "application": "karaf",
+    "version": "3.68.0",
+    "install_method": "image",
+    "install_root": ".",
+    "config_paths": []
+  },
+  "os": {
+    "distro": "rhel",
+    "release": "8.9",
+    "package_manager": "dnf",
+    "repos_reachable": true,
+    "tools": [
+      "awk",
+      "base64",
+      "bash",
+      "capsh",
+      "cat",
+      "chmod",
+      "chown",
+      "cp",
+      "curl",
+      "cut",
+      "egrep",
+      "find",
+      "findmnt",
+      "getcap",
+      "getent",
+      "grep",
+      "gzip",
+      "head",
+      "java",
+      "ls",
+      "mkdir",
+      "mount",
+      "mv",
+      "od",
+      "pkill",
+      "ps",
+      "readlink",
+      "realpath",
+      "rm",
+      "rpm",
+      "sed",
+      "setcap",
+      "sh",
+      "sort",
+      "systemctl",
+      "tail",
+      "tar",
+      "touch",
+      "tr",
+      "uname",
+      "uniq",
+      "xargs"
+    ]
+  },
+  "filesystem": {
+    "exec_user": "root",
+    "writable": [
+      ".",
+      "/dev/shm",
+      "/etc",
+      "/home",
+      "/nexus-data",
+      "/opt",
+      "/opt/sonatype/nexus",
+      "/root",
+      "/run",
+      "/srv",
+      "/tmp",
+      "/usr",
+      "/usr/bin",
+      "/usr/lib",
+      "/usr/lib/jvm/java-1.8.0-openjdk-1.8.0.412.b08-2.el8.x86_64/jre/bin",
+      "/usr/local",
+      "/var",
+      "/var/lib"
+    ],
+    "mounts": [
+      {
+        "type": "volume",
+        "source": "/var/lib/docker/volumes/7e0f1b09abdad347099e69247f05d1f97a2830ac033228fde63b25e498468102/_data",
+        "destination": "/nexus-data",
+        "rw": true
+      },
+      {
+        "type": "bind",
+        "source": "/home/saralee/workstation/larces/v-care/experiments/solution_analysis/generic-http-directory-traversal-file-inclusion-web-root-active-check/environment/admin.password",
+        "destination": "/nexus-data/admin.password",
+        "rw": true
+      }
+    ],
+    "volatile_paths": [
+      "/dev/shm",
+      "/run",
+      "/tmp"
+    ],
+    "capabilities": [
+      "default"
+    ],
+    "init_system": false,
+    "read_only_rootfs": false
+  },
+  "config_lifecycle": {
+    "applies_on_restart": true,
+    "main_pid_is_1": true
+  }
+}
