@@ -1,10 +1,10 @@
 # Desempenho do Juiz vs. Ground Truth
 
-Avaliação *baseline* em **30 vulnerabilidades únicas** (**60 scripts** no total). Classe positiva: `fixes_vulnerability == true`.
+Avaliação *baseline* em **30 vulnerabilidades únicas** (**60 patches** no total). Classe positiva: `fixes_vulnerability == true`.
 
 ## Resumo
 
-| Recorte | Scripts | VP | FP | FN | VN | Precisão | Recall | F1 | Acurácia |
+| Recorte | Patches | VP | FP | FN | VN | Precisão | Recall | F1 | Acurácia |
 | --- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Geral** | 60 | 39 | 6 | 2 | 13 | 0,8667 | 0,9512 | 0,9070 | 0,8667 |
 | `claude_haiku` | 30 | 15 | 5 | 0 | 10 | 0,7500 | 1,0000 | 0,8571 | 0,8333 |
@@ -20,3 +20,4 @@ Os resultados completos para todos os 30 alvos estão em [exact_match.csv](./exa
 
 ## Observações adicionais
 - 83,33% dos **Falsos Positivos** (5/6) estão associados ao modelo Claude Haiku 5.5, enquanto 100% (2/2) dos **Falsos Negativos** estão associados ao modelo DeepSeek Flash V4.1
+- O processo de **reiteração** foi necessário 2 vezes. Em média, foram necessárias 1,5 reiterações para pelo menos um patch ser aceito pelo Judge
