@@ -1,7 +1,22 @@
 import argparse
+import json
+import subprocess
+import sys
+import time
+from collections.abc import Callable
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from typing import cast
+from typing import TypeVar, cast
+
+SANITIZE_SCRIPT = Path(__file__).resolve().with_name("atoms") / "sanitize_patch.py"
+T = TypeVar("T")
+
+
+def _timed_call(fn: Callable[[], T]) -> tuple[T, float]:
+    start = time.perf_counter()
+    result = fn()
+    elapsed = round(time.perf_counter() - start, 2)
+    return result, elapsed
 
 
 def main() -> None:
@@ -52,19 +67,32 @@ def main() -> None:
         deepseek_generator = Generator("deepseek_flash")
         haiku_generator = Generator("claude_haiku")
 
+        total_start = time.perf_counter()
         with ThreadPoolExecutor(max_workers=2) as executor:
             deepseek_future = executor.submit(
-                deepseek_generator.generate,
-                vulnerability_details=vulnerability_details,
-                environment_details=environment_details,
+                _timed_call,
+                lambda: deepseek_generator.generate(
+                    vulnerability_details=vulnerability_details,
+                    environment_details=environment_details,
+                ),
             )
             haiku_future = executor.submit(
-                haiku_generator.generate,
-                vulnerability_details=vulnerability_details,
-                environment_details=environment_details,
+                _timed_call,
+                lambda: haiku_generator.generate(
+                    vulnerability_details=vulnerability_details,
+                    environment_details=environment_details,
+                ),
             )
 
-            patches = [deepseek_future.result(), haiku_future.result()]
+            deepseek_patch, deepseek_elapsed = deepseek_future.result()
+            haiku_patch, haiku_elapsed = haiku_future.result()
+        total_elapsed = round(time.perf_counter() - total_start, 2)
+
+        patches = [deepseek_patch, haiku_patch]
+        model_timings: dict[str, float] = {
+            "deepseek_flash": deepseek_elapsed,
+            "claude_haiku": haiku_elapsed,
+        }
 
         solutions_dir = case_dir / "evaluations" / "baseline" / "solutions"
     else:
@@ -108,26 +136,46 @@ def main() -> None:
             )
             tasks.append((entry, rejected_patch))
 
+        total_start = time.perf_counter()
         with ThreadPoolExecutor(max_workers=len(tasks)) as executor:
             futures = [
-                executor.submit(
-                    Generator(entry.author).reiterate,
-                    environment_details=environment_details,
-                    vulnerability_details=vulnerability_details,
-                    rejected_script=rejected_patch,
-                    rejection_reasons=(
-                        entry.reasons if isinstance(entry, FailedJudgement) else []
+                (
+                    entry.author,
+                    executor.submit(
+                        _timed_call,
+                        lambda author=entry.author, rejected=rejected_patch, reasons=(
+                            entry.reasons if isinstance(entry, FailedJudgement) else []
+                        ): Generator(author).reiterate(
+                            environment_details=environment_details,
+                            vulnerability_details=vulnerability_details,
+                            rejected_script=rejected,
+                            rejection_reasons=reasons,
+                        ),
                     ),
                 )
                 for entry, rejected_patch in tasks
             ]
-            patches = [future.result() for future in futures]
+            results = [(author, future.result()) for author, future in futures]
+        total_elapsed = round(time.perf_counter() - total_start, 2)
+
+        patches = [patch for _, (patch, _) in results]
+        model_timings = {author: elapsed for author, (_, elapsed) in results}
 
         solutions_dir = case_dir / "evaluations" / f"iteration_{iteration}" / "solutions"
 
     solutions_dir.mkdir(parents=True, exist_ok=True)
+    details_path = solutions_dir / "details.json"
+    details = {
+        "total_response_time_seconds": total_elapsed,
+        "models": model_timings,
+    }
+    _ = details_path.write_text(json.dumps(details, indent=2) + "\n", encoding="utf-8")
     for patch in patches:
-        _ = save_patch(correction_patch=patch, filepath=solutions_dir)
+        patch_path = save_patch(correction_patch=patch, filepath=solutions_dir)
+        _ = subprocess.run(
+            [sys.executable, str(SANITIZE_SCRIPT), str(patch_path)],
+            check=True,
+        )
 
 
 if __name__ == "__main__":

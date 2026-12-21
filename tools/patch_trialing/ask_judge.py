@@ -1,5 +1,6 @@
 import argparse
 import json
+import time
 from pathlib import Path
 from typing import cast, get_args
 
@@ -78,14 +79,26 @@ def main() -> None:
         patches[patch.author] = patch.script
 
     model: ModelName = selected_model or "gpt_sol"
-    judgements = Judge(model).judge(
+    judge = Judge(model)
+    start = time.perf_counter()
+    judgements = judge.judge(
         patches=patches,
         vulnerability_details=vulnerability_details,
         environment_details=environment_details,
     )
+    elapsed = round(time.perf_counter() - start, 2)
 
     results_dir = run_dir / "results"
     results_dir.mkdir(parents=True, exist_ok=True)
+    details = {
+        "total_response_time_seconds": elapsed,
+        "models": {
+            model: elapsed,
+        },
+    }
+    _ = (results_dir / "details.json").write_text(
+        json.dumps(details, indent=2) + "\n", encoding="utf-8"
+    )
     output = json.dumps(
         [judgement.model_dump(mode="json") for judgement in judgements], indent=2
     )
