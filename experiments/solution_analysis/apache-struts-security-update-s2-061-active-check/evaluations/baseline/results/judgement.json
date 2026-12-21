@@ -1,0 +1,21 @@
+[
+  {
+    "author": "claude_haiku",
+    "strategy": "patch_update",
+    "fixes_vulnerability": false,
+    "reasons": [
+      "Skips /root/.m2 and leaves the Maven dependency declaration unchanged, so the Maven launch still resolves the vulnerable Struts version.",
+      "Passes the downloaded JAR to Python instead of patch_archive.py, leaving embedded Struts copies unchanged.",
+      "Exits with status 1 if no standalone JAR is replaced; if one is replaced in place, the final filename-based check still flags its unchanged name as vulnerable."
+    ]
+  },
+  {
+    "author": "deepseek_flash",
+    "strategy": "patch_update",
+    "fixes_vulnerability": false,
+    "reasons": [
+      "Debian 10's Python 2.7 rejects the helper's rb-prefixed literals, preventing artifact validation and all archive, configuration, and template edits.",
+      "The script suppresses the helper failures and exits 0 without changing the vulnerable Struts endpoint on port 8080."
+    ]
+  }
+]

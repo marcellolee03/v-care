@@ -1,0 +1,16 @@
+[
+  {
+    "author": "claude_haiku",
+    "strategy": "patch_update",
+    "fixes_vulnerability": false,
+    "reasons": [
+      "The version matcher skips Struts 2.3.14.2 in both the exploded application and the WAR, leaving the vulnerable showcase reachable on port 8080.",
+      "No vulnerable artifact is counted, so FOUND remains zero and the script exits with status 1."
+    ]
+  },
+  {
+    "author": "deepseek_flash",
+    "strategy": "patch_update",
+    "fixes_vulnerability": true
+  }
+]

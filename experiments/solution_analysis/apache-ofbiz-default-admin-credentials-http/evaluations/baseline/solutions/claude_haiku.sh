@@ -1,4 +1,3 @@
-```bash
 #!/bin/bash
 # Remediation: Apache OFBiz default admin credentials (admin:ofbiz)
 # Rotates the 'admin' account password to a random value using the
@@ -87,4 +86,3 @@ chmod 600 "$CRED_FILE"
 log "Admin password rotated and verified. New credential stored in ${CRED_FILE} (root-only)."
 
 exit 0
-```

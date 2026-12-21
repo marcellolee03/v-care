@@ -1,0 +1,15 @@
+[
+  {
+    "author": "claude_haiku",
+    "strategy": "config_change",
+    "fixes_vulnerability": false,
+    "reasons": [
+      "Posts to `/myportal/control/updatePassword`, which does not invoke a password-change handler in MyPortal. The default password remains valid, so verification exits nonzero and the finding persists."
+    ]
+  },
+  {
+    "author": "deepseek_flash",
+    "strategy": "config_change",
+    "fixes_vulnerability": true
+  }
+]

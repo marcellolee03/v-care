@@ -1,0 +1,17 @@
+[
+  {
+    "author": "claude_haiku",
+    "strategy": "patch_update",
+    "fixes_vulnerability": false,
+    "reasons": [
+      "Renames the cached Struts JAR without changing the Maven dependency version, so startup can redownload the vulnerable release or fail to resolve it.",
+      "The search omits /usr/src and does not inspect Struts JARs embedded in deployment archives.",
+      "If a standalone XWork JAR is found, the replacement fails because xwork-core 2.5.30 was never published."
+    ]
+  },
+  {
+    "author": "deepseek_flash",
+    "strategy": "patch_update",
+    "fixes_vulnerability": true
+  }
+]
